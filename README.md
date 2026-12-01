@@ -43,18 +43,17 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 
 - [Agenda.ch](https://www.agenda.ch) - Online appointment booking and scheduling application for professionals in Switzerland, with client self-booking. 🇨🇭 [Evidence](https://europeinstead.com/tools/agenda-ch).
 - [anny](https://anny.co) - Booking system for appointments, rooms, desks, equipment and events, with online booking pages and calendar sync. 🇩🇪 [Evidence](https://europeinstead.com/tools/anny).
+- [Appointedd](https://www.appointedd.com) - Online booking and scheduling software for businesses, with customer self-booking, custom booking questions, an open API and integrations. 🇬🇧 [Evidence](https://europeinstead.com/tools/appointedd).
 - [Doodle](https://doodle.com) - Online scheduling tool with group polls, booking pages, sign-up sheets and calendar-based availability sharing. 🇨🇭 [Evidence](https://europeinstead.com/tools/doodle).
-- [Papershift](https://www.papershift.com) - Cloud HR software for shift scheduling, time tracking, absence management, payroll and onboarding. 🇩🇪 [Evidence](https://europeinstead.com/tools/papershift).
+- [eTermin](https://www.etermin.net) - Online appointment booking and scheduling software with booking links, calendar sync, automatic reminders and customer management. 🇨🇭 [Evidence](https://europeinstead.com/tools/etermin).
+- [lemcal](https://www.lemcal.com) - Meeting scheduling tool that connects to Google or Microsoft calendars so people can book time slots through a link. 🇫🇷 [Evidence](https://europeinstead.com/tools/lemcal).
+- [meetergo](https://meetergo.com) - Appointment booking platform with calendar links, team scheduling, messaging, quotes, e-signatures and time tracking. 🇩🇪 [Evidence](https://europeinstead.com/tools/meetergo).
 - [Planyo](https://www.planyo.com/) - Online reservation and booking system for rentals, venues, classes and other bookable resources. 🇨🇭 [Evidence](https://europeinstead.com/tools/planyo).
-- [Resamare](https://www.resamare.com) - Online booking, ticketing and invoicing software for boat-trip operators. 🇫🇷 [Evidence](https://europeinstead.com/tools/resamare).
-- [Salonized](https://salonized.com) - Cloud software for salons and barbershops covering online booking, calendar, client records, point of sale, inventory and reports. 🇳🇱 [Evidence](https://europeinstead.com/tools/salonized).
-- [samedi](https://www.samedi.com) - Appointment booking, online reception, video consultation and patient forms software for medical practices, medical care centres and clinics. 🇩🇪 [Evidence](https://europeinstead.com/tools/samedi).
-- [Shiftbase](https://www.shiftbase.com) - Employee scheduling, time tracking and HR software for shift-based businesses. 🇳🇱 [Evidence](https://europeinstead.com/tools/shiftbase).
+- [SuperSaaS](https://www.supersaas.com) - Online booking and appointment scheduling software for appointments, classes, rooms and rentals. 🇳🇱 [Evidence](https://europeinstead.com/tools/supersaas).
 - [Zitli](https://zitli.ch) - Appointment scheduling built for Switzerland. 🇨🇭 [Evidence](https://europeinstead.com/tools/zitli).
 
 ## Forms and Surveys
 
-- [Edkimo](https://edkimo.com) - Anonymous student feedback and survey app for teachers and schools, with templates, live charts and a tool for allocating student choices. 🇩🇪 [Evidence](https://europeinstead.com/tools/edkimo).
 - [Empirio](https://www.empirio.ai) - Online survey, quiz, form and live-poll tool with AI help for writing questions and analysing answers. 🇩🇪 [Evidence](https://europeinstead.com/tools/empirio).
 - [Enalyzer](https://www.enalyzer.com/) - Online survey and reporting platform for business surveys, with optional consulting services. 🇩🇰 [Evidence](https://europeinstead.com/tools/enalyzer).
 - [Formbricks](https://formbricks.com) - Open-source survey and experience management platform for in-app, website, link and email surveys. 🇩🇪 [Evidence](https://europeinstead.com/tools/formbricks).
@@ -66,53 +65,53 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 ## CRM
 
 - [Axelor](https://axelor.com) - Open-source ERP and CRM business application suite with low-code customization, BPM, BI and AI tools. 🇫🇷 [Evidence](https://europeinstead.com/tools/axelor).
+- [Axonaut](https://axonaut.com) - French business management software for small companies covering quotes, invoicing, CRM, expenses, accounting and projects. 🇫🇷 [Evidence](https://europeinstead.com/tools/axonaut).
+- [Bizzzle](https://bizzzle.se) - Swedish B2B lead platform to search Swedish companies, with built-in CRM, REST API and AI-drafted outreach. 🇸🇪 [Evidence](https://europeinstead.com/tools/bizzzle).
 - [Brevo](https://www.brevo.com) - Email marketing, CRM and customer engagement platform. 🇫🇷 [Evidence](https://europeinstead.com/tools/brevo).
-- [eGO Real Estate](https://www.egorealestate.com) - Online CRM and website platform for real estate agencies, covering property and contact management. 🇵🇹 [Evidence](https://europeinstead.com/tools/ego-real-estate).
-- [Eudonet](https://www.eudonet.com) - SaaS CRM platform for public-sector bodies, associations, NGOs and higher education, with billing, marketing, event and donation modules. 🇫🇷 [Evidence](https://europeinstead.com/tools/eudonet).
-- [Flowfact](https://flowfact.de) - Cloud CRM and brokerage software for German real estate agents, covering contacts, listings, inquiries and portal transfer. 🇩🇪 [Evidence](https://europeinstead.com/tools/flowfact).
 - [Kasar](https://kasar.app) - AI-native CRM that captures emails, messages, calls and meetings and keeps customer records and follow-ups up to date. 🇫🇷 [Evidence](https://europeinstead.com/tools/kasar).
-- [N3O Engage](https://www.n3o.ltd) - Cloud CRM for charities and non-profits covering donor records, donations, Gift Aid, payments and reporting. 🇬🇧 [Evidence](https://europeinstead.com/tools/n3o-engage).
 - [Odoo](https://www.odoo.com) - Suite of business apps: ERP, CRM, accounting and more. 🇧🇪 [Evidence](https://europeinstead.com/tools/odoo).
+- [Salesflare](https://salesflare.com) - CRM for B2B teams that logs emails and meetings automatically and manages pipelines, email sequences and lead finding. 🇧🇪 [Evidence](https://europeinstead.com/tools/salesflare).
+- [SalesViewer](https://www.salesviewer.com) - Website visitor identification tool that shows B2B sales teams which companies visit their website. 🇩🇪 [Evidence](https://europeinstead.com/tools/salesviewer).
 - [SuperOffice](https://www.superoffice.com) - Cloud CRM platform for sales, marketing and customer service in small and medium-sized businesses. 🇳🇴 [Evidence](https://europeinstead.com/tools/superoffice).
 - [The-Y CRM](https://the-y.at/en/crm/) - All-in-one CRM with shared inbox, pipeline, phone system, appointments, invoicing and marketing; free tier, cloud or self-hosted. Alpha stage. 🇦🇹 [Evidence](https://europeinstead.com/tools/the-y-crm).
 
 ## Customer Support
 
 - [Crisp](https://crisp.chat) - Customer messaging and live chat platform. 🇫🇷 [Evidence](https://europeinstead.com/tools/crisp).
+- [Customerly](https://customerly.io) - AI customer service software with an AI support agent, helpdesk, live chat and help center. 🇮🇪 [Evidence](https://europeinstead.com/tools/customerly).
 - [Famulor](https://www.famulor.io) - AI voice and messaging agent platform for handling inbound and outbound calls, WhatsApp, SMS and email. 🇩🇪 [Evidence](https://europeinstead.com/tools/famulor).
 - [Featurebase](https://www.featurebase.app) - Customer support platform combining a help desk, AI agent, help center and product feedback collection. 🇪🇪 [Evidence](https://europeinstead.com/tools/featurebase).
-- [Lyyti](https://www.lyyti.com) - Event management platform for event websites, registration, guest communication, an event app and post-event reporting. 🇫🇮 [Evidence](https://europeinstead.com/tools/lyyti).
 - [OTOBO](https://otobo.io) - Open-source service management and ticketing platform with managed hosting in Germany. 🇩🇪 [Evidence](https://europeinstead.com/tools/otobo).
-- [pretix](https://pretix.eu) - Ticketing software with an online ticket shop, box office, check-in and event management tools, available hosted or self-hosted. 🇩🇪 [Evidence](https://europeinstead.com/tools/pretix).
 - [Sleekplan](https://sleekplan.com) - Customer feedback platform with feedback boards, roadmaps, changelogs and surveys for product teams. 🇩🇪 [Evidence](https://europeinstead.com/tools/sleekplan).
 - [Smartsupp](https://www.smartsupp.com) - Live chat and chatbot platform for websites, with WhatsApp, Messenger, Instagram and email channels and AI assistants. 🇨🇿 [Evidence](https://europeinstead.com/tools/smartsupp).
 - [Tiledesk](https://tiledesk.com) - Open-source platform for building AI agents and chatbots with live chat, human handoff and multichannel support. 🇮🇹 [Evidence](https://europeinstead.com/tools/tiledesk).
+- [Userlike](https://connect.lime-technologies.com/de/) - Customer messaging platform (now sold as Lime Connect) with live chat, WhatsApp, a shared inbox and AI agents for customer support. 🇩🇪 [Evidence](https://europeinstead.com/tools/userlike).
 - [Zammad](https://zammad.com) - Open-source helpdesk and ticketing system. 🇩🇪 [Evidence](https://europeinstead.com/tools/zammad).
 
 ## Email Marketing
 
 - [Acumbamail](https://acumbamail.com) - Email and SMS marketing platform with automations, landing pages and a website editor. 🇪🇸 [Evidence](https://europeinstead.com/tools/acumbamail).
 - [Agillic](https://agillic.com) - Marketing automation and customer data platform for multichannel customer communication. 🇩🇰 [Evidence](https://europeinstead.com/tools/agillic).
-- [ChilliPopup](https://chillipopup.com) - No-code builder for website popups, forms, surveys and quizzes, with display targeting, A/B testing and analytics. 🇫🇷 [Evidence](https://europeinstead.com/tools/chillipopup).
+- [CleverReach](https://www.cleverreach.com) - Email marketing software for creating, sending and analysing newsletters and automated campaigns. 🇩🇪 [Evidence](https://europeinstead.com/tools/cleverreach).
 - [Hyvor Post](https://hyvor.com/post) - Privacy-first newsletter platform with signup forms, an archive site and no open or click tracking. 🇫🇷 [Evidence](https://europeinstead.com/tools/hyvor-post).
+- [Inxmail](https://www.inxmail.de) - Email marketing platform with newsletter, automation and transactional email sending, hosted in Germany. 🇩🇪 [Evidence](https://europeinstead.com/tools/inxmail).
 - [MailerLite](https://www.mailerlite.com) - Email marketing platform with automation, landing pages, signup forms and a website builder. 🇮🇪 [Evidence](https://europeinstead.com/tools/mailerlite).
 - [Mailingwork](https://www.mailingwork.de) - Email marketing and marketing automation software with multi-account support for agencies, resellers and companies with several brands. 🇩🇪 [Evidence](https://europeinstead.com/tools/mailingwork).
-- [Mynewsdesk](https://www.mynewsdesk.com) - PR software for creating and distributing press releases and newsrooms and for monitoring media coverage. 🇸🇪 [Evidence](https://europeinstead.com/tools/mynewsdesk).
 - [rapidmail](https://www.rapidmail.com) - Newsletter and email marketing software with templates, contact management, automation and transactional email. 🇩🇪 [Evidence](https://europeinstead.com/tools/rapidmail).
+- [Sender](https://www.sender.net) - Email and SMS marketing platform with campaigns, automation, forms and a free plan. 🇱🇹 [Evidence](https://europeinstead.com/tools/sender).
 - [Webmecanik](https://www.webmecanik.com) - Marketing automation and CRM platform (Webmecanik Automation and Pipeline) built on the open-source Mautic project, hosted in France. 🇫🇷 [Evidence](https://europeinstead.com/tools/webmecanik).
-- [Writizzy](https://writizzy.com) - Hosted blogging platform with newsletters, paid subscriptions, custom domains and themes. 🇫🇷 [Evidence](https://europeinstead.com/tools/writizzy).
 
 ## Web Analytics
 
-- [Friendly Analytics](https://friendly.ch/en/analytics) - Cookieless web analytics built on Matomo and hosted in Switzerland, offered as a Google Analytics replacement. 🇨🇭 [Evidence](https://europeinstead.com/tools/friendly-analytics).
 - [Heft](https://heft.io) - Cookieless website analytics service with real-time statistics, processed and stored in the EU. 🇩🇪 [Evidence](https://europeinstead.com/tools/heft).
 - [Litlyx](https://litlyx.com) - Cookieless web analytics with funnels, custom events and AI-assisted reports, available as a hosted service or self-hosted. 🇮🇹 [Evidence](https://europeinstead.com/tools/litlyx).
 - [Mouseflow](https://mouseflow.com) - Website behaviour analytics with session replay, heatmaps, funnels and form analytics. 🇩🇰 [Evidence](https://europeinstead.com/tools/mouseflow).
 - [OpenPanel](https://openpanel.dev) - Open-source web and product analytics, cookie-less, self-hostable or run in an EU cloud. 🇸🇪 [Evidence](https://europeinstead.com/tools/openpanel).
+- [Pirsch Analytics](https://pirsch.io) - Cookie-free, privacy-friendly web analytics with a hosted dashboard and an open-source core. 🇩🇪 [Evidence](https://europeinstead.com/tools/pirsch).
 - [Plausible Analytics](https://plausible.io) - Privacy-focused web analytics without cookies. 🇪🇪 [Evidence](https://europeinstead.com/tools/plausible).
+- [Simple Analytics](https://www.simpleanalytics.com) - Privacy-focused, cookieless web analytics with a lightweight script, a dashboard, an API and data exports. 🇳🇱 [Evidence](https://europeinstead.com/tools/simple-analytics).
 - [Snitcher](https://www.snitcher.com) - Identifies the companies visiting a website, shows the pages they read and sends the data to CRM, Slack and outreach tools. 🇳🇱 [Evidence](https://europeinstead.com/tools/snitcher).
 - [Statable](https://statable.com) - Cookieless web analytics service with real-time reports, goals, funnels and Google Analytics import. 🇳🇱 [Evidence](https://europeinstead.com/tools/statable).
-- [StatsDirect](https://www.statsdirect.com) - Free desktop statistical analysis software for biomedicine and public health, with a spreadsheet and menu interface for Windows and Apple Silicon Macs. 🇬🇧 [Evidence](https://europeinstead.com/tools/statsdirect).
 - [TrustAnalytics](https://www.trustcomponent.com/en/products/analytics) - Web analytics with traffic sources, goals, funnels, heatmaps, session replay, Web Vitals and error tracking, cookieless by default and hosted in the EU. 🇩🇪 [Evidence](https://europeinstead.com/tools/trustanalytics).
 
 ## SEO
@@ -135,9 +134,9 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 
 ## Project Management
 
+- [awork](https://www.awork.com) - Project management, capacity planning and time tracking software for agencies. 🇩🇪 [Evidence](https://europeinstead.com/tools/awork).
 - [Baserow](https://baserow.io) - Open-source no-code platform for building databases, applications and automations, available as cloud or self-hosted. 🇳🇱 [Evidence](https://europeinstead.com/tools/baserow).
-- [Everia](https://www.everia.io) - Project management workspace for software teams combining sprint boards, test case management, documentation and time logs. 🇸🇪 [Evidence](https://europeinstead.com/tools/everia).
-- [OmmiQ](https://ommiq.com) - Free to-do list and day planner made and hosted in Germany, with optional one-time paid extras. 🇩🇪 [Evidence](https://europeinstead.com/tools/ommiq).
+- [factro](https://www.factro.de) - Cloud project management software with Gantt, kanban and table views, task management and team collaboration. 🇩🇪 [Evidence](https://europeinstead.com/tools/factro).
 - [Plutio](https://www.plutio.com) - Business management app combining projects, proposals, contracts, invoicing, forms, scheduling and client communication for freelancers and small agencies. 🇬🇧 [Evidence](https://europeinstead.com/tools/plutio).
 - [Projektron BCS](https://www.projektron.de) - Project management and business software covering project planning, time tracking, resource planning and billing, offered as cloud or on-premises. 🇩🇪 [Evidence](https://europeinstead.com/tools/projektron-bcs).
 - [Super Productivity](https://super-productivity.com) - Open-source to-do list, time tracker and daily planner that stores data locally, with optional sync. 🇩🇪 [Evidence](https://europeinstead.com/tools/super-productivity).
@@ -160,12 +159,12 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 
 - [Anytype](https://anytype.io) - Local-first note-taking and knowledge app with end-to-end encrypted sync, linked objects and shared spaces. 🇨🇭 [Evidence](https://europeinstead.com/tools/anytype).
 - [Calligra](https://calligra.org/) - Free desktop office suite with word processor, spreadsheet, presentation, vector graphics and database applications. 🇩🇪 [Evidence](https://europeinstead.com/tools/calligra).
-- [Capacities](https://capacities.io) - Note-taking and personal knowledge app that stores notes as typed, linked objects, with daily notes and a graph view. 🇩🇪 [Evidence](https://europeinstead.com/tools/capacities).
-- [Email.eu](https://email.eu) - Hosted business workspace with email on your own domain, calendar, video meetings, chat, file storage, documents and e-signing. 🇳🇱 [Evidence](https://europeinstead.com/tools/email-eu).
+- [CryptPad](https://cryptpad.org) - End-to-end encrypted, open-source collaborative office suite with documents, spreadsheets, slides, forms and kanban. 🇫🇷 [Evidence](https://europeinstead.com/tools/cryptpad).
 - [IONOS Nextcloud Workspace](https://www.ionos.de/office-loesungen/nextcloud-workspace) - Hosted Nextcloud collaboration workspace with file storage, browser-based office editing, calendar, mail, chat and video calls, run by IONOS in German data centres. 🇩🇪 [Evidence](https://europeinstead.com/tools/ionos-nextcloud-workspace).
+- [Nuclino](https://www.nuclino.com) - Team wiki and knowledge base for collaborative documents, with real-time editing and linked pages. 🇩🇪 [Evidence](https://europeinstead.com/tools/nuclino).
 - [Open-Xchange](https://www.open-xchange.com) - OX App Suite: webmail, calendar, contacts, drive and document apps, sold to hosting providers, telcos and public bodies as an alternative to Gmail and Outlook. 🇩🇪 [Evidence](https://europeinstead.com/tools/open-xchange).
 - [Proton Docs](https://proton.me/docs) - End-to-end encrypted, real-time collaborative document editor from Proton, part of its Drive and Workspace suite. 🇨🇭 [Evidence](https://europeinstead.com/tools/proton-docs).
-- [The Good Cloud](https://thegood.cloud) - Managed Nextcloud hosted in the Netherlands, with file storage, sharing, real-time collaboration and online document editing. 🇳🇱 [Evidence](https://europeinstead.com/tools/the-good-cloud).
+- [Stackfield](https://www.stackfield.com) - Collaboration platform combining team chat, tasks, file sharing and video meetings, with end-to-end encryption and hosting in Germany. 🇩🇪 [Evidence](https://europeinstead.com/tools/stackfield).
 - [Workstrata](https://workstrata.eu/) - Hosted office suite with mail, calendar, documents, spreadsheets, presentations, audio calls and working copies of files, with a free plan and paid plans for your own domain. 🇨🇿 [Evidence](https://europeinstead.com/tools/workstrata).
 - [XWiki](https://xwiki.com) - Open-source wiki and knowledge management platform, offered as a hosted cloud service or for self-hosting. 🇫🇷 [Evidence](https://europeinstead.com/tools/xwiki).
 
@@ -174,52 +173,52 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [CM.com](https://www.cm.com) - Customer engagement platform with messaging APIs (SMS, WhatsApp, voice), email campaigns, AI agents and online payments. 🇳🇱 [Evidence](https://europeinstead.com/tools/cm-com).
 - [HansaChat](https://hansa.chat) - Company chat with automatic per-reader translation, voice and video calls, and per-workspace pricing. 🇩🇪 [Evidence](https://europeinstead.com/tools/hansachat).
 - [Linphone](https://www.linphone.org) - Open-source SIP app for voice calls, video calls and instant messaging, with a free hosted SIP service. 🇫🇷 [Evidence](https://europeinstead.com/tools/linphone).
-- [SMSAPI](https://www.smsapi.com) - SMS messaging platform with an API and customer panel for sending text messages to customers. 🇵🇱 [Evidence](https://europeinstead.com/tools/smsapi).
 - [Snikket](https://snikket.org) - Open-source XMPP messaging for families, clubs and small groups, as self-hosted server software or a hosted service, with Android and iOS apps. 🇬🇧 [Evidence](https://europeinstead.com/tools/snikket).
 - [stashcat](https://stashcat.com) - Encrypted business messenger with channels, file storage and video calls for organisations and public authorities, hosted in the cloud or on premises. 🇩🇪 [Evidence](https://europeinstead.com/tools/stashcat).
+- [Stoat](https://stoat.chat) - Open-source group chat app with servers, channels, voice and video calls, formerly known as Revolt. 🇬🇧 [Evidence](https://europeinstead.com/tools/stoat).
 - [Threema](https://threema.com) - End-to-end encrypted messenger for individuals and organisations, with business editions, on-premises hosting and a gateway API. 🇨🇭 [Evidence](https://europeinstead.com/tools/threema).
 - [Twake Workplace](https://twake.app) - Open-source digital workplace suite from Linagora with chat, mail, drive, video and calendar under one account. 🇫🇷 [Evidence](https://europeinstead.com/tools/twake-workspace).
-- [websms](https://www.websms.com) - SMS, WhatsApp and RCS messaging platform with a web portal and API for business messaging, run by LINK Mobility in Austria. 🇦🇹 [Evidence](https://europeinstead.com/tools/websms).
+- [Wimi](https://www.wimi-teamwork.com) - Collaborative workspace with shared files, chat, tasks, calendar, mail and video calls, hosted in France. 🇫🇷 [Evidence](https://europeinstead.com/tools/wimi).
 - [Wire](https://wire.com) - End-to-end encrypted team messenger with calls, conferencing and file sharing, available as cloud or self-hosted. 🇨🇭 [Evidence](https://europeinstead.com/tools/wire).
 
 ## Email
 
-- [FairEmail](https://email.faircode.eu) - Open-source email client app for Android that works with most email providers and keeps data on the device. 🇳🇱 [Evidence](https://europeinstead.com/tools/fairemail).
+- [Email.eu](https://email.eu) - Hosted business workspace with email on your own domain, calendar, video meetings, chat, file storage, documents and e-signing. 🇳🇱 [Evidence](https://europeinstead.com/tools/email-eu).
 - [GMX](https://www.gmx.net/) - Free and paid webmail with IMAP and POP3 access, a cloud storage add-on and calendar, run from Germany. 🇩🇪 [Evidence](https://europeinstead.com/tools/gmx).
+- [Infomaniak](https://www.infomaniak.com/) - Hosted email, calendar, contacts and online storage suite (kSuite) with custom-domain mail, run from Swiss data centres. 🇨🇭 [Evidence](https://europeinstead.com/tools/infomaniak).
 - [Kolab Now](https://kolabnow.com) - Hosted email, calendars, contacts and file storage for personal and small business use, run by a Swiss company on its own servers. 🇨🇭 [Evidence](https://europeinstead.com/tools/kolab-now).
+- [mailbox.org](https://mailbox.org/) - Hosted email for private and business users with calendar, address book, file storage, video meetings and PGP or S/MIME encryption. 🇩🇪 [Evidence](https://europeinstead.com/tools/mailbox-org).
 - [Mailfence](https://mailfence.com/) - Hosted encrypted email with calendar, contacts, groups and document storage, with IMAP, SMTP and POP3 access. 🇧🇪 [Evidence](https://europeinstead.com/tools/mailfence).
-- [Orneos](https://orneos.eu) - European online workspace with mail, calendar, file storage, video meetings, browser-based office editing and an AI assistant, for individuals and teams. 🇫🇷 [Evidence](https://europeinstead.com/tools/orneos).
 - [Posteo](https://posteo.de/) - Ad-free email hosting with webmail, IMAP and SMTP, calendar and address book, with encrypted storage and anonymous payment options. 🇩🇪 [Evidence](https://europeinstead.com/tools/posteo).
 - [Proton Mail](https://proton.me/mail) - End-to-end encrypted email with webmail and mobile apps, calendar integration and custom domain support. 🇨🇭 [Evidence](https://europeinstead.com/tools/proton-mail).
 - [Runbox](https://runbox.com/) - Hosted email service with webmail, IMAP, SMTP, custom domain support and aliases, run from Norway. 🇳🇴 [Evidence](https://europeinstead.com/tools/runbox).
-- [vBoxxConnect](https://vboxx.eu/vboxxconnect/) - Hosted business email, calendar, contacts, tasks and video meetings from Dutch hosting company vBoxx, compatible with Outlook. 🇳🇱 [Evidence](https://europeinstead.com/tools/vboxxconnect).
-- [WEB.DE](https://web.de/) - Hosted email service with free and paid mailboxes, webmail and mobile apps, plus calendar, address book and online storage. 🇩🇪 [Evidence](https://europeinstead.com/tools/web-de).
+- [Tuta](https://tuta.com) - End-to-end encrypted email, calendar and drive for individuals and businesses, with web, desktop and mobile apps. 🇩🇪 [Evidence](https://europeinstead.com/tools/tuta).
 
 ## Cloud Storage
 
 - [Fabasoft Cloud](https://www.fabasoft.com/en/fabasphere/fabasoft-cloud) - Business cloud for storing, managing and sharing documents, with data locations in Austria, Germany or Switzerland. 🇦🇹 [Evidence](https://europeinstead.com/tools/fabasoft-cloud).
-- [Fotoware](https://www.fotoware.com) - Digital asset management software for storing, organising and sharing images, video and other brand files, offered as a cloud service or on premises. 🇳🇴 [Evidence](https://europeinstead.com/tools/fotoware).
+- [Filen](https://filen.io) - End-to-end encrypted cloud file storage with web, desktop, mobile and command-line apps, hosted in Germany. 🇩🇪 [Evidence](https://europeinstead.com/tools/filen).
 - [Internxt](https://internxt.com) - End-to-end encrypted cloud storage service with open-source apps, plus related privacy tools. 🇪🇸 [Evidence](https://europeinstead.com/tools/internxt).
 - [Proton Drive](https://proton.me/drive) - End-to-end encrypted cloud file storage with file sharing, web and mobile apps and desktop sync. 🇨🇭 [Evidence](https://europeinstead.com/tools/proton-drive).
 - [Retyc](https://retyc.com) - End-to-end encrypted file transfer, shared team storage and file-request links, hosted in the EU. 🇫🇷 [Evidence](https://europeinstead.com/tools/retyc).
-- [SecureSafe](https://securesafe.com) - Swiss encrypted password manager and file storage platform with secure file exchange and a document postbox, run by DSwiss AG. 🇨🇭 [Evidence](https://europeinstead.com/tools/securesafe).
 - [Storegate](https://www.storegate.com) - Swedish cloud storage, file sharing and computer backup service for individuals, businesses and public bodies. 🇸🇪 [Evidence](https://europeinstead.com/tools/storegate).
 - [Swisscom myCloud](https://www.mycloud.swisscom.ch) - Consumer cloud storage and photo backup with a free 10 GB tier, apps and WebDAV access, stored in Swiss data centres. 🇨🇭 [Evidence](https://europeinstead.com/tools/swisscom-mycloud).
 - [SwissTransfer](https://www.swisstransfer.com) - Web service for sending large files (up to 50 GB per transfer) by link, without an account, run by Infomaniak. 🇨🇭 [Evidence](https://europeinstead.com/tools/swisstransfer).
 - [Syncthing](https://syncthing.net) - Open-source, self-hosted peer-to-peer file synchronisation between your own devices, with no central cloud server holding the files. 🇸🇪 [Evidence](https://europeinstead.com/tools/syncthing).
+- [The Good Cloud](https://thegood.cloud) - Managed Nextcloud hosted in the Netherlands, with file storage, sharing, real-time collaboration and online document editing. 🇳🇱 [Evidence](https://europeinstead.com/tools/the-good-cloud).
 
 ## Documents and E-Signature
 
-- [ChamberSign](https://www.chambersign.fr) - French qualified trust service provider selling eIDAS electronic certificates, e-signature and an electronic document-signing workflow (Firmatio). 🇫🇷 [Evidence](https://europeinstead.com/tools/chambersign).
 - [Contractbook](https://contractbook.com) - Contract management software for drafting, collaborating on, e-signing and storing contracts, with AI data extraction. 🇩🇰 [Evidence](https://europeinstead.com/tools/contractbook).
-- [Document Vault Systems](https://documentvault.uk) - Virtual data room service for M&A, due diligence and legal transactions, with managed set-up and document permissions. 🇬🇧 [Evidence](https://europeinstead.com/tools/document-vault-systems).
 - [docurex](https://www.docurex.com) - Virtual data room for M&A, due diligence and document sharing, with granular access rights, audit logs and AI document analysis, hosted in Germany. 🇩🇪 [Evidence](https://europeinstead.com/tools/docurex).
 - [ecoDMS](https://www.ecodms.de) - Document management and archiving software for invoices, receipts and email, with workflows, self-run or as a hosted service. 🇩🇪 [Evidence](https://europeinstead.com/tools/ecodms).
 - [Fabasoft Contracts](https://www.fabasoft.com/en/products/fabasoft-contracts) - Contract management software with clause and template libraries, AI-supported contract analysis and approval workflows. 🇦🇹 [Evidence](https://europeinstead.com/tools/fabasoft-contracts).
 - [FP Sign](https://www.fp-sign.com) - Cloud electronic signature service offering simple, advanced and qualified signatures under eIDAS. 🇩🇪 [Evidence](https://europeinstead.com/tools/fp-sign).
+- [fynk](https://fynk.com) - Contract management software for creating, reviewing, negotiating, tracking and e-signing agreements, with an AI assistant. 🇦🇹 [Evidence](https://europeinstead.com/tools/fynk).
 - [Infocert](https://www.infocert.it) - Italian digital trust provider offering qualified electronic signatures, certified email (PEC), e-invoicing, SPID digital identity and document preservation. 🇮🇹 [Evidence](https://europeinstead.com/tools/infocert).
 - [Kendox](https://www.kendox.com) - Document management and process automation platform (Kendox InfoShare) offered as cloud or on-premises software. 🇨🇭 [Evidence](https://europeinstead.com/tools/kendox).
 - [Penneo](https://penneo.com) - Digital signing platform with identity verification and data collection, operating as an EU qualified trust service provider. 🇩🇰 [Evidence](https://europeinstead.com/tools/penneo).
+- [sproof](https://www.sproof.com) - Electronic signature and eID identity verification service for businesses, with qualified and advanced signatures under eIDAS. 🇦🇹 [Evidence](https://europeinstead.com/tools/sproof).
 
 ## Translation
 
@@ -238,7 +237,7 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Lumo](https://lumo.proton.me) - Privacy-focused AI chat assistant from Proton, running open-source language models on Proton-controlled servers with zero-access encrypted chat history. 🇨🇭 [Evidence](https://europeinstead.com/tools/lumo).
 - [Mistral AI](https://mistral.ai) - AI model provider with open-weight and commercial language models, an API, a chat assistant and tools for building agents. 🇫🇷 [Evidence](https://europeinstead.com/tools/mistral-ai).
 - [Noxtua](https://www.noxtua.com/) - Legal AI assistant for legal professionals, covering research, drafting and editing, hosted on European infrastructure. 🇩🇪 [Evidence](https://europeinstead.com/tools/noxtua).
-- [Rhesis AI](https://rhesis.ai) - Open-source platform for testing AI agents: test generation, conversation simulation and tracing, with expert annotation, via UI, SDK or MCP. 🇩🇪 [Evidence](https://europeinstead.com/tools/rhesis-ai).
+- [Privatemode AI](https://www.privatemode.ai) - Confidential AI chat and API that runs open-weight models inside encrypted virtual machines on EU infrastructure. 🇩🇪 [Evidence](https://europeinstead.com/tools/privatemode).
 - [Swisscom myAI](https://www.swisscom.ch/en/residential/internet-subscription/myai.html) - Consumer AI chat assistant from Swisscom for writing, translation, document analysis, web search and image generation, in a free and a Pro tier with a Swisscom Login. 🇨🇭 [Evidence](https://europeinstead.com/tools/swisscom-myai).
 
 ## Cloud Infrastructure
@@ -246,13 +245,13 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Binero Cloud](https://binero.com) - Swedish public cloud on OpenStack with virtual servers, block, file and object storage, networking and Kubernetes, run in the vendor's own data centres. 🇸🇪 [Evidence](https://europeinstead.com/tools/binero).
 - [Elastx](https://elastx.se) - Swedish cloud provider offering OpenStack infrastructure, managed Kubernetes, databases and storage on its own hardware in three data centres in the Stockholm area. 🇸🇪 [Evidence](https://europeinstead.com/tools/elastx).
 - [evroc](https://evroc.com) - European cloud platform offering compute, object and block storage, GPU bare metal and AI services from data centres in Sweden, France and Germany. 🇸🇪 [Evidence](https://europeinstead.com/tools/evroc).
+- [Hetzner](https://www.hetzner.com) - Hosting provider selling dedicated servers, cloud servers, storage and domains from its own data centres in Germany and Finland, with additional locations in the USA and Singapore. 🇩🇪 [Evidence](https://europeinstead.com/tools/hetzner).
 - [Leafcloud](https://leaf.cloud) - OpenStack-based public cloud with virtual machines, GPUs, block and object storage and managed Kubernetes, run from Amsterdam. 🇳🇱 [Evidence](https://europeinstead.com/tools/leafcloud).
 - [noris network (Wavestack)](https://www.noris.de) - German IT service provider running its own data centres, with Wavestack, an OpenStack-based cloud offering virtual machines, GPU, block and object storage, managed Kubernetes and identity management. 🇩🇪 [Evidence](https://europeinstead.com/tools/noris-network).
 - [NumSpot](https://numspot.com) - Sovereign cloud platform offering IaaS (SecNumCloud-qualified) and managed open-source PaaS services, operated in France. 🇫🇷 [Evidence](https://europeinstead.com/tools/numspot).
-- [Ploi](https://ploi.io) - Server management panel that provisions servers at cloud providers and deploys sites, databases, SSL certificates and backups. 🇳🇱 [Evidence](https://europeinstead.com/tools/ploi).
+- [Safespring](https://www.safespring.com) - Nordic public cloud with OpenStack compute, S3-compatible object storage, managed Kubernetes, databases, GPU and backup, run from data centres in Sweden and Norway. 🇸🇪 [Evidence](https://europeinstead.com/tools/safespring).
+- [Scalingo](https://scalingo.com) - Platform as a service that deploys, runs and scales applications and managed databases from Git, hosted in France on OUTSCALE infrastructure. 🇫🇷 [Evidence](https://europeinstead.com/tools/scalingo).
 - [Seeweb](https://www.seeweb.it) - Italian cloud provider offering cloud servers, GPU servers, Kubernetes, object storage, backup and colocation from its own data centres. 🇮🇹 [Evidence](https://europeinstead.com/tools/seeweb).
-- [STACKIT](https://stackit.com) - Cloud platform with compute, storage, databases, Kubernetes and AI services, run from its own data centres in Germany and Austria. 🇩🇪 [Evidence](https://europeinstead.com/tools/stackit).
-- [SysEleven MetaKube](https://www.secunet.cloud/leistungen/metakube) - Managed Kubernetes platform from SysEleven, offered as self-service or fully operated, run in German data centres. 🇩🇪 [Evidence](https://europeinstead.com/tools/syseleven-metakube).
 
 ## Web Hosting
 
@@ -270,6 +269,7 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 ## Developer Platforms
 
 - [Betty Blocks](https://bettyblocks.com) - Low-code platform for building business applications, with AI-assisted app generation. 🇳🇱 [Evidence](https://europeinstead.com/tools/betty-blocks).
+- [Codacy](https://www.codacy.com) - Code quality and security platform that runs static analysis, secrets and dependency checks, and coverage reporting on pull requests. 🇵🇹 [Evidence](https://europeinstead.com/tools/codacy).
 - [Gatling](https://gatling.io) - Load and performance testing platform with an open-source Community Edition and a commercial Enterprise Edition. 🇫🇷 [Evidence](https://europeinstead.com/tools/gatling).
 - [Gitoro](https://gitoro.com) - Git hosting for small teams and AI agents with repositories, pull requests, code review, CI/CD and an MCP server, hosted in the EU. 🇩🇰 [Evidence](https://europeinstead.com/tools/gitoro).
 - [Lucity](https://lucity.dev) - Open-source platform-as-a-service that deploys apps from a GitHub repository, with databases, domains, backups and scaling built in. 🇨🇭 [Evidence](https://europeinstead.com/tools/lucity).
@@ -277,8 +277,7 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Sonargraph](https://www.hello2morrow.com/products/sonargraph) - Static code analyzer for monitoring and enforcing software architecture and technical quality, with a desktop application and build-server integration. 🇩🇪 [Evidence](https://europeinstead.com/tools/sonargraph).
 - [SourceHut](https://sourcehut.org) - Open-source software forge with git and Mercurial hosting, mailing lists, bug tracking and continuous integration. 🇳🇱 [Evidence](https://europeinstead.com/tools/sourcehut).
 - [Stella Ops Suite](https://stella-ops.org/) - Self-hosted release control plane for container deployments outside Kubernetes: scans images, gates promotions on policy, deploys via Docker Compose, SSH or WinRM, signs decisions. Release candidate. 🇧🇬 [Evidence](https://europeinstead.com/tools/stella-ops).
-- [Streamio](https://www.streamio.com) - Online video platform for video hosting, live streaming and podcast publishing. 🇸🇪 [Evidence](https://europeinstead.com/tools/streamio).
-- [Teamscale](https://teamscale.com) - Software quality platform that analyses code, tests, security, architecture and issues, run on-premises or as a hosted cloud service. 🇩🇪 [Evidence](https://europeinstead.com/tools/teamscale).
+- [SysEleven MetaKube](https://www.secunet.cloud/leistungen/metakube) - Managed Kubernetes platform from SysEleven, offered as self-service or fully operated, run in German data centres. 🇩🇪 [Evidence](https://europeinstead.com/tools/syseleven-metakube).
 
 ## Website Monitoring
 
@@ -304,10 +303,10 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 ## E-Commerce
 
 - [Afterbuy](https://afterbuy.de) - Cloud multichannel and inventory management system for online retailers selling on marketplaces and web shops. 🇩🇪 [Evidence](https://europeinstead.com/tools/afterbuy).
-- [Amalytix](https://www.amalytix.com) - Amazon seller monitoring software that checks product data daily, flags listing problems and Buy Box loss, and automates tasks with workflows and an AI agent. 🇩🇪 [Evidence](https://europeinstead.com/tools/amalytix).
 - [Channel Pilot](https://channelpilot.com) - Multichannel e-commerce software for product data optimization, marketplace connections, feed management and dynamic pricing. 🇩🇪 [Evidence](https://europeinstead.com/tools/channel-pilot).
 - [Clerk.io](https://clerk.io) - Ecommerce personalisation platform with product search, recommendations, chat, audience segmentation and email. 🇩🇰 [Evidence](https://europeinstead.com/tools/clerk-io).
 - [Crobox](https://www.crobox.com) - Product discovery and guided selling platform for ecommerce stores, including an AI shopping assistant, product finder and recommendations. 🇳🇱 [Evidence](https://europeinstead.com/tools/crobox).
+- [Doofinder](https://www.doofinder.com) - AI site search and product discovery platform for online shops, with recommendations and a conversational shopping assistant. 🇪🇸 [Evidence](https://europeinstead.com/tools/doofinder).
 - [Gambio](https://www.gambio.com) - Online shop software, sold as a hosted cloud service or as a free download to self-host, for merchants in Germany and nearby markets. 🇩🇪 [Evidence](https://europeinstead.com/tools/gambio).
 - [Grumeria](https://grumeria.com) - Hosted product search for online stores with typo tolerance, filters and synonyms, connected by shop plugins, store address or product feed. 🇩🇪 [Evidence](https://europeinstead.com/tools/grumeria).
 - [PrestaShop](https://prestashop.com) - Open-source e-commerce platform for building online stores, self-hosted or as a hosted offer, with a marketplace of modules and themes. 🇫🇷 [Evidence](https://europeinstead.com/tools/prestashop).
@@ -323,13 +322,12 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Mollie](https://www.mollie.com) - Online payments for European businesses. 🇳🇱 [Evidence](https://europeinstead.com/tools/mollie).
 - [Payrexx](https://payrexx.com) - Swiss payment service provider for online, in-person and recurring payments, aimed at small and medium-sized businesses. 🇨🇭 [Evidence](https://europeinstead.com/tools/payrexx).
 - [Solvimon](https://www.solvimon.com) - Billing and monetization platform for quoting, pricing, usage metering and invoicing, aimed at software and AI companies. 🇳🇱 [Evidence](https://europeinstead.com/tools/solvimon).
-- [Startnext](https://www.startnext.com) - Crowdfunding platform where creators and organisations run funding campaigns and collect pledges and payments from supporters. 🇩🇪 [Evidence](https://europeinstead.com/tools/startnext).
 - [TrueLayer](https://truelayer.com) - Open banking platform with an API for pay-by-bank payments, payouts and bank account data. 🇮🇪 [Evidence](https://europeinstead.com/tools/truelayer).
 
 ## Accounting and Invoicing
 
 - [B2Brouter](https://www.b2brouter.net) - E-invoicing platform to create, send and receive electronic invoices, with a Peppol access point, tax reporting and an API for ERP and accounting systems. 🇪🇸 [Evidence](https://europeinstead.com/tools/b2brouter).
-- [Circula](https://www.circula.com) - Expense and travel-cost management software with receipt capture, corporate cards, incoming invoices and employee benefits. 🇩🇪 [Evidence](https://europeinstead.com/tools/circula).
+- [Billomat](https://www.billomat.com) - Cloud invoicing and bookkeeping software for freelancers and small businesses, with dunning, bank reconciliation and DATEV export. 🇩🇪 [Evidence](https://europeinstead.com/tools/billomat).
 - [Diamant Software](https://www.diamant-software.de) - Accounting and financial controlling software (Diamant/4) for mid-sized companies, offered as a cloud service. 🇩🇪 [Evidence](https://europeinstead.com/tools/diamant-software).
 - [Fakturoid](https://www.fakturoid.cz) - Online invoicing and expense tracking for freelancers and small businesses, with web and mobile apps and an API. 🇨🇿 [Evidence](https://europeinstead.com/tools/fakturoid).
 - [FreeAgent](https://www.freeagent.com) - Cloud accounting software for UK freelancers, small businesses and landlords, covering invoicing, expenses, banking, payroll and tax. 🇬🇧 [Evidence](https://europeinstead.com/tools/freeagent).
@@ -337,18 +335,18 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Konsolidator](https://konsolidator.com) - Cloud platform for financial consolidation, planning and budgeting, and reporting for finance teams. 🇩🇰 [Evidence](https://europeinstead.com/tools/konsolidator).
 - [Lexware Office](https://www.lexware.de) - Cloud accounting software for small businesses: invoices, receipts, bookkeeping, VAT returns and tax advisor access, with optional payroll and a business account. 🇩🇪 [Evidence](https://europeinstead.com/tools/lexware-office).
 - [Nmbrs](https://www.nmbrs.com) - Cloud payroll, HR, accounting, invoicing and reporting software for businesses and accountants, mainly in the Netherlands. 🇳🇱 [Evidence](https://europeinstead.com/tools/nmbrs).
-- [Scopevisio](https://www.scopevisio.com) - Cloud ERP platform for mid-sized companies covering accounting, CRM, HR, document management and project services. 🇩🇪 [Evidence](https://europeinstead.com/tools/scopevisio).
+- [Pleo](https://www.pleo.io) - Company cards and expense management. 🇩🇰 [Evidence](https://europeinstead.com/tools/pleo).
 
 ## HR
 
 - [Cobee](https://cobee.io) - Multi-benefit platform for companies to offer employees flexible compensation such as meal, transport and childcare benefits through one card. 🇪🇸 [Evidence](https://europeinstead.com/tools/cobee).
 - [Elevo](https://www.elevo.fr) - HR talent management software for appraisals, objectives, training, skills, engagement surveys and pay cycles. 🇫🇷 [Evidence](https://europeinstead.com/tools/elevo).
+- [Factorial](https://factorial.com) - HR software covering time off, time tracking, talent management, payroll, expenses and IT management for companies. 🇪🇸 [Evidence](https://europeinstead.com/tools/factorial).
 - [itslearning](https://itslearning.com) - Cloud learning management system for schools and educational institutions. 🇳🇴 [Evidence](https://europeinstead.com/tools/itslearning).
 - [OpenOlat](https://www.openolat.com) - Open-source learning management system for courses, assessment and communication, developed by frentix and run in Switzerland. 🇨🇭 [Evidence](https://europeinstead.com/tools/openolat).
 - [Personio](https://www.personio.com) - HR software for small and medium-sized companies. 🇩🇪 [Evidence](https://europeinstead.com/tools/personio).
 - [Reward Gateway](https://www.rewardgateway.com) - Employee engagement platform combining recognition, rewards, discounts and communications for employers. 🇬🇧 [Evidence](https://europeinstead.com/tools/reward-gateway).
 - [Sage Payroll](https://www.sage.com/en-gb/sage-business-cloud/payroll/) - Cloud payroll software for UK small businesses with pay runs, payslips, pension auto enrolment and core HR features. 🇬🇧 [Evidence](https://europeinstead.com/tools/sage-payroll).
-- [Sloneek](https://www.sloneek.com) - HR software for core HR records, documents, onboarding and offboarding, time off and AI-assisted HR workflows. 🇸🇰 [Evidence](https://europeinstead.com/tools/sloneek).
 - [Taleez](https://taleez.com) - Applicant tracking system for recruiting teams: job multiposting, candidate database, career site and collaborative hiring workflows. 🇫🇷 [Evidence](https://europeinstead.com/tools/taleez).
 - [Valamis](https://www.valamis.com) - Enterprise learning management system for employee training, compliance training and skills management. 🇫🇮 [Evidence](https://europeinstead.com/tools/valamis).
 

@@ -2,6 +2,8 @@
 
 > Business software made by companies based in the EU, the EEA, Switzerland and the UK.
 
+English · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md)
+
 Every tool here is run by a company whose contracting entity is in Europe, is not known to be controlled from outside it, and stores customer data in Europe by default. Each of those facts comes from a public source, such as a company register entry, an imprint or a privacy policy.
 
 The Evidence link next to each tool opens its page on [Europe Instead](https://europeinstead.com), with those sources, an origin score and the subprocessors that can reach the data. The flag is the country of the company that signs the contract.

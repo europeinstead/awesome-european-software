@@ -15,4 +15,4 @@ Open an issue with what is wrong and a public source that shows it, or use the c
 
 ## Pull requests
 
-Pull requests that change `README.md` directly are overwritten by the next update. Please open an issue instead, or edit the list's sections and picks in the source repository if you have access.
+Pull requests that change the README files directly are overwritten by the next update. Please open an issue instead, or edit the list's sections and picks in the source repository if you have access.

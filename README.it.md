@@ -77,8 +77,8 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 
 ## Assistenza clienti
 
+- [Aveexia](https://aveexia.com/) - Piattaforma di agente IA per team di assistenza clienti e negozi online, che risponde in base alle conoscenze aziendali approvate e passa la conversazione a una persona; la chat web è attiva, gli altri canali dipendono dalla configurazione. 🇸🇪 [Prove](https://europeinstead.com/it/tools/aveexia).
 - [Crisp](https://crisp.chat) - Piattaforma di messaggistica con clienti e chat dal vivo. 🇫🇷 [Prove](https://europeinstead.com/it/tools/crisp).
-- [Customerly](https://customerly.io) - Software di assistenza clienti basato su IA, con agente di supporto IA, helpdesk, chat dal vivo e centro assistenza. 🇮🇪 [Prove](https://europeinstead.com/it/tools/customerly).
 - [Famulor](https://www.famulor.io) - Piattaforma di agenti vocali e di messaggistica basati su IA per gestire chiamate in entrata e in uscita, WhatsApp, SMS ed email. 🇩🇪 [Prove](https://europeinstead.com/it/tools/famulor).
 - [Featurebase](https://www.featurebase.app) - Piattaforma di assistenza clienti che unisce help desk, agente IA, centro assistenza e raccolta del feedback sui prodotti. 🇪🇪 [Prove](https://europeinstead.com/it/tools/featurebase).
 - [OTOBO](https://otobo.io) - Piattaforma open source per la gestione dei servizi e dei ticket, con hosting gestito in Germania. 🇩🇪 [Prove](https://europeinstead.com/it/tools/otobo).

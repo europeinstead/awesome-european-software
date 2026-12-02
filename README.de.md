@@ -77,8 +77,8 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 
 ## Kundensupport
 
+- [Aveexia](https://aveexia.com/) - KI-Agent-Plattform für Kundenservice-Teams und Onlineshops, die aus freigegebenem Unternehmenswissen antwortet und an Mitarbeitende übergibt; der Web-Chat ist live, weitere Kanäle hängen von der Einrichtung ab. 🇸🇪 [Nachweise](https://europeinstead.com/de/tools/aveexia).
 - [Crisp](https://crisp.chat) - Plattform für Kundenkommunikation und Live-Chat. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/crisp).
-- [Customerly](https://customerly.io) - KI-gestützte Kundenservice-Software mit KI-Support-Agent, Helpdesk, Live-Chat und Hilfe-Center. 🇮🇪 [Nachweise](https://europeinstead.com/de/tools/customerly).
 - [Famulor](https://www.famulor.io) - Plattform für KI-Sprach- und Nachrichtenagenten, die eingehende und ausgehende Anrufe sowie WhatsApp, SMS und E-Mail bearbeitet. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/famulor).
 - [Featurebase](https://www.featurebase.app) - Plattform für Kundensupport, die Helpdesk, KI-Agent, Hilfe-Center und die Erfassung von Produktfeedback verbindet. 🇪🇪 [Nachweise](https://europeinstead.com/de/tools/featurebase).
 - [OTOBO](https://otobo.io) - Open-Source-Plattform für Service-Management und Ticketing mit verwaltetem Hosting in Deutschland. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/otobo).

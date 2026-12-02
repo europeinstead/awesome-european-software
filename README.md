@@ -77,8 +77,8 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 
 ## Customer Support
 
+- [Aveexia](https://aveexia.com/) - AI agent platform for customer-service teams and online stores that answers from approved business knowledge and hands over to a person; web chat is live, other channels depend on setup. 🇸🇪 [Evidence](https://europeinstead.com/tools/aveexia).
 - [Crisp](https://crisp.chat) - Customer messaging and live chat platform. 🇫🇷 [Evidence](https://europeinstead.com/tools/crisp).
-- [Customerly](https://customerly.io) - AI customer service software with an AI support agent, helpdesk, live chat and help center. 🇮🇪 [Evidence](https://europeinstead.com/tools/customerly).
 - [Famulor](https://www.famulor.io) - AI voice and messaging agent platform for handling inbound and outbound calls, WhatsApp, SMS and email. 🇩🇪 [Evidence](https://europeinstead.com/tools/famulor).
 - [Featurebase](https://www.featurebase.app) - Customer support platform combining a help desk, AI agent, help center and product feedback collection. 🇪🇪 [Evidence](https://europeinstead.com/tools/featurebase).
 - [OTOBO](https://otobo.io) - Open-source service management and ticketing platform with managed hosting in Germany. 🇩🇪 [Evidence](https://europeinstead.com/tools/otobo).

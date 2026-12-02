@@ -77,8 +77,8 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 
 ## Support client
 
+- [Aveexia](https://aveexia.com/) - Plateforme d'agent IA pour les équipes de service client et les boutiques en ligne, qui répond à partir des connaissances validées de l'entreprise et passe la main à une personne ; le chat web est en service, les autres canaux dépendent de la configuration. 🇸🇪 [Preuves](https://europeinstead.com/fr/tools/aveexia).
 - [Crisp](https://crisp.chat) - Plateforme de messagerie client et de chat en direct. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/crisp).
-- [Customerly](https://customerly.io) - Logiciel de service client IA avec agent d'assistance IA, helpdesk, chat en direct et centre d'aide. 🇮🇪 [Preuves](https://europeinstead.com/fr/tools/customerly).
 - [Famulor](https://www.famulor.io) - Plateforme d'agents vocaux et de messagerie IA pour gérer les appels entrants et sortants, WhatsApp, SMS et e-mail. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/famulor).
 - [Featurebase](https://www.featurebase.app) - Plateforme de support client combinant un help desk, un agent IA, un centre d'aide et la collecte de retours produit. 🇪🇪 [Preuves](https://europeinstead.com/fr/tools/featurebase).
 - [OTOBO](https://otobo.io) - Plateforme open source de gestion de services et de tickets, avec hébergement géré en Allemagne. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/otobo).

@@ -77,8 +77,8 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 
 ## Atención al cliente
 
+- [Aveexia](https://aveexia.com/) - Plataforma de agente de IA para equipos de atención al cliente y tiendas en línea, que responde a partir del conocimiento de la empresa aprobado y pasa la conversación a una persona; el chat web está activo y los demás canales dependen de la configuración. 🇸🇪 [Pruebas](https://europeinstead.com/es/tools/aveexia).
 - [Crisp](https://crisp.chat) - Plataforma de mensajería con clientes y chat en vivo. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/crisp).
-- [Customerly](https://customerly.io) - Software de atención al cliente con IA que incluye un agente de soporte con IA, mesa de ayuda, chat en vivo y centro de ayuda. 🇮🇪 [Pruebas](https://europeinstead.com/es/tools/customerly).
 - [Famulor](https://www.famulor.io) - Plataforma de agentes de voz y mensajería con IA para gestionar llamadas entrantes y salientes, WhatsApp, SMS y correo electrónico. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/famulor).
 - [Featurebase](https://www.featurebase.app) - Plataforma de atención al cliente que combina mesa de ayuda, agente de IA, centro de ayuda y recogida de comentarios sobre el producto. 🇪🇪 [Pruebas](https://europeinstead.com/es/tools/featurebase).
 - [OTOBO](https://otobo.io) - Plataforma de código abierto para gestión de servicios y tickets, con alojamiento gestionado en Alemania. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/otobo).

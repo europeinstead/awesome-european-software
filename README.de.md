@@ -128,6 +128,7 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 
 ## Social-Media-Management
 
+- [Klarr](https://www.klarr.net/en) - KI-gestützte Software für Restaurants: Google-Eintrag, Bewertungen, Social-Media-Beiträge, Website und provisionsfreie Online-Reservierungen. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/klarr).
 - [Metricool](https://metricool.com) - Dienst für Social-Media-Management zur Planung von Beiträgen, Analysen und Berichten, Posteingang, Link-in-Bio-Seiten sowie Verwaltung von Werbeanzeigen über mehrere Netzwerke. 🇪🇸 [Nachweise](https://europeinstead.com/de/tools/metricool).
 - [Partoo](https://www.partoo.co) - Plattform für das lokale Kundenerlebnis von Unternehmen mit mehreren Standorten: Verwaltung von Standorteinträgen, Bewertungen, Umfragen und Nachrichten mit KI-Antwortagenten. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/partoo).
 - [Superbridger](https://superbridger.com) - Lädt ein Video hoch und veröffentlicht es auf Instagram, Facebook, YouTube, TikTok, LinkedIn und X, jeweils im passenden Format. 🇳🇱 [Nachweise](https://europeinstead.com/de/tools/superbridger).
@@ -319,6 +320,7 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [Fintecture](https://www.fintecture.com) - Zahlungsinstitut im Open Banking, das Sofortüberweisungen und verifizierte Auszahlungen für Händler anbietet. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/fintecture).
 - [GoCardless](https://gocardless.com) - Zahlungen per Banküberweisung und Lastschrift direkt von Bank zu Bank. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/gocardless).
 - [Liberapay](https://liberapay.com) - Gemeinnützige Plattform für wiederkehrende Spenden an Kreative und Projekte, mit Open-Source-Code. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/liberapay).
+- [Membervet](https://membervet.com) - Gesundheitsplan-Software für Tierarztpraxen: Plan-Baukasten, Online-Anmeldung, wiederkehrende Karten- und BLIK-Zahlungen über das Stripe-Konto der Praxis, Rechnungen, Erinnerungen. 🇵🇱 [Nachweise](https://europeinstead.com/de/tools/membervet).
 - [Mollie](https://www.mollie.com) - Online-Zahlungen für Unternehmen in Europa. 🇳🇱 [Nachweise](https://europeinstead.com/de/tools/mollie).
 - [Payrexx](https://payrexx.com) - Schweizer Zahlungsdienstleister für Online-, Vor-Ort- und wiederkehrende Zahlungen für kleine und mittlere Unternehmen. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/payrexx).
 - [Solvimon](https://www.solvimon.com) - Abrechnungs- und Monetarisierungsplattform für Angebote, Preisgestaltung, Nutzungsmessung und Rechnungsstellung, für Software- und KI-Unternehmen. 🇳🇱 [Nachweise](https://europeinstead.com/de/tools/solvimon).

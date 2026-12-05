@@ -128,6 +128,7 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 
 ## Gestión de redes sociales
 
+- [Klarr](https://www.klarr.net/en) - Software asistido por IA para restaurantes: ficha de Google, reseñas, publicaciones en redes sociales, sitio web y reservas en línea sin comisión. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/klarr).
 - [Metricool](https://metricool.com) - Servicio de gestión de redes sociales para programar publicaciones, analíticas e informes, bandeja de entrada, páginas link-in-bio y gestión de anuncios en varias redes. 🇪🇸 [Pruebas](https://europeinstead.com/es/tools/metricool).
 - [Partoo](https://www.partoo.co) - Plataforma de experiencia de cliente local para negocios con varias sedes: gestión de fichas, reseñas, encuestas y mensajes con agentes de respuesta con IA. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/partoo).
 - [Superbridger](https://superbridger.com) - Sube un vídeo y lo publica en Instagram, Facebook, YouTube, TikTok, LinkedIn y X, con el formato adaptado a cada plataforma. 🇳🇱 [Pruebas](https://europeinstead.com/es/tools/superbridger).
@@ -319,6 +320,7 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 - [Fintecture](https://www.fintecture.com) - Entidad de pago de banca abierta que ofrece pagos por transferencia bancaria instantánea y desembolsos verificados para comercios. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/fintecture).
 - [GoCardless](https://gocardless.com) - Pagos de banco a banco y domiciliaciones bancarias. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/gocardless).
 - [Liberapay](https://liberapay.com) - Plataforma sin ánimo de lucro para donaciones recurrentes a creadores y proyectos, con código abierto. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/liberapay).
+- [Membervet](https://membervet.com) - Software de planes de salud para clínicas veterinarias: creador de planes, alta en línea, pagos recurrentes con tarjeta y BLIK vía Stripe, facturas y recordatorios. 🇵🇱 [Pruebas](https://europeinstead.com/es/tools/membervet).
 - [Mollie](https://www.mollie.com) - Pagos en línea para empresas europeas. 🇳🇱 [Pruebas](https://europeinstead.com/es/tools/mollie).
 - [Payrexx](https://payrexx.com) - Proveedor de servicios de pago suizo para pagos en línea, presenciales y recurrentes, dirigido a pequeñas y medianas empresas. 🇨🇭 [Pruebas](https://europeinstead.com/es/tools/payrexx).
 - [Solvimon](https://www.solvimon.com) - Plataforma de facturación y monetización para presupuestos, precios, medición del uso y facturación, dirigida a empresas de software e IA. 🇳🇱 [Pruebas](https://europeinstead.com/es/tools/solvimon).

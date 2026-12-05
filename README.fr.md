@@ -128,6 +128,7 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 
 ## Gestion des réseaux sociaux
 
+- [Klarr](https://www.klarr.net/en) - Logiciel assisté par IA pour restaurants : fiche Google, avis, publications sur les réseaux sociaux, site web et réservations en ligne sans commission. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/klarr).
 - [Metricool](https://metricool.com) - Service de gestion des réseaux sociaux pour la planification de publications, les analyses et les rapports, la boîte de réception, les pages link-in-bio et la gestion des publicités sur plusieurs réseaux. 🇪🇸 [Preuves](https://europeinstead.com/fr/tools/metricool).
 - [Partoo](https://www.partoo.co) - Plateforme d'expérience client locale pour les entreprises multi-sites : gestion des fiches d'établissement, des avis, des enquêtes et des messages, avec des agents de réponse IA. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/partoo).
 - [Superbridger](https://superbridger.com) - Téléverse une vidéo et la publie sur Instagram, Facebook, YouTube, TikTok, LinkedIn et X, mise en forme pour chaque plateforme. 🇳🇱 [Preuves](https://europeinstead.com/fr/tools/superbridger).
@@ -319,6 +320,7 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 - [Fintecture](https://www.fintecture.com) - Établissement de paiement en open banking proposant des paiements par virement bancaire instantané et des décaissements vérifiés pour les marchands. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/fintecture).
 - [GoCardless](https://gocardless.com) - Paiements de banque à banque et prélèvements SEPA. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/gocardless).
 - [Liberapay](https://liberapay.com) - Plateforme à but non lucratif pour les dons récurrents aux créateurs et aux projets, avec code open source. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/liberapay).
+- [Membervet](https://membervet.com) - Logiciel de plans de santé pour cliniques vétérinaires : création de plans, inscription en ligne, paiements récurrents par carte et BLIK via Stripe, factures et rappels. 🇵🇱 [Preuves](https://europeinstead.com/fr/tools/membervet).
 - [Mollie](https://www.mollie.com) - Paiements en ligne pour les entreprises européennes. 🇳🇱 [Preuves](https://europeinstead.com/fr/tools/mollie).
 - [Payrexx](https://payrexx.com) - Prestataire de paiement suisse pour les paiements en ligne, sur place et récurrents, destiné aux petites et moyennes entreprises. 🇨🇭 [Preuves](https://europeinstead.com/fr/tools/payrexx).
 - [Solvimon](https://www.solvimon.com) - Plateforme de facturation et de monétisation pour les devis, la tarification, le comptage de l'usage et la facturation, destinée aux entreprises de logiciels et d'IA. 🇳🇱 [Preuves](https://europeinstead.com/fr/tools/solvimon).

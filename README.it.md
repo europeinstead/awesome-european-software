@@ -128,6 +128,7 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 
 ## Gestione dei social media
 
+- [Klarr](https://www.klarr.net/en) - Software assistito dall'IA per ristoranti: scheda Google, recensioni, post sui social, sito web e prenotazioni online senza commissioni. 🇫🇷 [Prove](https://europeinstead.com/it/tools/klarr).
 - [Metricool](https://metricool.com) - Servizio di social media management per la pianificazione dei post, analisi e report, casella di posta, pagine link-in-bio e gestione delle inserzioni su più social network. 🇪🇸 [Prove](https://europeinstead.com/it/tools/metricool).
 - [Partoo](https://www.partoo.co) - Piattaforma di customer experience locale per aziende con più sedi: gestione delle schede, delle recensioni, dei sondaggi e dei messaggi con agenti di risposta basati sull'IA. 🇫🇷 [Prove](https://europeinstead.com/it/tools/partoo).
 - [Superbridger](https://superbridger.com) - Carica un video e lo pubblica su Instagram, Facebook, YouTube, TikTok, LinkedIn e X, formattato per ogni piattaforma. 🇳🇱 [Prove](https://europeinstead.com/it/tools/superbridger).
@@ -319,6 +320,7 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 - [Fintecture](https://www.fintecture.com) - Istituto di pagamento open banking che offre pagamenti istantanei con bonifico bancario e rimborsi verificati per i commercianti. 🇫🇷 [Prove](https://europeinstead.com/it/tools/fintecture).
 - [GoCardless](https://gocardless.com) - Pagamenti da banca a banca e addebiti diretti. 🇫🇷 [Prove](https://europeinstead.com/it/tools/gocardless).
 - [Liberapay](https://liberapay.com) - Piattaforma senza scopo di lucro per donazioni ricorrenti a creatori e progetti, con codice open source. 🇫🇷 [Prove](https://europeinstead.com/it/tools/liberapay).
+- [Membervet](https://membervet.com) - Software di piani salute per cliniche veterinarie: creazione piani, iscrizione online, pagamenti ricorrenti con carta e BLIK via Stripe, fatture e promemoria. 🇵🇱 [Prove](https://europeinstead.com/it/tools/membervet).
 - [Mollie](https://www.mollie.com) - Pagamenti online per le imprese europee. 🇳🇱 [Prove](https://europeinstead.com/it/tools/mollie).
 - [Payrexx](https://payrexx.com) - Fornitore di servizi di pagamento svizzero per pagamenti online, di persona e ricorrenti, rivolto a piccole e medie imprese. 🇨🇭 [Prove](https://europeinstead.com/it/tools/payrexx).
 - [Solvimon](https://www.solvimon.com) - Piattaforma di fatturazione e monetizzazione per preventivi, prezzi, misurazione dell'utilizzo e fatturazione, rivolta ad aziende di software e IA. 🇳🇱 [Prove](https://europeinstead.com/it/tools/solvimon).

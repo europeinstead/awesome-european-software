@@ -128,6 +128,7 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 
 ## Social Media Management
 
+- [Klarr](https://www.klarr.net/en) - AI-assisted software for restaurants: Google listing, reviews, social posts, a website and commission-free online bookings. 🇫🇷 [Evidence](https://europeinstead.com/tools/klarr).
 - [Metricool](https://metricool.com) - Social media management service for scheduling posts, analytics and reporting, inbox, link-in-bio pages and ads management across several networks. 🇪🇸 [Evidence](https://europeinstead.com/tools/metricool).
 - [Partoo](https://www.partoo.co) - Local customer experience platform for multi-location businesses: listings management, review management, surveys and messaging with AI reply agents. 🇫🇷 [Evidence](https://europeinstead.com/tools/partoo).
 - [Superbridger](https://superbridger.com) - Uploads one video and publishes it to Instagram, Facebook, YouTube, TikTok, LinkedIn and X, formatted for each platform. 🇳🇱 [Evidence](https://europeinstead.com/tools/superbridger).
@@ -319,6 +320,7 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Fintecture](https://www.fintecture.com) - Open-banking payment institution offering instant bank transfer payments and verified disbursements for merchants. 🇫🇷 [Evidence](https://europeinstead.com/tools/fintecture).
 - [GoCardless](https://gocardless.com) - Bank-to-bank and direct debit payments. 🇫🇷 [Evidence](https://europeinstead.com/tools/gocardless).
 - [Liberapay](https://liberapay.com) - Non-profit platform for recurring donations to creators and projects, with open-source code. 🇫🇷 [Evidence](https://europeinstead.com/tools/liberapay).
+- [Membervet](https://membervet.com) - Health plan software for independent vet clinics: plan builder, online enrolment, recurring card and BLIK payments via the clinic's Stripe account, invoices and reminders. 🇵🇱 [Evidence](https://europeinstead.com/tools/membervet).
 - [Mollie](https://www.mollie.com) - Online payments for European businesses. 🇳🇱 [Evidence](https://europeinstead.com/tools/mollie).
 - [Payrexx](https://payrexx.com) - Swiss payment service provider for online, in-person and recurring payments, aimed at small and medium-sized businesses. 🇨🇭 [Evidence](https://europeinstead.com/tools/payrexx).
 - [Solvimon](https://www.solvimon.com) - Billing and monetization platform for quoting, pricing, usage metering and invoicing, aimed at software and AI companies. 🇳🇱 [Evidence](https://europeinstead.com/tools/solvimon).

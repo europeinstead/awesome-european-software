@@ -198,6 +198,7 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 
 ## Cloud-Speicher
 
+- [DediSpace](https://www.dedikam.com/dedispace/) - Dateispeicherung und -freigabe durch den französischen gemeinnützigen Verein Dedikam: Nextcloud und SFTPGo auf Servern in Frankreich, mit Backups und französischsprachigem Support. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/dedispace).
 - [Fabasoft Cloud](https://www.fabasoft.com/en/fabasphere/fabasoft-cloud) - Business-Cloud zum Speichern, Verwalten und Teilen von Dokumenten, mit Datenstandorten in Österreich, Deutschland oder der Schweiz. 🇦🇹 [Nachweise](https://europeinstead.com/de/tools/fabasoft-cloud).
 - [Filen](https://filen.io) - Ende-zu-Ende-verschlüsselter Cloud-Speicher für Dateien mit Web-, Desktop-, Mobil- und Kommandozeilen-Apps, gehostet in Deutschland. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/filen).
 - [Internxt](https://internxt.com) - Cloud-Speicherdienst mit Ende-zu-Ende-Verschlüsselung und Open-Source-Apps, dazu verwandte Werkzeuge für den Datenschutz. 🇪🇸 [Nachweise](https://europeinstead.com/de/tools/internxt).
@@ -206,7 +207,6 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [Storegate](https://www.storegate.com) - Schwedischer Dienst für Cloud-Speicher, Dateifreigabe und Computer-Backup für Privatpersonen, Unternehmen und öffentliche Stellen. 🇸🇪 [Nachweise](https://europeinstead.com/de/tools/storegate).
 - [Swisscom myCloud](https://www.mycloud.swisscom.ch) - Cloud-Speicher und Foto-Backup für Privatkunden mit kostenloser 10-GB-Stufe, Apps und WebDAV-Zugang, gespeichert in Schweizer Rechenzentren. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/swisscom-mycloud).
 - [SwissTransfer](https://www.swisstransfer.com) - Webdienst zum Versenden großer Dateien (bis zu 50 GB pro Übertragung) per Link, ohne Konto, betrieben von Infomaniak. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/swisstransfer).
-- [Syncthing](https://syncthing.net) - Open-Source-Peer-to-Peer-Dateisynchronisation zwischen Ihren eigenen Geräten, selbst gehostet, ohne zentralen Cloud-Server, der die Dateien speichert. 🇸🇪 [Nachweise](https://europeinstead.com/de/tools/syncthing).
 - [The Good Cloud](https://thegood.cloud) - Verwaltetes Nextcloud mit Hosting in den Niederlanden, mit Dateispeicher, Freigabe, Zusammenarbeit in Echtzeit und Online-Bearbeitung von Dokumenten. 🇳🇱 [Nachweise](https://europeinstead.com/de/tools/the-good-cloud).
 
 ## Dokumente und E-Signatur

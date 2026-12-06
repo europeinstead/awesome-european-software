@@ -198,6 +198,7 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 
 ## Archiviazione cloud
 
+- [DediSpace](https://www.dedikam.com/dedispace/) - Archiviazione e condivisione di file gestite dall’associazione francese senza scopo di lucro Dedikam: Nextcloud e SFTPGo su server in Francia, con backup e assistenza in francese. 🇫🇷 [Prove](https://europeinstead.com/it/tools/dedispace).
 - [Fabasoft Cloud](https://www.fabasoft.com/en/fabasphere/fabasoft-cloud) - Cloud aziendale per archiviare, gestire e condividere documenti, con sedi dei dati in Austria, Germania o Svizzera. 🇦🇹 [Prove](https://europeinstead.com/it/tools/fabasoft-cloud).
 - [Filen](https://filen.io) - Archiviazione di file in cloud cifrata end-to-end, con app web, desktop, mobili e a riga di comando, ospitata in Germania. 🇩🇪 [Prove](https://europeinstead.com/it/tools/filen).
 - [Internxt](https://internxt.com) - Servizio di archiviazione cloud cifrato end-to-end con app open source, più strumenti di privacy correlati. 🇪🇸 [Prove](https://europeinstead.com/it/tools/internxt).
@@ -206,7 +207,6 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 - [Storegate](https://www.storegate.com) - Servizio svedese di archiviazione cloud, condivisione di file e backup dei computer per privati, aziende ed enti pubblici. 🇸🇪 [Prove](https://europeinstead.com/it/tools/storegate).
 - [Swisscom myCloud](https://www.mycloud.swisscom.ch) - Archiviazione cloud e backup di foto per consumatori con un piano gratuito da 10 GB, app e accesso WebDAV, con dati archiviati in data center svizzeri. 🇨🇭 [Prove](https://europeinstead.com/it/tools/swisscom-mycloud).
 - [SwissTransfer](https://www.swisstransfer.com) - Servizio web per inviare file di grandi dimensioni (fino a 50 GB per trasferimento) tramite link, senza account, gestito da Infomaniak. 🇨🇭 [Prove](https://europeinstead.com/it/tools/swisstransfer).
-- [Syncthing](https://syncthing.net) - Sincronizzazione di file peer-to-peer open source e self-hosted tra i Suoi dispositivi, senza un server cloud centrale che conservi i file. 🇸🇪 [Prove](https://europeinstead.com/it/tools/syncthing).
 - [The Good Cloud](https://thegood.cloud) - Nextcloud gestito, ospitato nei Paesi Bassi, con archiviazione e condivisione di file, collaborazione in tempo reale e modifica di documenti online. 🇳🇱 [Prove](https://europeinstead.com/it/tools/the-good-cloud).
 
 ## Documenti e firma elettronica

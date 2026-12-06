@@ -198,6 +198,7 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 
 ## Stockage cloud
 
+- [DediSpace](https://www.dedikam.com/dedispace/) - Stockage et partage de fichiers proposés par l’association française à but non lucratif Dedikam : Nextcloud et SFTPGo sur des serveurs en France, avec sauvegardes et assistance en français. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/dedispace).
 - [Fabasoft Cloud](https://www.fabasoft.com/en/fabasphere/fabasoft-cloud) - Cloud professionnel pour stocker, gérer et partager des documents, avec des emplacements de données en Autriche, en Allemagne ou en Suisse. 🇦🇹 [Preuves](https://europeinstead.com/fr/tools/fabasoft-cloud).
 - [Filen](https://filen.io) - Stockage de fichiers dans le cloud chiffré de bout en bout, avec applications web, de bureau, mobiles et en ligne de commande, hébergé en Allemagne. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/filen).
 - [Internxt](https://internxt.com) - Service de stockage cloud chiffré de bout en bout avec applications open source, et outils de confidentialité associés. 🇪🇸 [Preuves](https://europeinstead.com/fr/tools/internxt).
@@ -206,7 +207,6 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 - [Storegate](https://www.storegate.com) - Service suédois de stockage cloud, de partage de fichiers et de sauvegarde d'ordinateurs pour les particuliers, les entreprises et les organismes publics. 🇸🇪 [Preuves](https://europeinstead.com/fr/tools/storegate).
 - [Swisscom myCloud](https://www.mycloud.swisscom.ch) - Stockage cloud et sauvegarde de photos grand public avec une offre gratuite de 10 Go, des applications et un accès WebDAV, stockés dans des centres de données suisses. 🇨🇭 [Preuves](https://europeinstead.com/fr/tools/swisscom-mycloud).
 - [SwissTransfer](https://www.swisstransfer.com) - Service web d'envoi de fichiers volumineux (jusqu'à 50 Go par transfert) par lien, sans compte, exploité par Infomaniak. 🇨🇭 [Preuves](https://europeinstead.com/fr/tools/swisstransfer).
-- [Syncthing](https://syncthing.net) - Synchronisation de fichiers pair-à-pair open source et auto-hébergée entre vos propres appareils, sans serveur cloud central qui conserve les fichiers. 🇸🇪 [Preuves](https://europeinstead.com/fr/tools/syncthing).
 - [The Good Cloud](https://thegood.cloud) - Nextcloud géré, hébergé aux Pays-Bas, avec stockage et partage de fichiers, collaboration en temps réel et édition de documents en ligne. 🇳🇱 [Preuves](https://europeinstead.com/fr/tools/the-good-cloud).
 
 ## Documents et signature électronique

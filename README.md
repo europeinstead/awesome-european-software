@@ -198,6 +198,7 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 
 ## Cloud Storage
 
+- [DediSpace](https://www.dedikam.com/dedispace/) - File storage and sharing run by the French non-profit Dedikam: Nextcloud and SFTPGo on servers in France, with backups and French-language support. 🇫🇷 [Evidence](https://europeinstead.com/tools/dedispace).
 - [Fabasoft Cloud](https://www.fabasoft.com/en/fabasphere/fabasoft-cloud) - Business cloud for storing, managing and sharing documents, with data locations in Austria, Germany or Switzerland. 🇦🇹 [Evidence](https://europeinstead.com/tools/fabasoft-cloud).
 - [Filen](https://filen.io) - End-to-end encrypted cloud file storage with web, desktop, mobile and command-line apps, hosted in Germany. 🇩🇪 [Evidence](https://europeinstead.com/tools/filen).
 - [Internxt](https://internxt.com) - End-to-end encrypted cloud storage service with open-source apps, plus related privacy tools. 🇪🇸 [Evidence](https://europeinstead.com/tools/internxt).
@@ -206,7 +207,6 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Storegate](https://www.storegate.com) - Swedish cloud storage, file sharing and computer backup service for individuals, businesses and public bodies. 🇸🇪 [Evidence](https://europeinstead.com/tools/storegate).
 - [Swisscom myCloud](https://www.mycloud.swisscom.ch) - Consumer cloud storage and photo backup with a free 10 GB tier, apps and WebDAV access, stored in Swiss data centres. 🇨🇭 [Evidence](https://europeinstead.com/tools/swisscom-mycloud).
 - [SwissTransfer](https://www.swisstransfer.com) - Web service for sending large files (up to 50 GB per transfer) by link, without an account, run by Infomaniak. 🇨🇭 [Evidence](https://europeinstead.com/tools/swisstransfer).
-- [Syncthing](https://syncthing.net) - Open-source, self-hosted peer-to-peer file synchronisation between your own devices, with no central cloud server holding the files. 🇸🇪 [Evidence](https://europeinstead.com/tools/syncthing).
 - [The Good Cloud](https://thegood.cloud) - Managed Nextcloud hosted in the Netherlands, with file storage, sharing, real-time collaboration and online document editing. 🇳🇱 [Evidence](https://europeinstead.com/tools/the-good-cloud).
 
 ## Documents and E-Signature

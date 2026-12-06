@@ -198,6 +198,7 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 
 ## Almacenamiento en la nube
 
+- [DediSpace](https://www.dedikam.com/dedispace/) - Almacenamiento y uso compartido de archivos a cargo de la asociación francesa sin ánimo de lucro Dedikam: Nextcloud y SFTPGo en servidores en Francia, con copias de seguridad y asistencia en francés. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/dedispace).
 - [Fabasoft Cloud](https://www.fabasoft.com/en/fabasphere/fabasoft-cloud) - Nube empresarial para almacenar, gestionar y compartir documentos, con ubicaciones de datos en Austria, Alemania o Suiza. 🇦🇹 [Pruebas](https://europeinstead.com/es/tools/fabasoft-cloud).
 - [Filen](https://filen.io) - Almacenamiento de archivos en la nube cifrado de extremo a extremo, con aplicaciones web, de escritorio, móviles y de línea de comandos, alojado en Alemania. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/filen).
 - [Internxt](https://internxt.com) - Servicio de almacenamiento en la nube con cifrado de extremo a extremo, con aplicaciones de código abierto, además de herramientas de privacidad relacionadas. 🇪🇸 [Pruebas](https://europeinstead.com/es/tools/internxt).
@@ -206,7 +207,6 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 - [Storegate](https://www.storegate.com) - Servicio sueco de almacenamiento en la nube, intercambio de archivos y copia de seguridad de ordenadores para particulares, empresas y organismos públicos. 🇸🇪 [Pruebas](https://europeinstead.com/es/tools/storegate).
 - [Swisscom myCloud](https://www.mycloud.swisscom.ch) - Almacenamiento en la nube y copia de seguridad de fotos para consumidores, con un nivel gratuito de 10 GB, aplicaciones y acceso WebDAV, almacenados en centros de datos suizos. 🇨🇭 [Pruebas](https://europeinstead.com/es/tools/swisscom-mycloud).
 - [SwissTransfer](https://www.swisstransfer.com) - Servicio web para enviar archivos grandes (hasta 50 GB por transferencia) mediante enlace, sin cuenta, operado por Infomaniak. 🇨🇭 [Pruebas](https://europeinstead.com/es/tools/swisstransfer).
-- [Syncthing](https://syncthing.net) - Sincronización de archivos entre pares, de código abierto y autoalojada, entre sus propios dispositivos, sin un servidor central en la nube que guarde los archivos. 🇸🇪 [Pruebas](https://europeinstead.com/es/tools/syncthing).
 - [The Good Cloud](https://thegood.cloud) - Nextcloud gestionado y alojado en los Países Bajos, con almacenamiento y uso compartido de archivos, colaboración en tiempo real y edición de documentos en línea. 🇳🇱 [Pruebas](https://europeinstead.com/es/tools/the-good-cloud).
 
 ## Documentos y firma electrónica

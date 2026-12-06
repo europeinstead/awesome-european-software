@@ -149,6 +149,7 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 ## Suivi du temps
 
 - [Crewmeister](https://crewmeister.com) - Logiciel cloud de suivi du temps, de planification des équipes et de gestion des congés pour les petites entreprises et les équipes jusqu'à 50 salariés. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/crewmeister).
+- [Dogn](https://dogn.app/en) - Suivi du temps de bureau, local d'abord, pour freelances sous Mac, Windows et Linux : minuteurs sur une frise de la journée, heures par client, feuilles de temps en CSV et PDF. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/dogn).
 - [FichMe](https://fichme.com) - Logiciel de pointage et de gestion des temps de présence pour les employeurs espagnols : pointages, plannings, absences et rapports d'heures de travail, avec application mobile, mode borne et API. 🇪🇸 [Preuves](https://europeinstead.com/fr/tools/fichme).
 - [GFOS](https://www.gfos.com) - Logiciels de gestion des ressources humaines, de gestion du temps et de présence, d'exécution de fabrication et de contrôle d'accès, proposés sur site ou en service cloud hébergé. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/gfos).
 - [Hourtick](https://hourtick.com) - Suivi du temps, tableau des tâches et messagerie d'équipe pour les équipes qui travaillent avec des agents IA. 🇩🇰 [Preuves](https://europeinstead.com/fr/tools/hourtick).

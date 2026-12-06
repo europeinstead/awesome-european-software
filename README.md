@@ -149,6 +149,7 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 ## Time Tracking
 
 - [Crewmeister](https://crewmeister.com) - Cloud time tracking, shift planning and leave planning software for small businesses and teams of up to 50 employees. 🇩🇪 [Evidence](https://europeinstead.com/tools/crewmeister).
+- [Dogn](https://dogn.app/en) - Local-first desktop time tracker for freelancers on Mac, Windows and Linux: timers on a day timeline, hours assigned to clients, CSV and PDF timesheets. 🇩🇪 [Evidence](https://europeinstead.com/tools/dogn).
 - [FichMe](https://fichme.com) - Time and attendance software for Spanish employers: clock-ins, shifts, absences and working-hours reports, with a mobile app, kiosk mode and API. 🇪🇸 [Evidence](https://europeinstead.com/tools/fichme).
 - [GFOS](https://www.gfos.com) - Workforce management, time and attendance, manufacturing execution and access control software, offered on-premises or as a hosted cloud service. 🇩🇪 [Evidence](https://europeinstead.com/tools/gfos).
 - [Hourtick](https://hourtick.com) - Time tracking, task board and team chat for teams that work with AI agents. 🇩🇰 [Evidence](https://europeinstead.com/tools/hourtick).

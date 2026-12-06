@@ -149,6 +149,7 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 ## Control horario
 
 - [Crewmeister](https://crewmeister.com) - Software en la nube para control horario, planificación de turnos y planificación de vacaciones para pequeñas empresas y equipos de hasta 50 empleados. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/crewmeister).
+- [Dogn](https://dogn.app/en) - Registro de horas de escritorio, con datos locales, para autónomos en Mac, Windows y Linux: temporizadores en una línea de tiempo diaria, horas por cliente, hojas de horas en CSV y PDF. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/dogn).
 - [FichMe](https://fichme.com) - Software de control horario y asistencia para empresas españolas: fichajes, turnos, ausencias e informes de jornada laboral, con aplicación móvil, modo kiosco y API. 🇪🇸 [Pruebas](https://europeinstead.com/es/tools/fichme).
 - [GFOS](https://www.gfos.com) - Software de gestión de personal, control horario y de asistencia, ejecución de fabricación y control de accesos, ofrecido en instalaciones propias o como servicio en la nube alojado. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/gfos).
 - [Hourtick](https://hourtick.com) - Control de tiempo, tablero de tareas y chat de equipo para equipos que trabajan con agentes de IA. 🇩🇰 [Pruebas](https://europeinstead.com/es/tools/hourtick).

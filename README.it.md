@@ -149,6 +149,7 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 ## Rilevazione presenze e ore
 
 - [Crewmeister](https://crewmeister.com) - Software cloud per la rilevazione delle presenze, la pianificazione dei turni e la pianificazione delle ferie per piccole imprese e team fino a 50 dipendenti. 🇩🇪 [Prove](https://europeinstead.com/it/tools/crewmeister).
+- [Dogn](https://dogn.app/en) - Tracciamento delle ore da desktop, con dati locali, per freelance su Mac, Windows e Linux: timer su una linea del tempo giornaliera, ore per cliente, fogli ore in CSV e PDF. 🇩🇪 [Prove](https://europeinstead.com/it/tools/dogn).
 - [FichMe](https://fichme.com) - Software di rilevazione presenze e gestione orari per datori di lavoro spagnoli: timbrature, turni, assenze e report delle ore lavorate, con app mobile, modalità kiosk e API. 🇪🇸 [Prove](https://europeinstead.com/it/tools/fichme).
 - [GFOS](https://www.gfos.com) - Software per la gestione del personale, la rilevazione di presenze e orari, l'esecuzione della produzione e il controllo accessi, offerto on-premise o come servizio cloud ospitato. 🇩🇪 [Prove](https://europeinstead.com/it/tools/gfos).
 - [Hourtick](https://hourtick.com) - Registrazione del tempo, board delle attività e chat di team per squadre che lavorano con agenti IA. 🇩🇰 [Prove](https://europeinstead.com/it/tools/hourtick).

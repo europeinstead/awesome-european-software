@@ -149,6 +149,7 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 ## Zeiterfassung
 
 - [Crewmeister](https://crewmeister.com) - Cloud-Software für Zeiterfassung, Schichtplanung und Urlaubsplanung für Kleinunternehmen und Teams mit bis zu 50 Beschäftigten. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/crewmeister).
+- [Dogn](https://dogn.app/en) - Lokal arbeitender Desktop-Zeiterfasser für Freelancer unter Mac, Windows und Linux: Timer auf einer Tages-Zeitleiste, Stunden pro Kunde, Stundennachweise als CSV und PDF. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/dogn).
 - [FichMe](https://fichme.com) - Software für Zeiterfassung und Anwesenheit für spanische Arbeitgeber: Ein- und Ausstempeln, Schichten, Abwesenheiten und Berichte zu Arbeitszeiten, mit mobiler App, Kioskmodus und API. 🇪🇸 [Nachweise](https://europeinstead.com/de/tools/fichme).
 - [GFOS](https://www.gfos.com) - Software für Personalmanagement, Zeiterfassung, Fertigungssteuerung und Zutrittskontrolle, angeboten als lokale Installation oder als gehosteter Cloud-Dienst. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/gfos).
 - [Hourtick](https://hourtick.com) - Zeiterfassung, Aufgabenboard und Team-Chat für Teams, die mit KI-Agenten arbeiten. 🇩🇰 [Nachweise](https://europeinstead.com/de/tools/hourtick).

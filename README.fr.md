@@ -77,7 +77,6 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 
 ## Support client
 
-- [Aveexia](https://aveexia.com/) - Plateforme d'agent IA pour les équipes de service client et les boutiques en ligne, qui répond à partir des connaissances validées de l'entreprise et passe la main à une personne ; le chat web est en service, les autres canaux dépendent de la configuration. 🇸🇪 [Preuves](https://europeinstead.com/fr/tools/aveexia).
 - [Crisp](https://crisp.chat) - Plateforme de messagerie client et de chat en direct. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/crisp).
 - [Famulor](https://www.famulor.io) - Plateforme d'agents vocaux et de messagerie IA pour gérer les appels entrants et sortants, WhatsApp, SMS et e-mail. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/famulor).
 - [Featurebase](https://www.featurebase.app) - Plateforme de support client combinant un help desk, un agent IA, un centre d'aide et la collecte de retours produit. 🇪🇪 [Preuves](https://europeinstead.com/fr/tools/featurebase).
@@ -86,6 +85,7 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 - [Smartsupp](https://www.smartsupp.com) - Plateforme de chat en direct et de chatbot pour sites web, avec les canaux WhatsApp, Messenger, Instagram et e-mail, ainsi que des assistants IA. 🇨🇿 [Preuves](https://europeinstead.com/fr/tools/smartsupp).
 - [Tiledesk](https://tiledesk.com) - Plateforme open source pour créer des agents IA et des chatbots avec chat en direct, transfert à un humain et support multicanal. 🇮🇹 [Preuves](https://europeinstead.com/fr/tools/tiledesk).
 - [Userlike](https://connect.lime-technologies.com/de/) - Plateforme de messagerie client (désormais commercialisée sous le nom Lime Connect) avec chat en direct, WhatsApp, boîte de réception partagée et agents IA pour le support client. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/userlike).
+- [YoureCom Cloud Arbeitsplatz](https://yourecom.de/cloud/arbeitsplatz/) - Gestion de tâches et système de tickets hébergés pour petites équipes et associations : tâches avec responsables, échéances et récurrence, et tickets de support avec statut et historique. Essai de 14 jours. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/yourecom-cloud-arbeitsplatz).
 - [Zammad](https://zammad.com) - Système de help desk et de gestion de tickets open source. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/zammad).
 
 ## E-mail marketing
@@ -106,12 +106,12 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 - [Heft](https://heft.io) - Service d'analyse de sites web sans cookies, proposant des statistiques en temps réel, dont les données sont traitées et stockées dans l'UE. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/heft).
 - [Litlyx](https://litlyx.com) - Analyse web sans cookies avec entonnoirs, événements personnalisés et rapports assistés par IA, disponible en service hébergé ou en auto-hébergement. 🇮🇹 [Preuves](https://europeinstead.com/fr/tools/litlyx).
 - [Mouseflow](https://mouseflow.com) - Analyse du comportement sur les sites web avec relecture de session, cartes de chaleur, entonnoirs et analyse des formulaires. 🇩🇰 [Preuves](https://europeinstead.com/fr/tools/mouseflow).
-- [OpenPanel](https://openpanel.dev) - Analyse web et produit open source, sans cookies, auto-hébergeable ou exploitée dans un cloud de l'UE. 🇸🇪 [Preuves](https://europeinstead.com/fr/tools/openpanel).
+- [Nordtally](https://nordtally.com) - Analyse web sans cookies hébergée chez Hetzner en Finlande, avec une offre gratuite permanente, entonnoirs, objectifs, suivi du chiffre d'affaires, API de statistiques et serveur MCP. 🇩🇰 [Preuves](https://europeinstead.com/fr/tools/nordtally).
 - [Pirsch Analytics](https://pirsch.io) - Analyse web sans cookies et respectueuse de la vie privée, avec un tableau de bord hébergé et un noyau open source. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/pirsch).
 - [Plausible Analytics](https://plausible.io) - Analyse de fréquentation web axée sur la vie privée, sans cookies. 🇪🇪 [Preuves](https://europeinstead.com/fr/tools/plausible).
 - [Simple Analytics](https://www.simpleanalytics.com) - Analyse web axée sur la vie privée et sans cookies, avec un script léger, un tableau de bord, une API et des exports de données. 🇳🇱 [Preuves](https://europeinstead.com/fr/tools/simple-analytics).
-- [Snitcher](https://www.snitcher.com) - Identifie les entreprises qui consultent un site web, affiche les pages qu'elles lisent et envoie les données vers des outils de CRM, Slack et de prospection. 🇳🇱 [Preuves](https://europeinstead.com/fr/tools/snitcher).
 - [Statable](https://statable.com) - Service d'analyse web sans cookies, avec rapports en temps réel, objectifs, entonnoirs et import depuis Google Analytics. 🇳🇱 [Preuves](https://europeinstead.com/fr/tools/statable).
+- [Statpur](https://statpur.com) - Analyse web sans cookies pour un ou plusieurs sites : visiteurs, sources de trafic, objectifs, entonnoirs et attribution optionnelle du chiffre d'affaires via Stripe, hébergée en Allemagne. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/statpur).
 - [TrustAnalytics](https://www.trustcomponent.com/en/products/analytics) - Analyse web avec sources de trafic, objectifs, entonnoirs, cartes de chaleur, relecture de sessions, Web Vitals et suivi des erreurs, sans cookies par défaut et hébergée dans l'UE. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/trustanalytics).
 
 ## SEO
@@ -138,8 +138,8 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 - [awork](https://www.awork.com) - Logiciel de gestion de projet, de planification de la capacité et de suivi du temps pour les agences. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/awork).
 - [Baserow](https://baserow.io) - Plateforme open source sans code pour créer des bases de données, des applications et des automatisations, disponible en cloud ou en auto-hébergement. 🇳🇱 [Preuves](https://europeinstead.com/fr/tools/baserow).
 - [factro](https://www.factro.de) - Logiciel de gestion de projet en mode cloud avec vues Gantt, kanban et tableau, gestion des tâches et collaboration d'équipe. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/factro).
-- [Plutio](https://www.plutio.com) - Application de gestion d'activité combinant projets, propositions, contrats, facturation, formulaires, planification et communication client pour indépendants et petites agences. 🇬🇧 [Preuves](https://europeinstead.com/fr/tools/plutio).
 - [Projektron BCS](https://www.projektron.de) - Logiciel de gestion de projet et de gestion d'entreprise couvrant la planification de projets, le suivi du temps, la planification des ressources et la facturation, proposé en cloud ou sur site. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/projektron-bcs).
+- [Raslak Hub](https://raslak.works/hub/en/) - Logiciel de gestion de services terrain, web et mobile (PWA), pour les entreprises du bâtiment et de services : devis, projets, heures, factures, portail client et assistant IA. 🇫🇮 [Preuves](https://europeinstead.com/fr/tools/raslak-hub).
 - [Super Productivity](https://super-productivity.com) - Liste de tâches, suivi du temps et planificateur quotidien open source qui stocke les données localement, avec synchronisation facultative. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/super-productivity).
 - [Taiga](https://taiga.io) - Gestion de projet agile open source avec tableaux Kanban, backlogs Scrum, suivi des tickets et wiki. 🇪🇸 [Preuves](https://europeinstead.com/fr/tools/taiga).
 - [Tenzu](https://tenzu.net) - Outil open source de gestion de projets et de tâches avec tableaux Kanban et édition collaborative en temps réel. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/tenzu).

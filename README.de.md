@@ -77,7 +77,6 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 
 ## Kundensupport
 
-- [Aveexia](https://aveexia.com/) - KI-Agent-Plattform für Kundenservice-Teams und Onlineshops, die aus freigegebenem Unternehmenswissen antwortet und an Mitarbeitende übergibt; der Web-Chat ist live, weitere Kanäle hängen von der Einrichtung ab. 🇸🇪 [Nachweise](https://europeinstead.com/de/tools/aveexia).
 - [Crisp](https://crisp.chat) - Plattform für Kundenkommunikation und Live-Chat. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/crisp).
 - [Famulor](https://www.famulor.io) - Plattform für KI-Sprach- und Nachrichtenagenten, die eingehende und ausgehende Anrufe sowie WhatsApp, SMS und E-Mail bearbeitet. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/famulor).
 - [Featurebase](https://www.featurebase.app) - Plattform für Kundensupport, die Helpdesk, KI-Agent, Hilfe-Center und die Erfassung von Produktfeedback verbindet. 🇪🇪 [Nachweise](https://europeinstead.com/de/tools/featurebase).
@@ -86,6 +85,7 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [Smartsupp](https://www.smartsupp.com) - Live-Chat- und Chatbot-Plattform für Websites, mit WhatsApp-, Messenger-, Instagram- und E-Mail-Kanälen sowie KI-Assistenten. 🇨🇿 [Nachweise](https://europeinstead.com/de/tools/smartsupp).
 - [Tiledesk](https://tiledesk.com) - Quelloffene Plattform zum Erstellen von KI-Agenten und Chatbots mit Live-Chat, Übergabe an Menschen und Support über mehrere Kanäle. 🇮🇹 [Nachweise](https://europeinstead.com/de/tools/tiledesk).
 - [Userlike](https://connect.lime-technologies.com/de/) - Plattform für Kundenkommunikation (heute als Lime Connect vertrieben) mit Live-Chat, WhatsApp, gemeinsamem Posteingang und KI-Agenten für den Kundensupport. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/userlike).
+- [YoureCom Cloud Arbeitsplatz](https://yourecom.de/cloud/arbeitsplatz/) - Gehostete Aufgabenverwaltung und Ticketsystem für kleine Teams und Vereine: Aufgaben mit Zuständigen, Fristen und Wiederholung sowie Support-Tickets mit Status und Verlauf. 14 Tage Testphase. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/yourecom-cloud-arbeitsplatz).
 - [Zammad](https://zammad.com) - Open-Source-Helpdesk- und Ticketsystem. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/zammad).
 
 ## E-Mail-Marketing
@@ -106,12 +106,12 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [Heft](https://heft.io) - Cookieloser Website-Analysedienst mit Echtzeitstatistiken, der Daten in der EU verarbeitet und speichert. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/heft).
 - [Litlyx](https://litlyx.com) - Cookiefreie Web-Analyse mit Funnels, individuellen Ereignissen und KI-gestützten Berichten, als gehosteter Dienst oder selbst betrieben verfügbar. 🇮🇹 [Nachweise](https://europeinstead.com/de/tools/litlyx).
 - [Mouseflow](https://mouseflow.com) - Verhaltensanalyse für Websites mit Session-Replay, Heatmaps, Funnels und Formularanalysen. 🇩🇰 [Nachweise](https://europeinstead.com/de/tools/mouseflow).
-- [OpenPanel](https://openpanel.dev) - Open-Source-Webanalyse und Produktanalyse ohne Cookies, selbst hostbar oder in einer EU-Cloud betrieben. 🇸🇪 [Nachweise](https://europeinstead.com/de/tools/openpanel).
+- [Nordtally](https://nordtally.com) - Cookielose Web-Analyse, gehostet bei Hetzner in Finnland, mit dauerhaft kostenlosem Tarif, Trichtern, Zielen, Umsatzerfassung, Statistik-API und MCP-Server. 🇩🇰 [Nachweise](https://europeinstead.com/de/tools/nordtally).
 - [Pirsch Analytics](https://pirsch.io) - Cookiefreie, datenschutzfreundliche Webanalyse mit gehostetem Dashboard und einem Open-Source-Kern. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/pirsch).
 - [Plausible Analytics](https://plausible.io) - Datenschutzfreundliche Webanalyse ohne Cookies. 🇪🇪 [Nachweise](https://europeinstead.com/de/tools/plausible).
 - [Simple Analytics](https://www.simpleanalytics.com) - Auf Datenschutz ausgelegte, cookielose Web-Analyse mit schlankem Skript, Dashboard, API und Datenexporten. 🇳🇱 [Nachweise](https://europeinstead.com/de/tools/simple-analytics).
-- [Snitcher](https://www.snitcher.com) - Erkennt Unternehmen, die eine Website besuchen, zeigt die gelesenen Seiten und sendet die Daten an CRM-, Slack- und Outreach-Tools. 🇳🇱 [Nachweise](https://europeinstead.com/de/tools/snitcher).
 - [Statable](https://statable.com) - Cookieloser Webanalysedienst mit Echtzeitberichten, Zielen, Trichtern und Import aus Google Analytics. 🇳🇱 [Nachweise](https://europeinstead.com/de/tools/statable).
+- [Statpur](https://statpur.com) - Cookiefreie Webanalyse für eine oder mehrere Websites: Besucher, Traffic-Quellen, Ziele, Funnels und optionale Umsatzzuordnung über Stripe, gehostet in Deutschland. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/statpur).
 - [TrustAnalytics](https://www.trustcomponent.com/en/products/analytics) - Webanalyse mit Traffic-Quellen, Zielen, Funnels, Heatmaps, Sitzungsaufzeichnung, Web Vitals und Fehlererfassung, standardmäßig ohne Cookies und in der EU gehostet. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/trustanalytics).
 
 ## SEO
@@ -138,8 +138,8 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [awork](https://www.awork.com) - Software für Projektmanagement, Kapazitätsplanung und Zeiterfassung für Agenturen. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/awork).
 - [Baserow](https://baserow.io) - Open-Source-No-Code-Plattform zum Erstellen von Datenbanken, Anwendungen und Automatisierungen, als Cloud oder selbst gehostet verfügbar. 🇳🇱 [Nachweise](https://europeinstead.com/de/tools/baserow).
 - [factro](https://www.factro.de) - Cloud-Software für Projektmanagement mit Gantt-, Kanban- und Tabellenansichten, Aufgabenverwaltung und Teamzusammenarbeit. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/factro).
-- [Plutio](https://www.plutio.com) - Geschäftsverwaltungs-App, die Projekte, Angebote, Verträge, Rechnungen, Formulare, Terminplanung und Kundenkommunikation für Freelancer und kleine Agenturen verbindet. 🇬🇧 [Nachweise](https://europeinstead.com/de/tools/plutio).
 - [Projektron BCS](https://www.projektron.de) - Projektmanagement- und Unternehmenssoftware für Projektplanung, Zeiterfassung, Ressourcenplanung und Abrechnung, als Cloud- oder On-Premises-Variante angeboten. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/projektron-bcs).
+- [Raslak Hub](https://raslak.works/hub/en/) - Webbasierte und mobile (PWA) Field-Service-Software für Bau- und Servicebetriebe: Angebote, Projekte, Stunden, Rechnungen, Kundenportal und ein KI-Assistent. 🇫🇮 [Nachweise](https://europeinstead.com/de/tools/raslak-hub).
 - [Super Productivity](https://super-productivity.com) - Quelloffene To-do-Liste, Zeiterfassung und Tagesplaner, der Daten lokal speichert, mit optionaler Synchronisierung. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/super-productivity).
 - [Taiga](https://taiga.io) - Quelloffenes agiles Projektmanagement mit Kanban-Boards, Scrum-Backlogs, Ticket-Verwaltung und Wiki. 🇪🇸 [Nachweise](https://europeinstead.com/de/tools/taiga).
 - [Tenzu](https://tenzu.net) - Quelloffenes Werkzeug für Projekt- und Aufgabenmanagement mit Kanban-Boards und gemeinsamer Bearbeitung in Echtzeit. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/tenzu).

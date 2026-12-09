@@ -77,7 +77,6 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 
 ## Atención al cliente
 
-- [Aveexia](https://aveexia.com/) - Plataforma de agente de IA para equipos de atención al cliente y tiendas en línea, que responde a partir del conocimiento de la empresa aprobado y pasa la conversación a una persona; el chat web está activo y los demás canales dependen de la configuración. 🇸🇪 [Pruebas](https://europeinstead.com/es/tools/aveexia).
 - [Crisp](https://crisp.chat) - Plataforma de mensajería con clientes y chat en vivo. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/crisp).
 - [Famulor](https://www.famulor.io) - Plataforma de agentes de voz y mensajería con IA para gestionar llamadas entrantes y salientes, WhatsApp, SMS y correo electrónico. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/famulor).
 - [Featurebase](https://www.featurebase.app) - Plataforma de atención al cliente que combina mesa de ayuda, agente de IA, centro de ayuda y recogida de comentarios sobre el producto. 🇪🇪 [Pruebas](https://europeinstead.com/es/tools/featurebase).
@@ -86,6 +85,7 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 - [Smartsupp](https://www.smartsupp.com) - Plataforma de chat en vivo y chatbot para sitios web, con canales de WhatsApp, Messenger, Instagram y correo electrónico, y asistentes de IA. 🇨🇿 [Pruebas](https://europeinstead.com/es/tools/smartsupp).
 - [Tiledesk](https://tiledesk.com) - Plataforma de código abierto para crear agentes de IA y chatbots, con chat en directo, traspaso a humanos y soporte multicanal. 🇮🇹 [Pruebas](https://europeinstead.com/es/tools/tiledesk).
 - [Userlike](https://connect.lime-technologies.com/de/) - Plataforma de mensajería con clientes (ahora comercializada como Lime Connect) con chat en vivo, WhatsApp, bandeja de entrada compartida y agentes de IA para atención al cliente. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/userlike).
+- [YoureCom Cloud Arbeitsplatz](https://yourecom.de/cloud/arbeitsplatz/) - Gestión de tareas y sistema de tickets alojados para equipos pequeños y asociaciones: tareas con responsables, plazos y recurrencia, y tickets de soporte con estado e historial. Prueba de 14 días. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/yourecom-cloud-arbeitsplatz).
 - [Zammad](https://zammad.com) - Sistema de mesa de ayuda y de tickets de código abierto. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/zammad).
 
 ## Email marketing
@@ -106,12 +106,12 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 - [Heft](https://heft.io) - Servicio de analítica web sin cookies, con estadísticas en tiempo real, cuyos datos se procesan y almacenan en la UE. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/heft).
 - [Litlyx](https://litlyx.com) - Analítica web sin cookies con embudos, eventos personalizados e informes asistidos por IA, disponible como servicio alojado o autoalojado. 🇮🇹 [Pruebas](https://europeinstead.com/es/tools/litlyx).
 - [Mouseflow](https://mouseflow.com) - Análisis del comportamiento en sitios web con reproducción de sesiones, mapas de calor, embudos y análisis de formularios. 🇩🇰 [Pruebas](https://europeinstead.com/es/tools/mouseflow).
-- [OpenPanel](https://openpanel.dev) - Analítica web y de producto de código abierto, sin cookies, autoalojable o ejecutada en una nube de la UE. 🇸🇪 [Pruebas](https://europeinstead.com/es/tools/openpanel).
+- [Nordtally](https://nordtally.com) - Analítica web sin cookies alojada en Hetzner en Finlandia, con plan gratuito permanente, embudos, objetivos, seguimiento de ingresos, API de estadísticas y servidor MCP. 🇩🇰 [Pruebas](https://europeinstead.com/es/tools/nordtally).
 - [Pirsch Analytics](https://pirsch.io) - Analítica web sin cookies y respetuosa con la privacidad, con un panel alojado y un núcleo de código abierto. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/pirsch).
 - [Plausible Analytics](https://plausible.io) - Analítica web centrada en la privacidad y sin cookies. 🇪🇪 [Pruebas](https://europeinstead.com/es/tools/plausible).
 - [Simple Analytics](https://www.simpleanalytics.com) - Analítica web centrada en la privacidad y sin cookies, con un script ligero, un panel, una API y exportación de datos. 🇳🇱 [Pruebas](https://europeinstead.com/es/tools/simple-analytics).
-- [Snitcher](https://www.snitcher.com) - Identifica las empresas que visitan un sitio web, muestra las páginas que leen y envía los datos a herramientas de CRM, Slack y prospección comercial. 🇳🇱 [Pruebas](https://europeinstead.com/es/tools/snitcher).
 - [Statable](https://statable.com) - Servicio de analítica web sin cookies, con informes en tiempo real, objetivos, embudos e importación desde Google Analytics. 🇳🇱 [Pruebas](https://europeinstead.com/es/tools/statable).
+- [Statpur](https://statpur.com) - Analítica web sin cookies para uno o varios sitios: visitantes, fuentes de tráfico, objetivos, embudos y atribución opcional de ingresos mediante Stripe, alojada en Alemania. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/statpur).
 - [TrustAnalytics](https://www.trustcomponent.com/en/products/analytics) - Analítica web con fuentes de tráfico, objetivos, embudos, mapas de calor, repetición de sesiones, Web Vitals y seguimiento de errores, sin cookies por defecto y alojada en la UE. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/trustanalytics).
 
 ## SEO
@@ -138,8 +138,8 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 - [awork](https://www.awork.com) - Software de gestión de proyectos, planificación de capacidad y control de tiempo para agencias. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/awork).
 - [Baserow](https://baserow.io) - Plataforma de código abierto sin código para crear bases de datos, aplicaciones y automatizaciones, disponible en nube o autoalojada. 🇳🇱 [Pruebas](https://europeinstead.com/es/tools/baserow).
 - [factro](https://www.factro.de) - Software de gestión de proyectos en la nube con vistas de Gantt, kanban y tablas, gestión de tareas y colaboración en equipo. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/factro).
-- [Plutio](https://www.plutio.com) - App de gestión empresarial que combina proyectos, propuestas, contratos, facturación, formularios, programación y comunicación con clientes para autónomos y pequeñas agencias. 🇬🇧 [Pruebas](https://europeinstead.com/es/tools/plutio).
 - [Projektron BCS](https://www.projektron.de) - Software de gestión de proyectos y empresarial que cubre planificación de proyectos, registro de tiempos, planificación de recursos y facturación, disponible en nube o en local. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/projektron-bcs).
+- [Raslak Hub](https://raslak.works/hub/en/) - Software de gestión de servicios de campo, web y móvil (PWA), para empresas de construcción y servicios: presupuestos, proyectos, horas, facturas, portal de clientes y un asistente de IA. 🇫🇮 [Pruebas](https://europeinstead.com/es/tools/raslak-hub).
 - [Super Productivity](https://super-productivity.com) - Lista de tareas, registrador de tiempo y planificador diario de código abierto que almacena los datos en local, con sincronización opcional. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/super-productivity).
 - [Taiga](https://taiga.io) - Gestión de proyectos ágil de código abierto con tableros Kanban, backlogs Scrum, seguimiento de incidencias y wiki. 🇪🇸 [Pruebas](https://europeinstead.com/es/tools/taiga).
 - [Tenzu](https://tenzu.net) - Herramienta de código abierto para gestión de proyectos y tareas, con tableros Kanban y edición colaborativa en tiempo real. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/tenzu).

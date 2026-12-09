@@ -77,7 +77,6 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 
 ## Customer Support
 
-- [Aveexia](https://aveexia.com/) - AI agent platform for customer-service teams and online stores that answers from approved business knowledge and hands over to a person; web chat is live, other channels depend on setup. 🇸🇪 [Evidence](https://europeinstead.com/tools/aveexia).
 - [Crisp](https://crisp.chat) - Customer messaging and live chat platform. 🇫🇷 [Evidence](https://europeinstead.com/tools/crisp).
 - [Famulor](https://www.famulor.io) - AI voice and messaging agent platform for handling inbound and outbound calls, WhatsApp, SMS and email. 🇩🇪 [Evidence](https://europeinstead.com/tools/famulor).
 - [Featurebase](https://www.featurebase.app) - Customer support platform combining a help desk, AI agent, help center and product feedback collection. 🇪🇪 [Evidence](https://europeinstead.com/tools/featurebase).
@@ -86,6 +85,7 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Smartsupp](https://www.smartsupp.com) - Live chat and chatbot platform for websites, with WhatsApp, Messenger, Instagram and email channels and AI assistants. 🇨🇿 [Evidence](https://europeinstead.com/tools/smartsupp).
 - [Tiledesk](https://tiledesk.com) - Open-source platform for building AI agents and chatbots with live chat, human handoff and multichannel support. 🇮🇹 [Evidence](https://europeinstead.com/tools/tiledesk).
 - [Userlike](https://connect.lime-technologies.com/de/) - Customer messaging platform (now sold as Lime Connect) with live chat, WhatsApp, a shared inbox and AI agents for customer support. 🇩🇪 [Evidence](https://europeinstead.com/tools/userlike).
+- [YoureCom Cloud Arbeitsplatz](https://yourecom.de/cloud/arbeitsplatz/) - Hosted task management and ticketing for small teams and clubs: tasks with owners, deadlines and recurring tasks, and support tickets with status and history. 14-day trial. 🇩🇪 [Evidence](https://europeinstead.com/tools/yourecom-cloud-arbeitsplatz).
 - [Zammad](https://zammad.com) - Open-source helpdesk and ticketing system. 🇩🇪 [Evidence](https://europeinstead.com/tools/zammad).
 
 ## Email Marketing
@@ -106,12 +106,12 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Heft](https://heft.io) - Cookieless website analytics service with real-time statistics, processed and stored in the EU. 🇩🇪 [Evidence](https://europeinstead.com/tools/heft).
 - [Litlyx](https://litlyx.com) - Cookieless web analytics with funnels, custom events and AI-assisted reports, available as a hosted service or self-hosted. 🇮🇹 [Evidence](https://europeinstead.com/tools/litlyx).
 - [Mouseflow](https://mouseflow.com) - Website behaviour analytics with session replay, heatmaps, funnels and form analytics. 🇩🇰 [Evidence](https://europeinstead.com/tools/mouseflow).
-- [OpenPanel](https://openpanel.dev) - Open-source web and product analytics, cookie-less, self-hostable or run in an EU cloud. 🇸🇪 [Evidence](https://europeinstead.com/tools/openpanel).
+- [Nordtally](https://nordtally.com) - Cookieless web analytics hosted on Hetzner in Finland, with a permanent free plan, funnels, goals, revenue tracking, a stats API and an MCP server. 🇩🇰 [Evidence](https://europeinstead.com/tools/nordtally).
 - [Pirsch Analytics](https://pirsch.io) - Cookie-free, privacy-friendly web analytics with a hosted dashboard and an open-source core. 🇩🇪 [Evidence](https://europeinstead.com/tools/pirsch).
 - [Plausible Analytics](https://plausible.io) - Privacy-focused web analytics without cookies. 🇪🇪 [Evidence](https://europeinstead.com/tools/plausible).
 - [Simple Analytics](https://www.simpleanalytics.com) - Privacy-focused, cookieless web analytics with a lightweight script, a dashboard, an API and data exports. 🇳🇱 [Evidence](https://europeinstead.com/tools/simple-analytics).
-- [Snitcher](https://www.snitcher.com) - Identifies the companies visiting a website, shows the pages they read and sends the data to CRM, Slack and outreach tools. 🇳🇱 [Evidence](https://europeinstead.com/tools/snitcher).
 - [Statable](https://statable.com) - Cookieless web analytics service with real-time reports, goals, funnels and Google Analytics import. 🇳🇱 [Evidence](https://europeinstead.com/tools/statable).
+- [Statpur](https://statpur.com) - Cookieless web analytics for one or more websites: visitors, traffic sources, goals, funnels and optional Stripe revenue attribution, hosted in Germany. 🇩🇪 [Evidence](https://europeinstead.com/tools/statpur).
 - [TrustAnalytics](https://www.trustcomponent.com/en/products/analytics) - Web analytics with traffic sources, goals, funnels, heatmaps, session replay, Web Vitals and error tracking, cookieless by default and hosted in the EU. 🇩🇪 [Evidence](https://europeinstead.com/tools/trustanalytics).
 
 ## SEO
@@ -138,8 +138,8 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [awork](https://www.awork.com) - Project management, capacity planning and time tracking software for agencies. 🇩🇪 [Evidence](https://europeinstead.com/tools/awork).
 - [Baserow](https://baserow.io) - Open-source no-code platform for building databases, applications and automations, available as cloud or self-hosted. 🇳🇱 [Evidence](https://europeinstead.com/tools/baserow).
 - [factro](https://www.factro.de) - Cloud project management software with Gantt, kanban and table views, task management and team collaboration. 🇩🇪 [Evidence](https://europeinstead.com/tools/factro).
-- [Plutio](https://www.plutio.com) - Business management app combining projects, proposals, contracts, invoicing, forms, scheduling and client communication for freelancers and small agencies. 🇬🇧 [Evidence](https://europeinstead.com/tools/plutio).
 - [Projektron BCS](https://www.projektron.de) - Project management and business software covering project planning, time tracking, resource planning and billing, offered as cloud or on-premises. 🇩🇪 [Evidence](https://europeinstead.com/tools/projektron-bcs).
+- [Raslak Hub](https://raslak.works/hub/en/) - Web and mobile (PWA) field service software for construction and service companies: quotes, projects, hours, invoices, client portal and an AI assistant. 🇫🇮 [Evidence](https://europeinstead.com/tools/raslak-hub).
 - [Super Productivity](https://super-productivity.com) - Open-source to-do list, time tracker and daily planner that stores data locally, with optional sync. 🇩🇪 [Evidence](https://europeinstead.com/tools/super-productivity).
 - [Taiga](https://taiga.io) - Open-source agile project management with Kanban boards, Scrum backlogs, issue tracking and a wiki. 🇪🇸 [Evidence](https://europeinstead.com/tools/taiga).
 - [Tenzu](https://tenzu.net) - Open-source project and task management tool with Kanban boards and real-time collaborative editing. 🇫🇷 [Evidence](https://europeinstead.com/tools/tenzu).

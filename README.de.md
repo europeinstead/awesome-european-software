@@ -41,7 +41,6 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 
 ## Terminplanung
 
-- [Agenda.ch](https://www.agenda.ch) - Online-Terminbuchung und Terminplanung für Fachleute in der Schweiz, mit Selbstbuchung für Kunden. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/agenda-ch).
 - [anny](https://anny.co) - Buchungssystem für Termine, Räume, Arbeitsplätze, Ausstattung und Veranstaltungen, mit Online-Buchungsseiten und Kalendersynchronisation. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/anny).
 - [Appointedd](https://www.appointedd.com) - Software für Online-Buchung und Terminplanung für Unternehmen, mit Selbstbuchung durch Kunden, individuellen Buchungsfragen, offener API und Integrationen. 🇬🇧 [Nachweise](https://europeinstead.com/de/tools/appointedd).
 - [Doodle](https://doodle.com) - Online-Terminplaner mit Gruppenumfragen, Buchungsseiten, Anmeldelisten und kalenderbasiertem Teilen der Verfügbarkeit. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/doodle).
@@ -49,6 +48,7 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [lemcal](https://www.lemcal.com) - Terminplanungs-Werkzeug, das sich mit Google- oder Microsoft-Kalendern verbindet, damit Personen Zeitfenster über einen Link buchen können. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/lemcal).
 - [meetergo](https://meetergo.com) - Terminbuchungsplattform mit Kalenderlinks, Teamplanung, Nachrichten, Angeboten, elektronischen Signaturen und Zeiterfassung. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/meetergo).
 - [Planyo](https://www.planyo.com/) - Online-Reservierungs- und Buchungssystem für Vermietungen, Veranstaltungsorte, Kurse und andere buchbare Ressourcen. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/planyo).
+- [Rezervomat](https://rezervomat.eu/en/) - Online-Buchungssystem für terminbasierte Kleinunternehmen mit Teamkalender, Erinnerungen, Buchungsseite und Website-Widget. 🇸🇰 [Nachweise](https://europeinstead.com/de/tools/rezervomat).
 - [SuperSaaS](https://www.supersaas.com) - Online-Buchungs- und Terminplanungssoftware für Termine, Kurse, Räume und Vermietungen. 🇳🇱 [Nachweise](https://europeinstead.com/de/tools/supersaas).
 - [Zitli](https://zitli.ch) - Terminplanung, speziell für die Schweiz entwickelt. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/zitli).
 
@@ -120,6 +120,7 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [JetOctopus](https://jetoctopus.com) - Cloud-basierte Plattform für technisches SEO, die einen Website-Crawler, Server-Log-Analyse und Search-Console-Daten für große Websites verbindet. 🇪🇪 [Nachweise](https://europeinstead.com/de/tools/jetoctopus).
 - [Localistico](https://localistico.com) - Lokale Marketing-Plattform für Marken mit mehreren Standorten: Einträge, Standortseiten, Bewertungen, lokale Analysen, Anzeigen und Beiträge. 🇬🇧 [Nachweise](https://europeinstead.com/de/tools/localistico).
 - [Morningscore](https://morningscore.io) - Webbasiertes SEO- und KI-Suchsichtbarkeits-Tool mit Ranking-Tracking, Website-Gesundheitsprüfungen und Backlink-Analyse. 🇩🇰 [Nachweise](https://europeinstead.com/de/tools/morningscore).
+- [Moso](https://gomoso.ai) - KI-Marketing-Arbeitsbereich für B2B-Teams: verfolgt Google-Rankings und die Sichtbarkeit in KI-Antworten, entwirft SEO-Inhalte und verwaltet Google Ads; Änderungen an verbundenen Tools laufen erst nach Freigabe. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/moso).
 - [PageRangers](https://pagerangers.com) - SEO-Software mit einer Suite für technisches SEO, einer Content-Suite und einer Suite für KI-Sichtbarkeit, mit API-Zugang und Datenexport. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/pagerangers).
 - [Semji](https://semji.com) - Plattform für generative Sichtbarkeit, die die Markensichtbarkeit in KI-Assistenten und Google verfolgt sowie Inhalte erstellt und in ein CMS veröffentlicht. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/semji).
 - [Seolyzer](https://seolyzer.io) - Plattform für technisches SEO mit Website-Crawler, Analyse von Server-Logdateien und Querauswertung, verfügbar als SaaS und über eine API. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/seolyzer).
@@ -213,7 +214,6 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 
 - [Contractbook](https://contractbook.com) - Software für Vertragsmanagement: Verträge erstellen, gemeinsam bearbeiten, elektronisch signieren und speichern, mit KI-gestützter Datenextraktion. 🇩🇰 [Nachweise](https://europeinstead.com/de/tools/contractbook).
 - [docurex](https://www.docurex.com) - Virtueller Datenraum für M&A, Due Diligence und Dokumentenaustausch mit granularen Zugriffsrechten, Audit-Protokollen und KI-Dokumentenanalyse, gehostet in Deutschland. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/docurex).
-- [ecoDMS](https://www.ecodms.de) - Software für Dokumentenmanagement und Archivierung von Rechnungen, Belegen und E-Mails mit Workflows, selbst betrieben oder als gehosteter Dienst. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/ecodms).
 - [Fabasoft Contracts](https://www.fabasoft.com/en/products/fabasoft-contracts) - Software für Vertragsmanagement mit Klausel- und Vorlagenbibliotheken, KI-gestützter Vertragsanalyse und Genehmigungsworkflows. 🇦🇹 [Nachweise](https://europeinstead.com/de/tools/fabasoft-contracts).
 - [FP Sign](https://www.fp-sign.com) - Cloud-Dienst für elektronische Signaturen mit einfacher, fortgeschrittener und qualifizierter Signatur nach eIDAS. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/fp-sign).
 - [fynk](https://fynk.com) - Vertragsmanagement-Software zum Erstellen, Prüfen, Verhandeln, Nachverfolgen und elektronischen Signieren von Verträgen, mit einem KI-Assistenten. 🇦🇹 [Nachweise](https://europeinstead.com/de/tools/fynk).
@@ -221,10 +221,12 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [Kendox](https://www.kendox.com) - Plattform für Dokumentenmanagement und Prozessautomatisierung (Kendox InfoShare), angeboten als Cloud- oder On-Premises-Software. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/kendox).
 - [Penneo](https://penneo.com) - Plattform für digitale Signaturen mit Identitätsprüfung und Datenerfassung, betrieben als qualifizierter Vertrauensdiensteanbieter in der EU. 🇩🇰 [Nachweise](https://europeinstead.com/de/tools/penneo).
 - [sproof](https://www.sproof.com) - Dienst für elektronische Signaturen und eID-Identitätsprüfung für Unternehmen, mit qualifizierten und fortgeschrittenen Signaturen nach eIDAS. 🇦🇹 [Nachweise](https://europeinstead.com/de/tools/sproof).
+- [Validature](https://validature.com) - Dienst für elektronische Signaturen mit einfachen und fortgeschrittenen Signaturen, Vorlagen, Formularen, Massenversand, KI-Feldplatzierung und optional Ende-zu-Ende-verschlüsselten Dokumenten, gehostet in Frankreich. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/validature).
 
 ## Übersetzung
 
 - [Gridly](https://www.gridly.com) - Lokalisierungsplattform, die ein mehrsprachiges Content-Management-System, Übersetzungsmanagement und computergestützte Übersetzung kombiniert. 🇸🇪 [Nachweise](https://europeinstead.com/de/tools/gridly).
+- [Lionrapid](https://www.lionrapid.com) - Übersetzungsplattform mit CAT-Editor, Translation Memory und Glossaren für Dokumente, Untertitel und Software-Strings sowie einem Edge-Proxy, der übersetzte Websites ausliefert. 🇫🇮 [Nachweise](https://europeinstead.com/de/tools/lionrapid).
 - [Scriptix](https://scriptix.io) - Plattform für Spracherkennung, Untertitelung und maschinelle Übersetzung von Transkripten und Untertiteln, in der Cloud oder lokal verfügbar. 🇳🇱 [Nachweise](https://europeinstead.com/de/tools/scriptix).
 - [Systran](https://www.systransoft.com) - Maschinelle Übersetzungssoftware als SaaS, API, Private Cloud und lokale Server für Dokumente und Texte, mit anpassbaren Übersetzungsmodellen. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/systran).
 - [Translate5](https://www.translate5.net) - Plattform für Übersetzungsmanagement mit KI-gestützter Übersetzung, Terminologieverwaltung und REST-API, in der Cloud oder vor Ort betrieben. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/translate5).

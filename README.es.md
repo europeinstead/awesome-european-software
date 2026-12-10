@@ -41,7 +41,6 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 
 ## Agendamiento de citas
 
-- [Agenda.ch](https://www.agenda.ch) - Aplicación en línea de reserva de citas y programación para profesionales en Suiza, con autorreserva por parte de los clientes. 🇨🇭 [Pruebas](https://europeinstead.com/es/tools/agenda-ch).
 - [anny](https://anny.co) - Sistema de reservas para citas, salas, puestos de trabajo, equipos y eventos, con páginas de reserva en línea y sincronización de calendario. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/anny).
 - [Appointedd](https://www.appointedd.com) - Software de reservas y programación en línea para empresas, con reserva autogestionada por el cliente, preguntas de reserva personalizadas, API abierta e integraciones. 🇬🇧 [Pruebas](https://europeinstead.com/es/tools/appointedd).
 - [Doodle](https://doodle.com) - Herramienta de programación en línea con encuestas de grupo, páginas de reserva, hojas de inscripción y uso compartido de disponibilidad basado en calendario. 🇨🇭 [Pruebas](https://europeinstead.com/es/tools/doodle).
@@ -49,6 +48,7 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 - [lemcal](https://www.lemcal.com) - Herramienta de programación de reuniones que se conecta a calendarios de Google o Microsoft para que las personas reserven franjas horarias mediante un enlace. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/lemcal).
 - [meetergo](https://meetergo.com) - Plataforma de reserva de citas con enlaces de calendario, programación de equipos, mensajería, presupuestos, firmas electrónicas y control horario. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/meetergo).
 - [Planyo](https://www.planyo.com/) - Sistema de reservas y citas en línea para alquileres, espacios, clases y otros recursos reservables. 🇨🇭 [Pruebas](https://europeinstead.com/es/tools/planyo).
+- [Rezervomat](https://rezervomat.eu/en/) - Sistema de reservas en línea para pequeñas empresas que trabajan con cita previa, con calendario de equipo, recordatorios, página de reservas y widget para sitios web. 🇸🇰 [Pruebas](https://europeinstead.com/es/tools/rezervomat).
 - [SuperSaaS](https://www.supersaas.com) - Software de reservas en línea y programación de citas para citas, clases, salas y alquileres. 🇳🇱 [Pruebas](https://europeinstead.com/es/tools/supersaas).
 - [Zitli](https://zitli.ch) - Herramienta de programación de citas diseñada para Suiza. 🇨🇭 [Pruebas](https://europeinstead.com/es/tools/zitli).
 
@@ -120,6 +120,7 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 - [JetOctopus](https://jetoctopus.com) - Plataforma de SEO técnico en la nube que combina un rastreador de sitios, el análisis de registros del servidor y datos de Search Console para sitios web grandes. 🇪🇪 [Pruebas](https://europeinstead.com/es/tools/jetoctopus).
 - [Localistico](https://localistico.com) - Plataforma de marketing local para marcas con varias sedes: fichas, páginas de tiendas, reseñas, analítica local, anuncios y publicaciones. 🇬🇧 [Pruebas](https://europeinstead.com/es/tools/localistico).
 - [Morningscore](https://morningscore.io) - Herramienta web de SEO y visibilidad en búsquedas de IA, con seguimiento de posiciones, comprobaciones de salud del sitio y análisis de backlinks. 🇩🇰 [Pruebas](https://europeinstead.com/es/tools/morningscore).
+- [Moso](https://gomoso.ai) - Espacio de trabajo de marketing con IA para equipos B2B: sigue las posiciones en Google y la visibilidad en respuestas de IA, redacta contenido SEO y gestiona Google Ads; los cambios en las herramientas conectadas solo se ejecutan tras su aprobación. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/moso).
 - [PageRangers](https://pagerangers.com) - Software de SEO con una suite de SEO técnico, una suite de contenidos y una suite de visibilidad en IA, con acceso a la API y exportación de datos. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/pagerangers).
 - [Semji](https://semji.com) - Plataforma de visibilidad generativa que monitoriza la visibilidad de la marca en asistentes de IA y en Google, y que produce y publica contenido en un CMS. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/semji).
 - [Seolyzer](https://seolyzer.io) - Plataforma de SEO técnico con rastreador de sitios web, análisis de registros del servidor y análisis cruzado, disponible como SaaS y a través de una API. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/seolyzer).
@@ -213,7 +214,6 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 
 - [Contractbook](https://contractbook.com) - Software de gestión de contratos para redactar, colaborar, firmar electrónicamente y almacenar contratos, con extracción de datos mediante IA. 🇩🇰 [Pruebas](https://europeinstead.com/es/tools/contractbook).
 - [docurex](https://www.docurex.com) - Sala de datos virtual para fusiones y adquisiciones, due diligence y compartición de documentos, con derechos de acceso granulares, registros de auditoría y análisis de documentos con IA, alojada en Alemania. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/docurex).
-- [ecoDMS](https://www.ecodms.de) - Software de gestión documental y archivo para facturas, recibos y correo electrónico, con flujos de trabajo, en instalación propia o como servicio alojado. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/ecodms).
 - [Fabasoft Contracts](https://www.fabasoft.com/en/products/fabasoft-contracts) - Software de gestión de contratos con bibliotecas de cláusulas y plantillas, análisis de contratos asistido por IA y flujos de aprobación. 🇦🇹 [Pruebas](https://europeinstead.com/es/tools/fabasoft-contracts).
 - [FP Sign](https://www.fp-sign.com) - Servicio de firma electrónica en la nube que ofrece firmas simples, avanzadas y cualificadas conforme a eIDAS. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/fp-sign).
 - [fynk](https://fynk.com) - Software de gestión de contratos para crear, revisar, negociar, hacer seguimiento y firmar electrónicamente acuerdos, con un asistente de IA. 🇦🇹 [Pruebas](https://europeinstead.com/es/tools/fynk).
@@ -221,10 +221,12 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 - [Kendox](https://www.kendox.com) - Plataforma de gestión documental y automatización de procesos (Kendox InfoShare) ofrecida como software en la nube o en las instalaciones. 🇨🇭 [Pruebas](https://europeinstead.com/es/tools/kendox).
 - [Penneo](https://penneo.com) - Plataforma de firma digital con verificación de identidad y recogida de datos, operada como prestador de servicios de confianza cualificado en la UE. 🇩🇰 [Pruebas](https://europeinstead.com/es/tools/penneo).
 - [sproof](https://www.sproof.com) - Servicio de firma electrónica y verificación de identidad eID para empresas, con firmas cualificadas y avanzadas conforme a eIDAS. 🇦🇹 [Pruebas](https://europeinstead.com/es/tools/sproof).
+- [Validature](https://validature.com) - Servicio de firma electrónica con firmas simples y avanzadas, plantillas, formularios, envío masivo, colocación de campos con IA y documentos cifrados de extremo a extremo opcionales, alojado en Francia. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/validature).
 
 ## Traducción
 
 - [Gridly](https://www.gridly.com) - Plataforma de localización que combina un sistema de gestión de contenidos multilingüe, gestión de traducciones y traducción asistida por ordenador. 🇸🇪 [Pruebas](https://europeinstead.com/es/tools/gridly).
+- [Lionrapid](https://www.lionrapid.com) - Plataforma de traducción con editor CAT, memoria de traducción y glosarios para documentos, subtítulos y cadenas de software, y un proxy perimetral que sirve sitios web traducidos. 🇫🇮 [Pruebas](https://europeinstead.com/es/tools/lionrapid).
 - [Scriptix](https://scriptix.io) - Plataforma de conversión de voz a texto, subtitulado y traducción automática para transcripciones y subtítulos, ofrecida en la nube o en local. 🇳🇱 [Pruebas](https://europeinstead.com/es/tools/scriptix).
 - [Systran](https://www.systransoft.com) - Software de traducción automática: SaaS, API, nube privada y servidores locales para documentos y textos, con modelos de traducción personalizables. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/systran).
 - [Translate5](https://www.translate5.net) - Plataforma de gestión de traducción con traducción asistida por IA, gestión terminológica y API REST, ejecutada en la nube o en local. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/translate5).

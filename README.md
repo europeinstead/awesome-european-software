@@ -41,7 +41,6 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 
 ## Scheduling
 
-- [Agenda.ch](https://www.agenda.ch) - Online appointment booking and scheduling application for professionals in Switzerland, with client self-booking. 🇨🇭 [Evidence](https://europeinstead.com/tools/agenda-ch).
 - [anny](https://anny.co) - Booking system for appointments, rooms, desks, equipment and events, with online booking pages and calendar sync. 🇩🇪 [Evidence](https://europeinstead.com/tools/anny).
 - [Appointedd](https://www.appointedd.com) - Online booking and scheduling software for businesses, with customer self-booking, custom booking questions, an open API and integrations. 🇬🇧 [Evidence](https://europeinstead.com/tools/appointedd).
 - [Doodle](https://doodle.com) - Online scheduling tool with group polls, booking pages, sign-up sheets and calendar-based availability sharing. 🇨🇭 [Evidence](https://europeinstead.com/tools/doodle).
@@ -49,6 +48,7 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [lemcal](https://www.lemcal.com) - Meeting scheduling tool that connects to Google or Microsoft calendars so people can book time slots through a link. 🇫🇷 [Evidence](https://europeinstead.com/tools/lemcal).
 - [meetergo](https://meetergo.com) - Appointment booking platform with calendar links, team scheduling, messaging, quotes, e-signatures and time tracking. 🇩🇪 [Evidence](https://europeinstead.com/tools/meetergo).
 - [Planyo](https://www.planyo.com/) - Online reservation and booking system for rentals, venues, classes and other bookable resources. 🇨🇭 [Evidence](https://europeinstead.com/tools/planyo).
+- [Rezervomat](https://rezervomat.eu/en/) - Online booking system for appointment-based small businesses, with team calendar, reminders, booking page and website widget. 🇸🇰 [Evidence](https://europeinstead.com/tools/rezervomat).
 - [SuperSaaS](https://www.supersaas.com) - Online booking and appointment scheduling software for appointments, classes, rooms and rentals. 🇳🇱 [Evidence](https://europeinstead.com/tools/supersaas).
 - [Zitli](https://zitli.ch) - Appointment scheduling built for Switzerland. 🇨🇭 [Evidence](https://europeinstead.com/tools/zitli).
 
@@ -120,6 +120,7 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [JetOctopus](https://jetoctopus.com) - Cloud technical SEO platform combining a site crawler, server log analysis and Search Console data for large websites. 🇪🇪 [Evidence](https://europeinstead.com/tools/jetoctopus).
 - [Localistico](https://localistico.com) - Local marketing platform for multi-location brands: listings, store pages, reviews, local analytics, ads and posts. 🇬🇧 [Evidence](https://europeinstead.com/tools/localistico).
 - [Morningscore](https://morningscore.io) - Web-based SEO and AI-search visibility tool with rank tracking, site health checks and backlink analysis. 🇩🇰 [Evidence](https://europeinstead.com/tools/morningscore).
+- [Moso](https://gomoso.ai) - AI marketing workspace for B2B teams that tracks Google rankings and AI-answer visibility, drafts SEO content and manages Google Ads; changes to connected tools run only after approval. 🇫🇷 [Evidence](https://europeinstead.com/tools/moso).
 - [PageRangers](https://pagerangers.com) - SEO software with a technical SEO suite, a content suite and an AI visibility suite, with API access and data export. 🇩🇪 [Evidence](https://europeinstead.com/tools/pagerangers).
 - [Semji](https://semji.com) - Generative visibility platform that tracks brand visibility in AI assistants and Google, and produces and publishes content to a CMS. 🇫🇷 [Evidence](https://europeinstead.com/tools/semji).
 - [Seolyzer](https://seolyzer.io) - Technical SEO platform with a website crawler, server log analysis and cross-analysis, available as SaaS and through an API. 🇫🇷 [Evidence](https://europeinstead.com/tools/seolyzer).
@@ -213,7 +214,6 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 
 - [Contractbook](https://contractbook.com) - Contract management software for drafting, collaborating on, e-signing and storing contracts, with AI data extraction. 🇩🇰 [Evidence](https://europeinstead.com/tools/contractbook).
 - [docurex](https://www.docurex.com) - Virtual data room for M&A, due diligence and document sharing, with granular access rights, audit logs and AI document analysis, hosted in Germany. 🇩🇪 [Evidence](https://europeinstead.com/tools/docurex).
-- [ecoDMS](https://www.ecodms.de) - Document management and archiving software for invoices, receipts and email, with workflows, self-run or as a hosted service. 🇩🇪 [Evidence](https://europeinstead.com/tools/ecodms).
 - [Fabasoft Contracts](https://www.fabasoft.com/en/products/fabasoft-contracts) - Contract management software with clause and template libraries, AI-supported contract analysis and approval workflows. 🇦🇹 [Evidence](https://europeinstead.com/tools/fabasoft-contracts).
 - [FP Sign](https://www.fp-sign.com) - Cloud electronic signature service offering simple, advanced and qualified signatures under eIDAS. 🇩🇪 [Evidence](https://europeinstead.com/tools/fp-sign).
 - [fynk](https://fynk.com) - Contract management software for creating, reviewing, negotiating, tracking and e-signing agreements, with an AI assistant. 🇦🇹 [Evidence](https://europeinstead.com/tools/fynk).
@@ -221,10 +221,12 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Kendox](https://www.kendox.com) - Document management and process automation platform (Kendox InfoShare) offered as cloud or on-premises software. 🇨🇭 [Evidence](https://europeinstead.com/tools/kendox).
 - [Penneo](https://penneo.com) - Digital signing platform with identity verification and data collection, operating as an EU qualified trust service provider. 🇩🇰 [Evidence](https://europeinstead.com/tools/penneo).
 - [sproof](https://www.sproof.com) - Electronic signature and eID identity verification service for businesses, with qualified and advanced signatures under eIDAS. 🇦🇹 [Evidence](https://europeinstead.com/tools/sproof).
+- [Validature](https://validature.com) - Electronic signature service with simple and advanced signatures, templates, forms, bulk send, AI field placement and optional end-to-end encrypted documents, hosted in France. 🇫🇷 [Evidence](https://europeinstead.com/tools/validature).
 
 ## Translation
 
 - [Gridly](https://www.gridly.com) - Localization platform combining a multilingual content management system, translation management and computer-assisted translation. 🇸🇪 [Evidence](https://europeinstead.com/tools/gridly).
+- [Lionrapid](https://www.lionrapid.com) - Translation platform with CAT editor, translation memory and glossaries for documents, subtitles and software strings, plus an edge proxy that serves translated websites. 🇫🇮 [Evidence](https://europeinstead.com/tools/lionrapid).
 - [Scriptix](https://scriptix.io) - Speech-to-text, subtitling and machine translation platform for transcripts and subtitles, offered in the cloud or on premise. 🇳🇱 [Evidence](https://europeinstead.com/tools/scriptix).
 - [Systran](https://www.systransoft.com) - Machine translation software: SaaS, API, private cloud and on-premise servers for documents and text, with customizable translation models. 🇫🇷 [Evidence](https://europeinstead.com/tools/systran).
 - [Translate5](https://www.translate5.net) - Translation management platform with AI-assisted translation, terminology management and a REST API, run in the cloud or on-premises. 🇩🇪 [Evidence](https://europeinstead.com/tools/translate5).

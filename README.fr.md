@@ -41,7 +41,6 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 
 ## Prise de rendez-vous
 
-- [Agenda.ch](https://www.agenda.ch) - Application de prise de rendez-vous et de planification en ligne pour les professionnels en Suisse, avec réservation directe par les clients. 🇨🇭 [Preuves](https://europeinstead.com/fr/tools/agenda-ch).
 - [anny](https://anny.co) - Système de réservation pour rendez-vous, salles, bureaux, équipements et événements, avec pages de réservation en ligne et synchronisation de calendrier. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/anny).
 - [Appointedd](https://www.appointedd.com) - Logiciel de réservation et de planification en ligne pour les entreprises, avec réservation directe par les clients, questions personnalisées, API ouverte et intégrations. 🇬🇧 [Preuves](https://europeinstead.com/fr/tools/appointedd).
 - [Doodle](https://doodle.com) - Outil de planification en ligne avec sondages de groupe, pages de réservation, feuilles d'inscription et partage de disponibilités selon le calendrier. 🇨🇭 [Preuves](https://europeinstead.com/fr/tools/doodle).
@@ -49,6 +48,7 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 - [lemcal](https://www.lemcal.com) - Outil de planification de réunions qui se connecte aux agendas Google ou Microsoft pour que les personnes réservent des créneaux via un lien. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/lemcal).
 - [meetergo](https://meetergo.com) - Plateforme de prise de rendez-vous avec liens d'agenda, planification d'équipe, messagerie, devis, signatures électroniques et suivi du temps. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/meetergo).
 - [Planyo](https://www.planyo.com/) - Système de réservation en ligne pour locations, lieux, cours et autres ressources réservables. 🇨🇭 [Preuves](https://europeinstead.com/fr/tools/planyo).
+- [Rezervomat](https://rezervomat.eu/en/) - Système de réservation en ligne pour les petites entreprises travaillant sur rendez-vous, avec calendrier d'équipe, rappels, page de réservation et widget pour site web. 🇸🇰 [Preuves](https://europeinstead.com/fr/tools/rezervomat).
 - [SuperSaaS](https://www.supersaas.com) - Logiciel de réservation en ligne et de prise de rendez-vous pour rendez-vous, cours, salles et locations. 🇳🇱 [Preuves](https://europeinstead.com/fr/tools/supersaas).
 - [Zitli](https://zitli.ch) - Prise de rendez-vous conçue pour la Suisse. 🇨🇭 [Preuves](https://europeinstead.com/fr/tools/zitli).
 
@@ -120,6 +120,7 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 - [JetOctopus](https://jetoctopus.com) - Plateforme cloud de SEO technique combinant un robot d'exploration de site, l'analyse des journaux serveur et les données Search Console pour les grands sites. 🇪🇪 [Preuves](https://europeinstead.com/fr/tools/jetoctopus).
 - [Localistico](https://localistico.com) - Plateforme de marketing local pour les marques multi-sites : fiches, pages de magasins, avis, analyses locales, publicités et publications. 🇬🇧 [Preuves](https://europeinstead.com/fr/tools/localistico).
 - [Morningscore](https://morningscore.io) - Outil web de SEO et de visibilité dans la recherche IA, avec suivi de positionnement, contrôles de santé des sites et analyse des backlinks. 🇩🇰 [Preuves](https://europeinstead.com/fr/tools/morningscore).
+- [Moso](https://gomoso.ai) - Espace de travail marketing IA pour les équipes B2B : suit les positions Google et la visibilité dans les réponses d'IA, rédige des contenus SEO et gère Google Ads ; les modifications des outils connectés ne s'exécutent qu'après validation. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/moso).
 - [PageRangers](https://pagerangers.com) - Logiciel de SEO avec une suite de SEO technique, une suite de contenu et une suite de visibilité IA, avec accès API et export des données. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/pagerangers).
 - [Semji](https://semji.com) - Plateforme de visibilité générative qui suit la visibilité de la marque dans les assistants IA et sur Google, et produit et publie du contenu dans un CMS. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/semji).
 - [Seolyzer](https://seolyzer.io) - Plateforme de SEO technique comprenant un robot d'exploration de sites, l'analyse des journaux serveur et leur analyse croisée, disponible en SaaS et via une API. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/seolyzer).
@@ -213,7 +214,6 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 
 - [Contractbook](https://contractbook.com) - Logiciel de gestion de contrats pour rédiger, collaborer, signer électroniquement et conserver des contrats, avec extraction de données par IA. 🇩🇰 [Preuves](https://europeinstead.com/fr/tools/contractbook).
 - [docurex](https://www.docurex.com) - Data room virtuel pour les fusions-acquisitions, la due diligence et le partage de documents, avec droits d'accès granulaires, journaux d'audit et analyse de documents par IA, hébergé en Allemagne. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/docurex).
-- [ecoDMS](https://www.ecodms.de) - Logiciel de gestion électronique de documents et d'archivage pour factures, justificatifs et e-mails, avec workflows, en exploitation propre ou en service hébergé. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/ecodms).
 - [Fabasoft Contracts](https://www.fabasoft.com/en/products/fabasoft-contracts) - Logiciel de gestion des contrats avec bibliothèques de clauses et de modèles, analyse de contrats assistée par IA et workflows d'approbation. 🇦🇹 [Preuves](https://europeinstead.com/fr/tools/fabasoft-contracts).
 - [FP Sign](https://www.fp-sign.com) - Service de signature électronique dans le cloud proposant des signatures simples, avancées et qualifiées au titre d'eIDAS. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/fp-sign).
 - [fynk](https://fynk.com) - Logiciel de gestion de contrats pour créer, examiner, négocier, suivre et signer électroniquement des accords, avec un assistant IA. 🇦🇹 [Preuves](https://europeinstead.com/fr/tools/fynk).
@@ -221,10 +221,12 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 - [Kendox](https://www.kendox.com) - Plateforme de gestion documentaire et d'automatisation des processus (Kendox InfoShare) proposée en logiciel cloud ou sur site. 🇨🇭 [Preuves](https://europeinstead.com/fr/tools/kendox).
 - [Penneo](https://penneo.com) - Plateforme de signature électronique avec vérification d'identité et collecte de données, exploitée en tant que prestataire de services de confiance qualifié dans l'UE. 🇩🇰 [Preuves](https://europeinstead.com/fr/tools/penneo).
 - [sproof](https://www.sproof.com) - Service de signature électronique et de vérification d'identité eID pour les entreprises, avec signatures qualifiées et avancées au titre d'eIDAS. 🇦🇹 [Preuves](https://europeinstead.com/fr/tools/sproof).
+- [Validature](https://validature.com) - Service de signature électronique avec signatures simples et avancées, modèles, formulaires, envoi en masse, placement des champs par IA et documents chiffrés de bout en bout en option, hébergé en France. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/validature).
 
 ## Traduction
 
 - [Gridly](https://www.gridly.com) - Plateforme de localisation combinant un système de gestion de contenu multilingue, une gestion des traductions et la traduction assistée par ordinateur. 🇸🇪 [Preuves](https://europeinstead.com/fr/tools/gridly).
+- [Lionrapid](https://www.lionrapid.com) - Plateforme de traduction avec éditeur CAT, mémoire de traduction et glossaires pour documents, sous-titres et chaînes logicielles, ainsi qu'un proxy en périphérie qui diffuse des sites web traduits. 🇫🇮 [Preuves](https://europeinstead.com/fr/tools/lionrapid).
 - [Scriptix](https://scriptix.io) - Plateforme de transcription vocale, de sous-titrage et de traduction automatique pour transcriptions et sous-titres, proposée en cloud ou sur site. 🇳🇱 [Preuves](https://europeinstead.com/fr/tools/scriptix).
 - [Systran](https://www.systransoft.com) - Logiciel de traduction automatique : SaaS, API, cloud privé et serveurs sur site pour documents et textes, avec modèles de traduction personnalisables. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/systran).
 - [Translate5](https://www.translate5.net) - Plateforme de gestion de traduction avec traduction assistée par IA, gestion terminologique et API REST, exploitée dans le cloud ou sur site. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/translate5).

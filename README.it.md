@@ -259,12 +259,12 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 
 ## Web hosting
 
-- [1blu](https://www.1blu.de) - Fornitore tedesco di hosting web che offre hosting condiviso, VPS, server root e dedicati, server di storage, domini e un website builder. 🇩🇪 [Prove](https://europeinstead.com/it/tools/1blu).
 - [ALL-INKL.COM](https://all-inkl.com) - Fornitore tedesco di web hosting con hosting condiviso, domini, server gestiti e soluzioni di sistema. 🇩🇪 [Prove](https://europeinstead.com/it/tools/all-inkl).
 - [Gandi](https://www.gandi.net) - Registrar di domini e fornitore di web hosting che offre domini, posta elettronica, certificati TLS/SSL, web hosting e server cloud VPS. 🇫🇷 [Prove](https://europeinstead.com/it/tools/gandi).
 - [Host in EU](https://hostineu.nl) - Hosting web olandese, hosting WordPress e di negozi online, registrazione di domini e hosting di posta elettronica, con server nei Paesi Bassi. 🇳🇱 [Prove](https://europeinstead.com/it/tools/host-in-eu).
 - [hosting.de](https://www.hosting.de/) - Provider di hosting web tedesco che offre web hosting, domini, email, VPS e server cloud, e Nextcloud gestito dalla propria infrastruttura in Germania. 🇩🇪 [Prove](https://europeinstead.com/it/tools/hosting-de).
 - [hosttech](https://www.hosttech.ch) - Fornitore svizzero di web hosting, domini, WordPress gestito, server virtuali e dedicati e colocation. 🇨🇭 [Prove](https://europeinstead.com/it/tools/hosttech).
+- [IONOS Web Hosting](https://www.ionos.de/hosting/webhosting) - Hosting web condiviso con domini, caselle e-mail, certificati SSL, backup giornalieri e app con un clic come WordPress, di IONOS. 🇩🇪 [Prove](https://europeinstead.com/it/tools/ionos-hosting).
 - [PodBy](https://podby.com) - Hosting per siti statici, app pod (server virtuali dedicati) e database su infrastruttura UE, a prezzi mensili fissi. 🇵🇹 [Prove](https://europeinstead.com/it/tools/podby).
 - [Raidboxes](https://raidboxes.io) - Hosting WordPress e WooCommerce gestito con staging, backup, hosting email e un'API per le agenzie. 🇩🇪 [Prove](https://europeinstead.com/it/tools/raidboxes).
 - [Simply.com](https://www.simply.com) - Fornitore di hosting web, domini, e-mail e creatore di siti web, con sede operativa in Danimarca. 🇩🇰 [Prove](https://europeinstead.com/it/tools/simply-com).

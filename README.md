@@ -259,12 +259,12 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 
 ## Web Hosting
 
-- [1blu](https://www.1blu.de) - German web hosting provider offering shared hosting, VPS, root and dedicated servers, storage servers, domains and a website builder. 🇩🇪 [Evidence](https://europeinstead.com/tools/1blu).
 - [ALL-INKL.COM](https://all-inkl.com) - German web hosting provider offering shared web hosting, domains, managed servers and system solutions. 🇩🇪 [Evidence](https://europeinstead.com/tools/all-inkl).
 - [Gandi](https://www.gandi.net) - Domain name registrar and web hosting provider offering domains, email, TLS/SSL certificates, web hosting and VPS cloud servers. 🇫🇷 [Evidence](https://europeinstead.com/tools/gandi).
 - [Host in EU](https://hostineu.nl) - Dutch web hosting, WordPress and webshop hosting, domain registration and e-mail hosting, with servers in the Netherlands. 🇳🇱 [Evidence](https://europeinstead.com/tools/host-in-eu).
 - [hosting.de](https://www.hosting.de/) - German web hosting provider offering web hosting, domains, email, VPS and cloud servers, and managed Nextcloud from its own infrastructure in Germany. 🇩🇪 [Evidence](https://europeinstead.com/tools/hosting-de).
 - [hosttech](https://www.hosttech.ch) - Swiss provider of web hosting, domains, managed WordPress, virtual and dedicated servers, and colocation. 🇨🇭 [Evidence](https://europeinstead.com/tools/hosttech).
+- [IONOS Web Hosting](https://www.ionos.de/hosting/webhosting) - Shared web hosting with domains, email mailboxes, SSL certificates, daily backups and one-click apps such as WordPress, from IONOS. 🇩🇪 [Evidence](https://europeinstead.com/tools/ionos-hosting).
 - [PodBy](https://podby.com) - Hosting for static sites, app pods (dedicated virtual servers) and databases on EU infrastructure, at flat monthly prices. 🇵🇹 [Evidence](https://europeinstead.com/tools/podby).
 - [Raidboxes](https://raidboxes.io) - Managed WordPress and WooCommerce hosting with staging, backups, email hosting and an API for agencies. 🇩🇪 [Evidence](https://europeinstead.com/tools/raidboxes).
 - [Simply.com](https://www.simply.com) - Web hosting, domain, email and website builder provider operated from Denmark. 🇩🇰 [Evidence](https://europeinstead.com/tools/simply-com).

@@ -259,12 +259,12 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 
 ## Hébergement web
 
-- [1blu](https://www.1blu.de) - Hébergeur web allemand proposant l'hébergement mutualisé, des VPS, des serveurs root et dédiés, des serveurs de stockage, des noms de domaine et un créateur de sites. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/1blu).
 - [ALL-INKL.COM](https://all-inkl.com) - Fournisseur allemand d'hébergement web proposant l'hébergement mutualisé, des noms de domaine, des serveurs gérés et des solutions système. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/all-inkl).
 - [Gandi](https://www.gandi.net) - Registrar de noms de domaine et hébergeur web proposant domaines, messagerie, certificats TLS/SSL, hébergement web et serveurs cloud VPS. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/gandi).
 - [Host in EU](https://hostineu.nl) - Hébergement web néerlandais, hébergement WordPress et boutiques en ligne, enregistrement de noms de domaine et hébergement de messagerie, avec des serveurs aux Pays-Bas. 🇳🇱 [Preuves](https://europeinstead.com/fr/tools/host-in-eu).
 - [hosting.de](https://www.hosting.de/) - Hébergeur web allemand proposant hébergement web, noms de domaine, e-mail, VPS et serveurs cloud, ainsi que Nextcloud géré, depuis sa propre infrastructure en Allemagne. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/hosting-de).
 - [hosttech](https://www.hosttech.ch) - Hébergeur suisse proposant hébergement web, noms de domaine, WordPress géré, serveurs virtuels et dédiés, et colocation. 🇨🇭 [Preuves](https://europeinstead.com/fr/tools/hosttech).
+- [IONOS Web Hosting](https://www.ionos.de/hosting/webhosting) - Hébergement web mutualisé avec domaines, boîtes e-mail, certificats SSL, sauvegardes quotidiennes et applications en un clic comme WordPress, par IONOS. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/ionos-hosting).
 - [PodBy](https://podby.com) - Hébergement de sites statiques, de pods applicatifs (serveurs virtuels dédiés) et de bases de données sur une infrastructure UE, à prix mensuel fixe. 🇵🇹 [Preuves](https://europeinstead.com/fr/tools/podby).
 - [Raidboxes](https://raidboxes.io) - Hébergement WordPress et WooCommerce géré, avec environnements de préproduction, sauvegardes, hébergement de messagerie et API pour les agences. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/raidboxes).
 - [Simply.com](https://www.simply.com) - Fournisseur d'hébergement web, de noms de domaine, de messagerie et de créateur de sites, exploité depuis le Danemark. 🇩🇰 [Preuves](https://europeinstead.com/fr/tools/simply-com).

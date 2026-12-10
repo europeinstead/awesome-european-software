@@ -259,12 +259,12 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 
 ## Webhosting
 
-- [1blu](https://www.1blu.de) - Deutscher Webhosting-Anbieter mit Shared Hosting, VPS, Root- und Dedicated-Servern, Storage-Servern, Domains und Website-Baukasten. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/1blu).
 - [ALL-INKL.COM](https://all-inkl.com) - Deutscher Webhosting-Anbieter mit Shared Hosting, Domains, verwalteten Servern und Systemlösungen. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/all-inkl).
 - [Gandi](https://www.gandi.net) - Domainregistrar und Webhosting-Anbieter mit Domains, E-Mail, TLS/SSL-Zertifikaten, Webhosting und VPS-Cloudservern. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/gandi).
 - [Host in EU](https://hostineu.nl) - Niederländisches Webhosting, WordPress- und Webshop-Hosting, Domainregistrierung und E-Mail-Hosting mit Servern in den Niederlanden. 🇳🇱 [Nachweise](https://europeinstead.com/de/tools/host-in-eu).
 - [hosting.de](https://www.hosting.de/) - Deutscher Webhosting-Anbieter mit Webhosting, Domains, E-Mail, VPS und Cloud-Servern sowie verwaltetem Nextcloud aus eigener Infrastruktur in Deutschland. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/hosting-de).
 - [hosttech](https://www.hosttech.ch) - Schweizer Anbieter für Webhosting, Domains, verwaltetes WordPress, virtuelle und dedizierte Server sowie Colocation. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/hosttech).
+- [IONOS Web Hosting](https://www.ionos.de/hosting/webhosting) - Shared Webhosting mit Domains, E-Mail-Postfächern, SSL-Zertifikaten, täglichen Backups und Ein-Klick-Apps wie WordPress, von IONOS. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/ionos-hosting).
 - [PodBy](https://podby.com) - Hosting für statische Websites, App-Pods (dedizierte virtuelle Server) und Datenbanken auf europäischer Infrastruktur zu festen monatlichen Preisen. 🇵🇹 [Nachweise](https://europeinstead.com/de/tools/podby).
 - [Raidboxes](https://raidboxes.io) - Verwaltetes WordPress- und WooCommerce-Hosting mit Staging, Backups, E-Mail-Hosting und einer API für Agenturen. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/raidboxes).
 - [Simply.com](https://www.simply.com) - Anbieter von Webhosting, Domains, E-Mail und einem Website-Baukasten, betrieben aus Dänemark. 🇩🇰 [Nachweise](https://europeinstead.com/de/tools/simply-com).

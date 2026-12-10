@@ -259,12 +259,12 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 
 ## Alojamiento web
 
-- [1blu](https://www.1blu.de) - Proveedor alemán de alojamiento web que ofrece hosting compartido, VPS, servidores root y dedicados, servidores de almacenamiento, dominios y un creador de sitios web. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/1blu).
 - [ALL-INKL.COM](https://all-inkl.com) - Proveedor alemán de alojamiento web que ofrece alojamiento compartido, dominios, servidores gestionados y soluciones de sistemas. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/all-inkl).
 - [Gandi](https://www.gandi.net) - Registrador de dominios y proveedor de alojamiento web que ofrece dominios, correo electrónico, certificados TLS/SSL, alojamiento web y servidores cloud VPS. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/gandi).
 - [Host in EU](https://hostineu.nl) - Alojamiento web neerlandés, alojamiento de WordPress y tiendas online, registro de dominios y alojamiento de correo electrónico, con servidores en los Países Bajos. 🇳🇱 [Pruebas](https://europeinstead.com/es/tools/host-in-eu).
 - [hosting.de](https://www.hosting.de/) - Proveedor alemán de alojamiento web que ofrece hosting web, dominios, correo electrónico, VPS y servidores en la nube, además de Nextcloud gestionado desde infraestructura propia en Alemania. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/hosting-de).
 - [hosttech](https://www.hosttech.ch) - Proveedor suizo de hosting web, dominios, WordPress gestionado, servidores virtuales y dedicados, y colocación. 🇨🇭 [Pruebas](https://europeinstead.com/es/tools/hosttech).
+- [IONOS Web Hosting](https://www.ionos.de/hosting/webhosting) - Alojamiento web compartido con dominios, buzones de correo, certificados SSL, copias de seguridad diarias y aplicaciones en un clic como WordPress, de IONOS. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/ionos-hosting).
 - [PodBy](https://podby.com) - Alojamiento de sitios estáticos, pods de aplicaciones (servidores virtuales dedicados) y bases de datos en infraestructura de la UE, a precio mensual fijo. 🇵🇹 [Pruebas](https://europeinstead.com/es/tools/podby).
 - [Raidboxes](https://raidboxes.io) - Alojamiento gestionado de WordPress y WooCommerce con staging, copias de seguridad, alojamiento de correo y una API para agencias. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/raidboxes).
 - [Simply.com](https://www.simply.com) - Proveedor de alojamiento web, dominios, correo electrónico y creador de sitios web, con operaciones desde Dinamarca. 🇩🇰 [Pruebas](https://europeinstead.com/es/tools/simply-com).

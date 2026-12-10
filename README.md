@@ -97,9 +97,9 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Inxmail](https://www.inxmail.de) - Email marketing platform with newsletter, automation and transactional email sending, hosted in Germany. 🇩🇪 [Evidence](https://europeinstead.com/tools/inxmail).
 - [MailerLite](https://www.mailerlite.com) - Email marketing platform with automation, landing pages, signup forms and a website builder. 🇮🇪 [Evidence](https://europeinstead.com/tools/mailerlite).
 - [Mailingwork](https://www.mailingwork.de) - Email marketing and marketing automation software with multi-account support for agencies, resellers and companies with several brands. 🇩🇪 [Evidence](https://europeinstead.com/tools/mailingwork).
+- [Mailjet](https://www.mailjet.com) - Email platform for sending transactional and marketing email through an API or SMTP relay, with an editor, contact lists, templates, webhooks and a free plan. 🇫🇷 [Evidence](https://europeinstead.com/tools/mailjet).
 - [rapidmail](https://www.rapidmail.com) - Newsletter and email marketing software with templates, contact management, automation and transactional email. 🇩🇪 [Evidence](https://europeinstead.com/tools/rapidmail).
 - [Sender](https://www.sender.net) - Email and SMS marketing platform with campaigns, automation, forms and a free plan. 🇱🇹 [Evidence](https://europeinstead.com/tools/sender).
-- [Webmecanik](https://www.webmecanik.com) - Marketing automation and CRM platform (Webmecanik Automation and Pipeline) built on the open-source Mautic project, hosted in France. 🇫🇷 [Evidence](https://europeinstead.com/tools/webmecanik).
 
 ## Web Analytics
 
@@ -272,9 +272,8 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 
 ## Developer Platforms
 
-- [Betty Blocks](https://bettyblocks.com) - Low-code platform for building business applications, with AI-assisted app generation. 🇳🇱 [Evidence](https://europeinstead.com/tools/betty-blocks).
 - [Codacy](https://www.codacy.com) - Code quality and security platform that runs static analysis, secrets and dependency checks, and coverage reporting on pull requests. 🇵🇹 [Evidence](https://europeinstead.com/tools/codacy).
-- [Gatling](https://gatling.io) - Load and performance testing platform with an open-source Community Edition and a commercial Enterprise Edition. 🇫🇷 [Evidence](https://europeinstead.com/tools/gatling).
+- [Fusio](https://www.fusio-project.org) - Open-source, self-hosted API management platform with a gateway, custom API logic, developer portal, SDK generation, monetisation and MCP support. 🇩🇪 [Evidence](https://europeinstead.com/tools/fusio).
 - [Gitoro](https://gitoro.com) - Git hosting for small teams and AI agents with repositories, pull requests, code review, CI/CD and an MCP server, hosted in the EU. 🇩🇰 [Evidence](https://europeinstead.com/tools/gitoro).
 - [Lucity](https://lucity.dev) - Open-source platform-as-a-service that deploys apps from a GitHub repository, with databases, domains, backups and scaling built in. 🇨🇭 [Evidence](https://europeinstead.com/tools/lucity).
 - [Private Packagist](https://packagist.com) - Private Composer package repository and supply chain security service for PHP, with mirroring, caching and security policies. 🇩🇪 [Evidence](https://europeinstead.com/tools/private-packagist).
@@ -282,6 +281,7 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [SourceHut](https://sourcehut.org) - Open-source software forge with git and Mercurial hosting, mailing lists, bug tracking and continuous integration. 🇳🇱 [Evidence](https://europeinstead.com/tools/sourcehut).
 - [Stella Ops Suite](https://stella-ops.org/) - Self-hosted release control plane for container deployments outside Kubernetes: scans images, gates promotions on policy, deploys via Docker Compose, SSH or WinRM, signs decisions. Release candidate. 🇧🇬 [Evidence](https://europeinstead.com/tools/stella-ops).
 - [SysEleven MetaKube](https://www.secunet.cloud/leistungen/metakube) - Managed Kubernetes platform from SysEleven, offered as self-service or fully operated, run in German data centres. 🇩🇪 [Evidence](https://europeinstead.com/tools/syseleven-metakube).
+- [Zato](https://zato.io) - Open-source Python integration platform and enterprise service bus for connecting systems, APIs and AI agents, self-installed with paid support and services. 🇨🇿 [Evidence](https://europeinstead.com/tools/zato).
 
 ## Website Monitoring
 

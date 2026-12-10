@@ -97,9 +97,9 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 - [Inxmail](https://www.inxmail.de) - Plateforme de marketing par e-mail avec envoi de newsletters, automatisations et e-mails transactionnels, hébergée en Allemagne. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/inxmail).
 - [MailerLite](https://www.mailerlite.com) - Plateforme de marketing par e-mail avec automatisation, pages d'atterrissage, formulaires d'inscription et créateur de site web. 🇮🇪 [Preuves](https://europeinstead.com/fr/tools/mailerlite).
 - [Mailingwork](https://www.mailingwork.de) - Logiciel de marketing par e-mail et d'automatisation marketing avec gestion multi-comptes pour les agences, revendeurs et entreprises ayant plusieurs marques. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/mailingwork).
+- [Mailjet](https://www.mailjet.com) - Plateforme d'e-mailing pour envoyer des e-mails transactionnels et marketing via une API ou un relais SMTP, avec éditeur, listes de contacts, modèles, webhooks et une offre gratuite. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/mailjet).
 - [rapidmail](https://www.rapidmail.com) - Logiciel de newsletters et d'e-mailing marketing avec modèles, gestion des contacts, automatisation et e-mails transactionnels. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/rapidmail).
 - [Sender](https://www.sender.net) - Plateforme de marketing par e-mail et SMS avec campagnes, automatisation, formulaires et offre gratuite. 🇱🇹 [Preuves](https://europeinstead.com/fr/tools/sender).
-- [Webmecanik](https://www.webmecanik.com) - Marketing automation and CRM platform (Webmecanik Automation and Pipeline) built on the open-source Mautic project, hosted in France. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/webmecanik).
 
 ## Analyse web
 
@@ -272,9 +272,8 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 
 ## Plateformes de développement
 
-- [Betty Blocks](https://bettyblocks.com) - Plateforme low-code pour créer des applications métier, avec génération d'applications assistée par IA. 🇳🇱 [Preuves](https://europeinstead.com/fr/tools/betty-blocks).
 - [Codacy](https://www.codacy.com) - Plateforme de qualité et de sécurité du code qui exécute l'analyse statique, la détection de secrets et de dépendances, et les rapports de couverture sur les pull requests. 🇵🇹 [Preuves](https://europeinstead.com/fr/tools/codacy).
-- [Gatling](https://gatling.io) - Plateforme de tests de charge et de performance avec une édition communautaire open source et une édition entreprise commerciale. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/gatling).
+- [Fusio](https://www.fusio-project.org) - Plateforme open source de gestion d'API auto-hébergée, avec passerelle, logique d'API personnalisée, portail développeurs, génération de SDK, monétisation et prise en charge de MCP. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/fusio).
 - [Gitoro](https://gitoro.com) - Hébergement Git pour petites équipes et agents IA, avec dépôts, pull requests, revue de code, CI/CD et serveur MCP, hébergé dans l'UE. 🇩🇰 [Preuves](https://europeinstead.com/fr/tools/gitoro).
 - [Lucity](https://lucity.dev) - Plateforme PaaS open source qui déploie des applications depuis un dépôt GitHub, avec bases de données, domaines, sauvegardes et mise à l'échelle intégrés. 🇨🇭 [Preuves](https://europeinstead.com/fr/tools/lucity).
 - [Private Packagist](https://packagist.com) - Dépôt privé de paquets Composer et service de sécurité de la chaîne d'approvisionnement pour PHP, avec miroirs, mise en cache et politiques de sécurité. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/private-packagist).
@@ -282,6 +281,7 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 - [SourceHut](https://sourcehut.org) - Forge de logiciels libres avec hébergement git et Mercurial, listes de diffusion, suivi des bogues et intégration continue. 🇳🇱 [Preuves](https://europeinstead.com/fr/tools/sourcehut).
 - [Stella Ops Suite](https://stella-ops.org/) - Plan de contrôle des mises en production auto-hébergé pour conteneurs hors Kubernetes : analyse les images, conditionne les promotions à une politique, déploie via Docker Compose, SSH ou WinRM, signe les décisions. Version candidate. 🇧🇬 [Preuves](https://europeinstead.com/fr/tools/stella-ops).
 - [SysEleven MetaKube](https://www.secunet.cloud/leistungen/metakube) - Plateforme Kubernetes managée de SysEleven, proposée en libre-service ou entièrement opérée, exploitée dans des centres de données allemands. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/syseleven-metakube).
+- [Zato](https://zato.io) - Plateforme d'intégration open source en Python et bus de services d'entreprise pour relier systèmes, API et agents d'IA, installée par le client, avec support et services payants. 🇨🇿 [Preuves](https://europeinstead.com/fr/tools/zato).
 
 ## Surveillance de sites web
 

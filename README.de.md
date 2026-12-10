@@ -97,9 +97,9 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [Inxmail](https://www.inxmail.de) - E-Mail-Marketing-Plattform für Newsletter, Automatisierung und den Versand transaktionaler E-Mails, gehostet in Deutschland. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/inxmail).
 - [MailerLite](https://www.mailerlite.com) - E-Mail-Marketing-Plattform mit Automatisierung, Landingpages, Anmeldeformularen und einem Website-Baukasten. 🇮🇪 [Nachweise](https://europeinstead.com/de/tools/mailerlite).
 - [Mailingwork](https://www.mailingwork.de) - Software für E-Mail-Marketing und Marketingautomatisierung mit Mehrkontenunterstützung für Agenturen, Wiederverkäufer und Unternehmen mit mehreren Marken. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/mailingwork).
+- [Mailjet](https://www.mailjet.com) - E-Mail-Plattform für den Versand von Transaktions- und Marketing-E-Mails über eine API oder ein SMTP-Relay, mit Editor, Kontaktlisten, Vorlagen, Webhooks und einem kostenlosen Tarif. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/mailjet).
 - [rapidmail](https://www.rapidmail.com) - Software für Newsletter und E-Mail-Marketing mit Vorlagen, Kontaktverwaltung, Automatisierung und transaktionalen E-Mails. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/rapidmail).
 - [Sender](https://www.sender.net) - Plattform für E-Mail- und SMS-Marketing mit Kampagnen, Automatisierung, Formularen und einem kostenlosen Tarif. 🇱🇹 [Nachweise](https://europeinstead.com/de/tools/sender).
-- [Webmecanik](https://www.webmecanik.com) - Marketing automation and CRM platform (Webmecanik Automation and Pipeline) built on the open-source Mautic project, hosted in France. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/webmecanik).
 
 ## Webanalyse
 
@@ -272,9 +272,8 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 
 ## Entwicklerplattformen
 
-- [Betty Blocks](https://bettyblocks.com) - Low-Code-Plattform zum Erstellen von Geschäftsanwendungen mit KI-gestützter App-Generierung. 🇳🇱 [Nachweise](https://europeinstead.com/de/tools/betty-blocks).
 - [Codacy](https://www.codacy.com) - Plattform für Codequalität und Sicherheit, die statische Analyse, Prüfungen auf Secrets und Abhängigkeiten sowie Coverage-Berichte für Pull Requests ausführt. 🇵🇹 [Nachweise](https://europeinstead.com/de/tools/codacy).
-- [Gatling](https://gatling.io) - Plattform für Last- und Performancetests mit einer Open-Source-Community-Edition und einer kommerziellen Enterprise-Edition. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/gatling).
+- [Fusio](https://www.fusio-project.org) - Quelloffene, selbst betriebene API-Management-Plattform mit Gateway, eigener API-Logik, Entwicklerportal, SDK-Erzeugung, Monetarisierung und MCP-Unterstützung. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/fusio).
 - [Gitoro](https://gitoro.com) - Git-Hosting für kleine Teams und KI-Agenten mit Repositories, Pull Requests, Code-Review, CI/CD und einem MCP-Server, gehostet in der EU. 🇩🇰 [Nachweise](https://europeinstead.com/de/tools/gitoro).
 - [Lucity](https://lucity.dev) - Open-Source-Plattform (PaaS), die Apps aus einem GitHub-Repository bereitstellt, mit integrierten Datenbanken, Domains, Backups und Skalierung. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/lucity).
 - [Private Packagist](https://packagist.com) - Privates Composer-Paketrepository und Dienst für Lieferkettensicherheit für PHP, mit Spiegelung, Caching und Sicherheitsrichtlinien. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/private-packagist).
@@ -282,6 +281,7 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [SourceHut](https://sourcehut.org) - Open-Source-Software-Forge mit Hosting für Git und Mercurial, Mailinglisten, Fehlerverfolgung und Continuous Integration. 🇳🇱 [Nachweise](https://europeinstead.com/de/tools/sourcehut).
 - [Stella Ops Suite](https://stella-ops.org/) - Selbst betriebene Release-Steuerung für Container-Deployments ohne Kubernetes: scannt Images, prüft Freigaben per Richtlinie, deployt per Docker Compose, SSH oder WinRM, signiert Entscheidungen. Release Candidate. 🇧🇬 [Nachweise](https://europeinstead.com/de/tools/stella-ops).
 - [SysEleven MetaKube](https://www.secunet.cloud/leistungen/metakube) - Verwaltete Kubernetes-Plattform von SysEleven, als Self-Service oder vollständig betrieben, in deutschen Rechenzentren. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/syseleven-metakube).
+- [Zato](https://zato.io) - Quelloffene Python-Integrationsplattform und Enterprise Service Bus zur Anbindung von Systemen, APIs und KI-Agenten, selbst installiert, mit kostenpflichtigem Support und Services. 🇨🇿 [Nachweise](https://europeinstead.com/de/tools/zato).
 
 ## Website-Monitoring
 

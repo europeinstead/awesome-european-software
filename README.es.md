@@ -97,9 +97,9 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 - [Inxmail](https://www.inxmail.de) - Plataforma de marketing por correo electrónico con envío de boletines, automatización y correos transaccionales, alojada en Alemania. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/inxmail).
 - [MailerLite](https://www.mailerlite.com) - Plataforma de marketing por correo electrónico con automatización, páginas de destino, formularios de suscripción y creador de sitios web. 🇮🇪 [Pruebas](https://europeinstead.com/es/tools/mailerlite).
 - [Mailingwork](https://www.mailingwork.de) - Software de marketing por correo electrónico y automatización de marketing con soporte multicuenta para agencias, revendedores y empresas con varias marcas. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/mailingwork).
+- [Mailjet](https://www.mailjet.com) - Plataforma de correo para enviar mensajes transaccionales y de marketing mediante una API o un relé SMTP, con editor, listas de contactos, plantillas, webhooks y un plan gratuito. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/mailjet).
 - [rapidmail](https://www.rapidmail.com) - Software de boletines y marketing por correo electrónico con plantillas, gestión de contactos, automatización y correo transaccional. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/rapidmail).
 - [Sender](https://www.sender.net) - Plataforma de marketing por correo electrónico y SMS con campañas, automatización, formularios y un plan gratuito. 🇱🇹 [Pruebas](https://europeinstead.com/es/tools/sender).
-- [Webmecanik](https://www.webmecanik.com) - Marketing automation and CRM platform (Webmecanik Automation and Pipeline) built on the open-source Mautic project, hosted in France. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/webmecanik).
 
 ## Analítica web
 
@@ -272,9 +272,8 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 
 ## Plataformas para desarrolladores
 
-- [Betty Blocks](https://bettyblocks.com) - Plataforma low-code para crear aplicaciones empresariales, con generación de aplicaciones asistida por IA. 🇳🇱 [Pruebas](https://europeinstead.com/es/tools/betty-blocks).
 - [Codacy](https://www.codacy.com) - Plataforma de calidad y seguridad del código que ejecuta análisis estático, comprobaciones de secretos y dependencias, e informes de cobertura en las pull requests. 🇵🇹 [Pruebas](https://europeinstead.com/es/tools/codacy).
-- [Gatling](https://gatling.io) - Plataforma de pruebas de carga y rendimiento con una Community Edition de código abierto y una Enterprise Edition comercial. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/gatling).
+- [Fusio](https://www.fusio-project.org) - Plataforma de gestión de API de código abierto y autoalojada, con puerta de enlace, lógica de API personalizada, portal para desarrolladores, generación de SDK, monetización y compatibilidad con MCP. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/fusio).
 - [Gitoro](https://gitoro.com) - Alojamiento de Git para equipos pequeños y agentes de IA, con repositorios, pull requests, revisión de código, CI/CD y un servidor MCP, alojado en la UE. 🇩🇰 [Pruebas](https://europeinstead.com/es/tools/gitoro).
 - [Lucity](https://lucity.dev) - Plataforma PaaS de código abierto que despliega aplicaciones desde un repositorio de GitHub, con bases de datos, dominios, copias de seguridad y escalado integrados. 🇨🇭 [Pruebas](https://europeinstead.com/es/tools/lucity).
 - [Private Packagist](https://packagist.com) - Repositorio privado de paquetes Composer y servicio de seguridad de la cadena de suministro para PHP, con espejos, caché y políticas de seguridad. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/private-packagist).
@@ -282,6 +281,7 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 - [SourceHut](https://sourcehut.org) - Plataforma de software de código abierto con alojamiento de git y Mercurial, listas de correo, seguimiento de errores e integración continua. 🇳🇱 [Pruebas](https://europeinstead.com/es/tools/sourcehut).
 - [Stella Ops Suite](https://stella-ops.org/) - Plano de control de versiones autoalojado para contenedores fuera de Kubernetes: analiza imágenes, condiciona las promociones a una política, despliega con Docker Compose, SSH o WinRM, firma las decisiones. Versión candidata. 🇧🇬 [Pruebas](https://europeinstead.com/es/tools/stella-ops).
 - [SysEleven MetaKube](https://www.secunet.cloud/leistungen/metakube) - Plataforma de Kubernetes gestionado de SysEleven, ofrecida como autoservicio o totalmente operada, en centros de datos alemanes. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/syseleven-metakube).
+- [Zato](https://zato.io) - Plataforma de integración de código abierto en Python y bus de servicios empresariales para conectar sistemas, API y agentes de IA, instalada por el cliente, con soporte y servicios de pago. 🇨🇿 [Pruebas](https://europeinstead.com/es/tools/zato).
 
 ## Monitorización de sitios web
 

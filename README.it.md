@@ -97,9 +97,9 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 - [Inxmail](https://www.inxmail.de) - Piattaforma di email marketing con invio di newsletter, automazioni ed email transazionali, ospitata in Germania. 🇩🇪 [Prove](https://europeinstead.com/it/tools/inxmail).
 - [MailerLite](https://www.mailerlite.com) - Piattaforma di email marketing con automazioni, landing page, moduli di iscrizione e costruttore di siti. 🇮🇪 [Prove](https://europeinstead.com/it/tools/mailerlite).
 - [Mailingwork](https://www.mailingwork.de) - Software di email marketing e automazione del marketing con supporto multi-account per agenzie, rivenditori e aziende con più brand. 🇩🇪 [Prove](https://europeinstead.com/it/tools/mailingwork).
+- [Mailjet](https://www.mailjet.com) - Piattaforma e-mail per inviare messaggi transazionali e di marketing tramite API o relay SMTP, con editor, elenchi di contatti, modelli, webhook e un piano gratuito. 🇫🇷 [Prove](https://europeinstead.com/it/tools/mailjet).
 - [rapidmail](https://www.rapidmail.com) - Software di newsletter e email marketing con template, gestione dei contatti, automazioni ed email transazionali. 🇩🇪 [Prove](https://europeinstead.com/it/tools/rapidmail).
 - [Sender](https://www.sender.net) - Piattaforma di email e SMS marketing con campagne, automazioni, moduli e piano gratuito. 🇱🇹 [Prove](https://europeinstead.com/it/tools/sender).
-- [Webmecanik](https://www.webmecanik.com) - Marketing automation and CRM platform (Webmecanik Automation and Pipeline) built on the open-source Mautic project, hosted in France. 🇫🇷 [Prove](https://europeinstead.com/it/tools/webmecanik).
 
 ## Analisi web
 
@@ -272,9 +272,8 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 
 ## Piattaforme per sviluppatori
 
-- [Betty Blocks](https://bettyblocks.com) - Piattaforma low-code per creare applicazioni aziendali, con generazione di app assistita dall'IA. 🇳🇱 [Prove](https://europeinstead.com/it/tools/betty-blocks).
 - [Codacy](https://www.codacy.com) - Piattaforma di qualità e sicurezza del codice che esegue analisi statica, controlli su secret e dipendenze, e report di copertura sulle pull request. 🇵🇹 [Prove](https://europeinstead.com/it/tools/codacy).
-- [Gatling](https://gatling.io) - Piattaforma di test di carico e prestazioni con una Community Edition open source e una Enterprise Edition commerciale. 🇫🇷 [Prove](https://europeinstead.com/it/tools/gatling).
+- [Fusio](https://www.fusio-project.org) - Piattaforma open source di gestione delle API, ospitata in proprio, con gateway, logica API personalizzata, portale per sviluppatori, generazione di SDK, monetizzazione e supporto MCP. 🇩🇪 [Prove](https://europeinstead.com/it/tools/fusio).
 - [Gitoro](https://gitoro.com) - Hosting Git per piccoli team e agenti IA con repository, pull request, code review, CI/CD e un server MCP, ospitato nell'UE. 🇩🇰 [Prove](https://europeinstead.com/it/tools/gitoro).
 - [Lucity](https://lucity.dev) - Piattaforma PaaS open source che distribuisce applicazioni da un repository GitHub, con database, domini, backup e scalabilità integrati. 🇨🇭 [Prove](https://europeinstead.com/it/tools/lucity).
 - [Private Packagist](https://packagist.com) - Repository privato di pacchetti Composer e servizio di sicurezza della supply chain per PHP, con mirror, cache e politiche di sicurezza. 🇩🇪 [Prove](https://europeinstead.com/it/tools/private-packagist).
@@ -282,6 +281,7 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 - [SourceHut](https://sourcehut.org) - Forge di software open source con hosting per git e Mercurial, mailing list, tracciamento dei bug e integrazione continua. 🇳🇱 [Prove](https://europeinstead.com/it/tools/sourcehut).
 - [Stella Ops Suite](https://stella-ops.org/) - Piano di controllo dei rilasci self-hosted per container senza Kubernetes: analizza le immagini, subordina le promozioni a una policy, distribuisce con Docker Compose, SSH o WinRM, firma le decisioni. Release candidate. 🇧🇬 [Prove](https://europeinstead.com/it/tools/stella-ops).
 - [SysEleven MetaKube](https://www.secunet.cloud/leistungen/metakube) - Piattaforma Kubernetes gestita da SysEleven, offerta in self-service o completamente gestita, eseguita in data center tedeschi. 🇩🇪 [Prove](https://europeinstead.com/it/tools/syseleven-metakube).
+- [Zato](https://zato.io) - Piattaforma di integrazione open source in Python e enterprise service bus per collegare sistemi, API e agenti di IA, installata dal cliente, con supporto e servizi a pagamento. 🇨🇿 [Prove](https://europeinstead.com/it/tools/zato).
 
 ## Monitoraggio di siti web
 

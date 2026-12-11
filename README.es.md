@@ -77,6 +77,7 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 
 ## Atención al cliente
 
+- [Aveexia](https://aveexia.com/) - Plataforma de agente de IA para equipos de atención al cliente y tiendas en línea, que responde a partir del conocimiento de la empresa aprobado y pasa la conversación a una persona; el chat web está activo y los demás canales dependen de la configuración. 🇸🇪 [Pruebas](https://europeinstead.com/es/tools/aveexia).
 - [Crisp](https://crisp.chat) - Plataforma de mensajería con clientes y chat en vivo. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/crisp).
 - [Famulor](https://www.famulor.io) - Plataforma de agentes de voz y mensajería con IA para gestionar llamadas entrantes y salientes, WhatsApp, SMS y correo electrónico. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/famulor).
 - [Featurebase](https://www.featurebase.app) - Plataforma de atención al cliente que combina mesa de ayuda, agente de IA, centro de ayuda y recogida de comentarios sobre el producto. 🇪🇪 [Pruebas](https://europeinstead.com/es/tools/featurebase).
@@ -84,7 +85,6 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 - [Sleekplan](https://sleekplan.com) - Plataforma de opiniones de clientes con tableros de feedback, hojas de ruta, registros de cambios y encuestas para equipos de producto. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/sleekplan).
 - [Smartsupp](https://www.smartsupp.com) - Plataforma de chat en vivo y chatbot para sitios web, con canales de WhatsApp, Messenger, Instagram y correo electrónico, y asistentes de IA. 🇨🇿 [Pruebas](https://europeinstead.com/es/tools/smartsupp).
 - [Tiledesk](https://tiledesk.com) - Plataforma de código abierto para crear agentes de IA y chatbots, con chat en directo, traspaso a humanos y soporte multicanal. 🇮🇹 [Pruebas](https://europeinstead.com/es/tools/tiledesk).
-- [Userlike](https://connect.lime-technologies.com/de/) - Plataforma de mensajería con clientes (ahora comercializada como Lime Connect) con chat en vivo, WhatsApp, bandeja de entrada compartida y agentes de IA para atención al cliente. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/userlike).
 - [YoureCom Cloud Arbeitsplatz](https://yourecom.de/cloud/arbeitsplatz/) - Gestión de tareas y sistema de tickets alojados para equipos pequeños y asociaciones: tareas con responsables, plazos y recurrencia, y tickets de soporte con estado e historial. Prueba de 14 días. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/yourecom-cloud-arbeitsplatz).
 - [Zammad](https://zammad.com) - Sistema de mesa de ayuda y de tickets de código abierto. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/zammad).
 
@@ -104,12 +104,12 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 ## Analítica web
 
 - [Heft](https://heft.io) - Servicio de analítica web sin cookies, con estadísticas en tiempo real, cuyos datos se procesan y almacenan en la UE. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/heft).
-- [Litlyx](https://litlyx.com) - Analítica web sin cookies con embudos, eventos personalizados e informes asistidos por IA, disponible como servicio alojado o autoalojado. 🇮🇹 [Pruebas](https://europeinstead.com/es/tools/litlyx).
 - [Mouseflow](https://mouseflow.com) - Análisis del comportamiento en sitios web con reproducción de sesiones, mapas de calor, embudos y análisis de formularios. 🇩🇰 [Pruebas](https://europeinstead.com/es/tools/mouseflow).
 - [Nordtally](https://nordtally.com) - Analítica web sin cookies alojada en Hetzner en Finlandia, con plan gratuito permanente, embudos, objetivos, seguimiento de ingresos, API de estadísticas y servidor MCP. 🇩🇰 [Pruebas](https://europeinstead.com/es/tools/nordtally).
 - [Pirsch Analytics](https://pirsch.io) - Analítica web sin cookies y respetuosa con la privacidad, con un panel alojado y un núcleo de código abierto. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/pirsch).
 - [Plausible Analytics](https://plausible.io) - Analítica web centrada en la privacidad y sin cookies. 🇪🇪 [Pruebas](https://europeinstead.com/es/tools/plausible).
 - [Simple Analytics](https://www.simpleanalytics.com) - Analítica web centrada en la privacidad y sin cookies, con un script ligero, un panel, una API y exportación de datos. 🇳🇱 [Pruebas](https://europeinstead.com/es/tools/simple-analytics).
+- [Snitcher](https://www.snitcher.com) - Identifica las empresas que visitan un sitio web, muestra las páginas que leen y envía los datos a herramientas de CRM, Slack y prospección comercial. 🇳🇱 [Pruebas](https://europeinstead.com/es/tools/snitcher).
 - [Statable](https://statable.com) - Servicio de analítica web sin cookies, con informes en tiempo real, objetivos, embudos e importación desde Google Analytics. 🇳🇱 [Pruebas](https://europeinstead.com/es/tools/statable).
 - [Statpur](https://statpur.com) - Analítica web sin cookies para uno o varios sitios: visitantes, fuentes de tráfico, objetivos, embudos y atribución opcional de ingresos mediante Stripe, alojada en Alemania. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/statpur).
 - [TrustAnalytics](https://www.trustcomponent.com/en/products/analytics) - Analítica web con fuentes de tráfico, objetivos, embudos, mapas de calor, repetición de sesiones, Web Vitals y seguimiento de errores, sin cookies por defecto y alojada en la UE. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/trustanalytics).
@@ -163,12 +163,12 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 - [Anytype](https://anytype.io) - Aplicación de notas y conocimiento con prioridad local, sincronización cifrada de extremo a extremo, objetos enlazados y espacios compartidos. 🇨🇭 [Pruebas](https://europeinstead.com/es/tools/anytype).
 - [Calligra](https://calligra.org/) - Suite ofimática de escritorio gratuita con procesador de textos, hoja de cálculo, presentaciones, gráficos vectoriales y aplicaciones de bases de datos. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/calligra).
 - [CryptPad](https://cryptpad.org) - Suite ofimática colaborativa de código abierto con cifrado de extremo a extremo, con documentos, hojas de cálculo, presentaciones, formularios y kanban. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/cryptpad).
+- [Email.eu](https://email.eu) - Espacio de trabajo empresarial alojado con correo electrónico en su propio dominio, calendario, videoreuniones, chat, almacenamiento de archivos, documentos y firma electrónica. 🇳🇱 [Pruebas](https://europeinstead.com/es/tools/email-eu).
 - [IONOS Nextcloud Workspace](https://www.ionos.de/office-loesungen/nextcloud-workspace) - Espacio de colaboración Nextcloud alojado, con almacenamiento de archivos, edición ofimática en el navegador, calendario, correo, chat y videollamadas, operado por IONOS en centros de datos alemanes. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/ionos-nextcloud-workspace).
 - [Nuclino](https://www.nuclino.com) - Wiki de equipo y base de conocimiento para documentos colaborativos, con edición en tiempo real y páginas enlazadas. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/nuclino).
 - [Open-Xchange](https://www.open-xchange.com) - OX App Suite: correo web, calendario, contactos, almacenamiento y aplicaciones de documentos, vendida a proveedores de alojamiento, operadoras de telecomunicaciones y organismos públicos como alternativa a Gmail y Outlook. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/open-xchange).
 - [Proton Docs](https://proton.me/docs) - Editor de documentos colaborativo en tiempo real y cifrado de extremo a extremo de Proton, parte de su suite Drive y Workspace. 🇨🇭 [Pruebas](https://europeinstead.com/es/tools/proton-docs).
 - [Stackfield](https://www.stackfield.com) - Plataforma de colaboración que combina chat de equipo, tareas, intercambio de archivos y videoconferencias, con cifrado de extremo a extremo y alojamiento en Alemania. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/stackfield).
-- [Workstrata](https://workstrata.eu/) - Suite ofimática alojada con correo, calendario, documentos, hojas de cálculo, presentaciones, llamadas de audio y copias de trabajo de los archivos, con un plan gratuito y planes de pago para dominio propio. 🇨🇿 [Pruebas](https://europeinstead.com/es/tools/workstrata).
 - [XWiki](https://xwiki.com) - Plataforma wiki y de gestión del conocimiento de código abierto, ofrecida como servicio en la nube alojado o para autoalojamiento. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/xwiki).
 
 ## Mensajería y videollamadas
@@ -186,16 +186,16 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 
 ## Correo electrónico
 
-- [Email.eu](https://email.eu) - Espacio de trabajo empresarial alojado con correo electrónico en su propio dominio, calendario, videoreuniones, chat, almacenamiento de archivos, documentos y firma electrónica. 🇳🇱 [Pruebas](https://europeinstead.com/es/tools/email-eu).
 - [GMX](https://www.gmx.net/) - Correo web gratuito y de pago con acceso IMAP y POP3, complemento de almacenamiento en la nube y calendario, operado desde Alemania. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/gmx).
 - [Infomaniak](https://www.infomaniak.com/) - Suite alojada de correo electrónico, calendario, contactos y almacenamiento en línea (kSuite), con correo con dominio propio, operada desde centros de datos suizos. 🇨🇭 [Pruebas](https://europeinstead.com/es/tools/infomaniak).
 - [Kolab Now](https://kolabnow.com) - Correo electrónico alojado, calendarios, contactos y almacenamiento de archivos para uso personal y de pequeñas empresas, operado por una empresa suiza en sus propios servidores. 🇨🇭 [Pruebas](https://europeinstead.com/es/tools/kolab-now).
 - [mailbox.org](https://mailbox.org/) - Correo alojado para usuarios particulares y empresas, con calendario, libreta de direcciones, almacenamiento de archivos, reuniones por vídeo y cifrado PGP o S/MIME. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/mailbox-org).
 - [Mailfence](https://mailfence.com/) - Correo cifrado alojado con calendario, contactos, grupos y almacenamiento de documentos, con acceso IMAP, SMTP y POP3. 🇧🇪 [Pruebas](https://europeinstead.com/es/tools/mailfence).
-- [Posteo](https://posteo.de/) - Alojamiento de correo sin publicidad con webmail, IMAP y SMTP, calendario y agenda, con almacenamiento cifrado y opciones de pago anónimas. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/posteo).
+- [Orneos](https://orneos.eu) - Espacio de trabajo europeo en línea con correo, calendario, almacenamiento de archivos, videoconferencias, edición ofimática en el navegador y asistente de IA, para particulares y equipos. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/orneos).
 - [Proton Mail](https://proton.me/mail) - Correo cifrado de extremo a extremo con webmail y apps móviles, integración de calendario y soporte de dominio propio. 🇨🇭 [Pruebas](https://europeinstead.com/es/tools/proton-mail).
 - [Runbox](https://runbox.com/) - Servicio de correo alojado con webmail, IMAP, SMTP, soporte de dominio propio y alias, operado desde Noruega. 🇳🇴 [Pruebas](https://europeinstead.com/es/tools/runbox).
 - [Tuta](https://tuta.com) - Correo, calendario y unidad cifrados de extremo a extremo para particulares y empresas, con apps web, de escritorio y móviles. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/tuta).
+- [Workstrata](https://workstrata.eu/) - Suite ofimática alojada con correo, calendario, documentos, hojas de cálculo, presentaciones, llamadas de audio y copias de trabajo de los archivos, con un plan gratuito y planes de pago para dominio propio. 🇨🇿 [Pruebas](https://europeinstead.com/es/tools/workstrata).
 
 ## Almacenamiento en la nube
 
@@ -339,8 +339,8 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 - [Inexchange](https://inexchange.com) - Servicio de facturación electrónica e intercambio de documentos comerciales que cubre Peppol, EDI, automatización de cuentas por pagar e informes de cumplimiento. 🇸🇪 [Pruebas](https://europeinstead.com/es/tools/inexchange).
 - [Konsolidator](https://konsolidator.com) - Plataforma en la nube para la consolidación financiera, la planificación y el presupuesto, y los informes para equipos de finanzas. 🇩🇰 [Pruebas](https://europeinstead.com/es/tools/konsolidator).
 - [Lexware Office](https://www.lexware.de) - Software de contabilidad en la nube para pequeñas empresas: facturas, justificantes, contabilidad, declaraciones de IVA y acceso para el asesor fiscal, con nómina opcional y una cuenta empresarial. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/lexware-office).
-- [Nmbrs](https://www.nmbrs.com) - Software en la nube de nóminas, RR. HH., contabilidad, facturación e informes para empresas y asesores, principalmente en los Países Bajos. 🇳🇱 [Pruebas](https://europeinstead.com/es/tools/nmbrs).
 - [Pleo](https://www.pleo.io) - Tarjetas corporativas y gestión de gastos. 🇩🇰 [Pruebas](https://europeinstead.com/es/tools/pleo).
+- [tjent](https://tjent.app) - App de escritorio de facturación y contabilidad para autónomos en Alemania: facturas ZUGFeRD y XRechnung, EÜR, IVA con ELSTER y exportación DATEV, con almacenamiento local. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/tjent).
 
 ## Recursos humanos
 
@@ -348,10 +348,10 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 - [Elevo](https://www.elevo.fr) - Software de gestión del talento de RR. HH. para evaluaciones del desempeño, objetivos, formación, competencias, encuestas de compromiso y ciclos de salarios. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/elevo).
 - [Factorial](https://factorial.com) - Software de RR. HH. que cubre vacaciones y ausencias, control horario, gestión del talento, nóminas, gastos y gestión de TI para empresas. 🇪🇸 [Pruebas](https://europeinstead.com/es/tools/factorial).
 - [itslearning](https://itslearning.com) - Sistema de gestión del aprendizaje en la nube para colegios e instituciones educativas. 🇳🇴 [Pruebas](https://europeinstead.com/es/tools/itslearning).
+- [Nmbrs](https://www.nmbrs.com) - Software en la nube de nóminas, RR. HH., contabilidad, facturación e informes para empresas y asesores, principalmente en los Países Bajos. 🇳🇱 [Pruebas](https://europeinstead.com/es/tools/nmbrs).
 - [OpenOlat](https://www.openolat.com) - Sistema de gestión del aprendizaje de código abierto para cursos, evaluación y comunicación, desarrollado por frentix y operado en Suiza. 🇨🇭 [Pruebas](https://europeinstead.com/es/tools/openolat).
 - [Personio](https://www.personio.com) - Software de RR. HH. para pequeñas y medianas empresas. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/personio).
 - [Reward Gateway](https://www.rewardgateway.com) - Plataforma de compromiso de empleados que combina reconocimiento, recompensas, descuentos y comunicaciones para empleadores. 🇬🇧 [Pruebas](https://europeinstead.com/es/tools/reward-gateway).
-- [Sage Payroll](https://www.sage.com/en-gb/sage-business-cloud/payroll/) - Software de nóminas en la nube para pequeñas empresas del Reino Unido, con procesos de pago, recibos de nómina, inscripción automática en pensiones y funciones básicas de RR. HH. 🇬🇧 [Pruebas](https://europeinstead.com/es/tools/sage-payroll).
 - [Taleez](https://taleez.com) - Sistema de seguimiento de candidatos para equipos de reclutamiento: publicación de ofertas en varios portales, base de datos de candidatos, portal de empleo y flujos de contratación colaborativos. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/taleez).
 - [Valamis](https://www.valamis.com) - Sistema de gestión del aprendizaje para empresas, para la formación de empleados, la formación en cumplimiento normativo y la gestión de competencias. 🇫🇮 [Pruebas](https://europeinstead.com/es/tools/valamis).
 

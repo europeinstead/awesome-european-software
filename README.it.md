@@ -103,6 +103,7 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 
 ## Analisi web
 
+- [Globatics](https://globatics.live/) - Analisi web ospitata che mostra i visitatori in tempo reale su un globo dal vivo; senza cookie per impostazione predefinita, con obiettivi, funnel, report sui ricavi, API e server MCP. 🇫🇷 [Prove](https://europeinstead.com/it/tools/globatics).
 - [Heft](https://heft.io) - Servizio di analisi web senza cookie, con statistiche in tempo reale, i cui dati sono elaborati e archiviati nell'UE. 🇩🇪 [Prove](https://europeinstead.com/it/tools/heft).
 - [Mouseflow](https://mouseflow.com) - Analisi del comportamento sui siti web con registrazione delle sessioni, heatmap, funnel e analisi dei moduli. 🇩🇰 [Prove](https://europeinstead.com/it/tools/mouseflow).
 - [Nordtally](https://nordtally.com) - Analisi web senza cookie ospitata presso Hetzner in Finlandia, con piano gratuito permanente, funnel, obiettivi, tracciamento dei ricavi, API di statistiche e server MCP. 🇩🇰 [Prove](https://europeinstead.com/it/tools/nordtally).
@@ -112,7 +113,6 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 - [Snitcher](https://www.snitcher.com) - Identifica le aziende che visitano un sito web, mostra le pagine che leggono e invia i dati a strumenti di CRM, Slack e outreach. 🇳🇱 [Prove](https://europeinstead.com/it/tools/snitcher).
 - [Statable](https://statable.com) - Servizio di web analytics senza cookie, con report in tempo reale, obiettivi, funnel e importazione da Google Analytics. 🇳🇱 [Prove](https://europeinstead.com/it/tools/statable).
 - [Statpur](https://statpur.com) - Analisi web senza cookie per uno o più siti: visitatori, fonti di traffico, obiettivi, funnel e attribuzione opzionale dei ricavi tramite Stripe, ospitata in Germania. 🇩🇪 [Prove](https://europeinstead.com/it/tools/statpur).
-- [TrustAnalytics](https://www.trustcomponent.com/en/products/analytics) - Analisi web con fonti di traffico, obiettivi, funnel, heatmap, replay delle sessioni, Web Vitals e tracciamento degli errori, senza cookie per impostazione predefinita e ospitata nell'UE. 🇩🇪 [Prove](https://europeinstead.com/it/tools/trustanalytics).
 
 ## SEO
 

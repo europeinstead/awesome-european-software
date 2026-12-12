@@ -103,6 +103,7 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 
 ## Webanalyse
 
+- [Globatics](https://globatics.live/) - Gehostete Webanalyse, die Besucher in Echtzeit auf einem Live-Globus zeigt; standardmäßig ohne Cookies, mit Zielen, Trichtern, Umsatzberichten, API und MCP-Server. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/globatics).
 - [Heft](https://heft.io) - Cookieloser Website-Analysedienst mit Echtzeitstatistiken, der Daten in der EU verarbeitet und speichert. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/heft).
 - [Mouseflow](https://mouseflow.com) - Verhaltensanalyse für Websites mit Session-Replay, Heatmaps, Funnels und Formularanalysen. 🇩🇰 [Nachweise](https://europeinstead.com/de/tools/mouseflow).
 - [Nordtally](https://nordtally.com) - Cookielose Web-Analyse, gehostet bei Hetzner in Finnland, mit dauerhaft kostenlosem Tarif, Trichtern, Zielen, Umsatzerfassung, Statistik-API und MCP-Server. 🇩🇰 [Nachweise](https://europeinstead.com/de/tools/nordtally).
@@ -112,7 +113,6 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [Snitcher](https://www.snitcher.com) - Erkennt Unternehmen, die eine Website besuchen, zeigt die gelesenen Seiten und sendet die Daten an CRM-, Slack- und Outreach-Tools. 🇳🇱 [Nachweise](https://europeinstead.com/de/tools/snitcher).
 - [Statable](https://statable.com) - Cookieloser Webanalysedienst mit Echtzeitberichten, Zielen, Trichtern und Import aus Google Analytics. 🇳🇱 [Nachweise](https://europeinstead.com/de/tools/statable).
 - [Statpur](https://statpur.com) - Cookiefreie Webanalyse für eine oder mehrere Websites: Besucher, Traffic-Quellen, Ziele, Funnels und optionale Umsatzzuordnung über Stripe, gehostet in Deutschland. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/statpur).
-- [TrustAnalytics](https://www.trustcomponent.com/en/products/analytics) - Webanalyse mit Traffic-Quellen, Zielen, Funnels, Heatmaps, Sitzungsaufzeichnung, Web Vitals und Fehlererfassung, standardmäßig ohne Cookies und in der EU gehostet. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/trustanalytics).
 
 ## SEO
 

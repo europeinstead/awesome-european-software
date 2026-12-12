@@ -103,6 +103,7 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 
 ## Web Analytics
 
+- [Globatics](https://globatics.live/) - Hosted web analytics that shows visitors on a live globe in real time; cookieless by default, with goals, funnels, revenue reports, an API and an MCP server. 🇫🇷 [Evidence](https://europeinstead.com/tools/globatics).
 - [Heft](https://heft.io) - Cookieless website analytics service with real-time statistics, processed and stored in the EU. 🇩🇪 [Evidence](https://europeinstead.com/tools/heft).
 - [Mouseflow](https://mouseflow.com) - Website behaviour analytics with session replay, heatmaps, funnels and form analytics. 🇩🇰 [Evidence](https://europeinstead.com/tools/mouseflow).
 - [Nordtally](https://nordtally.com) - Cookieless web analytics hosted on Hetzner in Finland, with a permanent free plan, funnels, goals, revenue tracking, a stats API and an MCP server. 🇩🇰 [Evidence](https://europeinstead.com/tools/nordtally).
@@ -112,7 +113,6 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Snitcher](https://www.snitcher.com) - Identifies the companies visiting a website, shows the pages they read and sends the data to CRM, Slack and outreach tools. 🇳🇱 [Evidence](https://europeinstead.com/tools/snitcher).
 - [Statable](https://statable.com) - Cookieless web analytics service with real-time reports, goals, funnels and Google Analytics import. 🇳🇱 [Evidence](https://europeinstead.com/tools/statable).
 - [Statpur](https://statpur.com) - Cookieless web analytics for one or more websites: visitors, traffic sources, goals, funnels and optional Stripe revenue attribution, hosted in Germany. 🇩🇪 [Evidence](https://europeinstead.com/tools/statpur).
-- [TrustAnalytics](https://www.trustcomponent.com/en/products/analytics) - Web analytics with traffic sources, goals, funnels, heatmaps, session replay, Web Vitals and error tracking, cookieless by default and hosted in the EU. 🇩🇪 [Evidence](https://europeinstead.com/tools/trustanalytics).
 
 ## SEO
 

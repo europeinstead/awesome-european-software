@@ -103,6 +103,7 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 
 ## Analyse web
 
+- [Globatics](https://globatics.live/) - Analytique web hébergée qui affiche les visiteurs en temps réel sur un globe en direct ; sans cookie par défaut, avec objectifs, entonnoirs, rapports de revenus, API et serveur MCP. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/globatics).
 - [Heft](https://heft.io) - Service d'analyse de sites web sans cookies, proposant des statistiques en temps réel, dont les données sont traitées et stockées dans l'UE. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/heft).
 - [Mouseflow](https://mouseflow.com) - Analyse du comportement sur les sites web avec relecture de session, cartes de chaleur, entonnoirs et analyse des formulaires. 🇩🇰 [Preuves](https://europeinstead.com/fr/tools/mouseflow).
 - [Nordtally](https://nordtally.com) - Analyse web sans cookies hébergée chez Hetzner en Finlande, avec une offre gratuite permanente, entonnoirs, objectifs, suivi du chiffre d'affaires, API de statistiques et serveur MCP. 🇩🇰 [Preuves](https://europeinstead.com/fr/tools/nordtally).
@@ -112,7 +113,6 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 - [Snitcher](https://www.snitcher.com) - Identifie les entreprises qui consultent un site web, affiche les pages qu'elles lisent et envoie les données vers des outils de CRM, Slack et de prospection. 🇳🇱 [Preuves](https://europeinstead.com/fr/tools/snitcher).
 - [Statable](https://statable.com) - Service d'analyse web sans cookies, avec rapports en temps réel, objectifs, entonnoirs et import depuis Google Analytics. 🇳🇱 [Preuves](https://europeinstead.com/fr/tools/statable).
 - [Statpur](https://statpur.com) - Analyse web sans cookies pour un ou plusieurs sites : visiteurs, sources de trafic, objectifs, entonnoirs et attribution optionnelle du chiffre d'affaires via Stripe, hébergée en Allemagne. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/statpur).
-- [TrustAnalytics](https://www.trustcomponent.com/en/products/analytics) - Analyse web avec sources de trafic, objectifs, entonnoirs, cartes de chaleur, relecture de sessions, Web Vitals et suivi des erreurs, sans cookies par défaut et hébergée dans l'UE. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/trustanalytics).
 
 ## SEO
 

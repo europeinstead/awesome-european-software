@@ -103,6 +103,7 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 
 ## Analítica web
 
+- [Globatics](https://globatics.live/) - Analítica web alojada que muestra a los visitantes en tiempo real sobre un globo en vivo; sin cookies por defecto, con objetivos, embudos, informes de ingresos, API y servidor MCP. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/globatics).
 - [Heft](https://heft.io) - Servicio de analítica web sin cookies, con estadísticas en tiempo real, cuyos datos se procesan y almacenan en la UE. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/heft).
 - [Mouseflow](https://mouseflow.com) - Análisis del comportamiento en sitios web con reproducción de sesiones, mapas de calor, embudos y análisis de formularios. 🇩🇰 [Pruebas](https://europeinstead.com/es/tools/mouseflow).
 - [Nordtally](https://nordtally.com) - Analítica web sin cookies alojada en Hetzner en Finlandia, con plan gratuito permanente, embudos, objetivos, seguimiento de ingresos, API de estadísticas y servidor MCP. 🇩🇰 [Pruebas](https://europeinstead.com/es/tools/nordtally).
@@ -112,7 +113,6 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 - [Snitcher](https://www.snitcher.com) - Identifica las empresas que visitan un sitio web, muestra las páginas que leen y envía los datos a herramientas de CRM, Slack y prospección comercial. 🇳🇱 [Pruebas](https://europeinstead.com/es/tools/snitcher).
 - [Statable](https://statable.com) - Servicio de analítica web sin cookies, con informes en tiempo real, objetivos, embudos e importación desde Google Analytics. 🇳🇱 [Pruebas](https://europeinstead.com/es/tools/statable).
 - [Statpur](https://statpur.com) - Analítica web sin cookies para uno o varios sitios: visitantes, fuentes de tráfico, objetivos, embudos y atribución opcional de ingresos mediante Stripe, alojada en Alemania. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/statpur).
-- [TrustAnalytics](https://www.trustcomponent.com/en/products/analytics) - Analítica web con fuentes de tráfico, objetivos, embudos, mapas de calor, repetición de sesiones, Web Vitals y seguimiento de errores, sin cookies por defecto y alojada en la UE. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/trustanalytics).
 
 ## SEO
 

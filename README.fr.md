@@ -77,6 +77,7 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 
 ## Support client
 
+- [AccountDesk](https://www.accountdesk.de/) - Helpdesk pour les petites équipes de service client : e-mail, Telegram, tickets GitHub et formulaire de contact du site dans une boîte partagée, avec une IA qui trie les demandes et rédige des réponses qu'une personne valide. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/accountdesk).
 - [Aveexia](https://aveexia.com/) - Plateforme d'agent IA pour les équipes de service client et les boutiques en ligne, qui répond à partir des connaissances validées de l'entreprise et passe la main à une personne ; le chat web est en service, les autres canaux dépendent de la configuration. 🇸🇪 [Preuves](https://europeinstead.com/fr/tools/aveexia).
 - [Crisp](https://crisp.chat) - Plateforme de messagerie client et de chat en direct. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/crisp).
 - [Famulor](https://www.famulor.io) - Plateforme d'agents vocaux et de messagerie IA pour gérer les appels entrants et sortants, WhatsApp, SMS et e-mail. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/famulor).
@@ -84,7 +85,6 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 - [OTOBO](https://otobo.io) - Plateforme open source de gestion de services et de tickets, avec hébergement géré en Allemagne. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/otobo).
 - [Sleekplan](https://sleekplan.com) - Plateforme de retours clients avec tableaux de feedback, feuilles de route, journaux des modifications et enquêtes pour les équipes produit. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/sleekplan).
 - [Smartsupp](https://www.smartsupp.com) - Plateforme de chat en direct et de chatbot pour sites web, avec les canaux WhatsApp, Messenger, Instagram et e-mail, ainsi que des assistants IA. 🇨🇿 [Preuves](https://europeinstead.com/fr/tools/smartsupp).
-- [Tiledesk](https://tiledesk.com) - Plateforme open source pour créer des agents IA et des chatbots avec chat en direct, transfert à un humain et support multicanal. 🇮🇹 [Preuves](https://europeinstead.com/fr/tools/tiledesk).
 - [YoureCom Cloud Arbeitsplatz](https://yourecom.de/cloud/arbeitsplatz/) - Gestion de tâches et système de tickets hébergés pour petites équipes et associations : tâches avec responsables, échéances et récurrence, et tickets de support avec statut et historique. Essai de 14 jours. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/yourecom-cloud-arbeitsplatz).
 - [Zammad](https://zammad.com) - Système de help desk et de gestion de tickets open source. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/zammad).
 
@@ -239,10 +239,10 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 - [Intric](https://www.intric.ai) - Plateforme d'assistants et d'agents IA pour le secteur public et les organisations réglementées, avec un choix de modèles de langage, un cloud UE, un déploiement sur site ou totalement isolé (air-gapped). 🇸🇪 [Preuves](https://europeinstead.com/fr/tools/intric).
 - [IONOS GPT](https://www.ionos.de/momentum/ionos-gpt) - Assistant de chat IA dans le navigateur pour la rédaction, la recherche avec recherche web et les questions sur des documents, exploité dans des centres de données appartenant à IONOS en Europe. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/ionos-gpt).
 - [Lumo](https://lumo.proton.me) - Assistant de chat IA axé sur la confidentialité, proposé par Proton, qui exécute des modèles de langage open source sur des serveurs contrôlés par Proton, avec un historique de discussion chiffré à accès zéro. 🇨🇭 [Preuves](https://europeinstead.com/fr/tools/lumo).
-- [Mistral AI](https://mistral.ai) - Fournisseur de modèles d'IA avec des modèles de langage à poids ouverts et commerciaux, une API, un assistant conversationnel et des outils pour créer des agents. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/mistral-ai).
 - [Noxtua](https://www.noxtua.com/) - Assistant IA juridique pour les professionnels du droit, couvrant la recherche, la rédaction et la relecture, hébergé sur une infrastructure européenne. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/noxtua).
 - [Privatemode AI](https://www.privatemode.ai) - Chat et API d'IA confidentiels qui exécutent des modèles open-weight dans des machines virtuelles chiffrées sur une infrastructure européenne. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/privatemode).
 - [Swisscom myAI](https://www.swisscom.ch/en/residential/internet-subscription/myai.html) - Assistant de conversation IA grand public de Swisscom pour la rédaction, la traduction, l'analyse de documents, la recherche web et la génération d'images, en version gratuite et Pro avec un Swisscom Login. 🇨🇭 [Preuves](https://europeinstead.com/fr/tools/swisscom-myai).
+- [Tiledesk](https://tiledesk.com) - Plateforme open source pour créer des agents IA et des chatbots avec chat en direct, transfert à un humain et support multicanal. 🇮🇹 [Preuves](https://europeinstead.com/fr/tools/tiledesk).
 
 ## Infrastructure cloud
 

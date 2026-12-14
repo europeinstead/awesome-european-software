@@ -77,6 +77,7 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 
 ## Customer Support
 
+- [AccountDesk](https://www.accountdesk.de/) - Help desk for small customer service teams: email, Telegram, GitHub issues and a website contact form in one shared inbox, with AI that sorts requests and drafts replies a person approves. 🇩🇪 [Evidence](https://europeinstead.com/tools/accountdesk).
 - [Aveexia](https://aveexia.com/) - AI agent platform for customer-service teams and online stores that answers from approved business knowledge and hands over to a person; web chat is live, other channels depend on setup. 🇸🇪 [Evidence](https://europeinstead.com/tools/aveexia).
 - [Crisp](https://crisp.chat) - Customer messaging and live chat platform. 🇫🇷 [Evidence](https://europeinstead.com/tools/crisp).
 - [Famulor](https://www.famulor.io) - AI voice and messaging agent platform for handling inbound and outbound calls, WhatsApp, SMS and email. 🇩🇪 [Evidence](https://europeinstead.com/tools/famulor).
@@ -84,7 +85,6 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [OTOBO](https://otobo.io) - Open-source service management and ticketing platform with managed hosting in Germany. 🇩🇪 [Evidence](https://europeinstead.com/tools/otobo).
 - [Sleekplan](https://sleekplan.com) - Customer feedback platform with feedback boards, roadmaps, changelogs and surveys for product teams. 🇩🇪 [Evidence](https://europeinstead.com/tools/sleekplan).
 - [Smartsupp](https://www.smartsupp.com) - Live chat and chatbot platform for websites, with WhatsApp, Messenger, Instagram and email channels and AI assistants. 🇨🇿 [Evidence](https://europeinstead.com/tools/smartsupp).
-- [Tiledesk](https://tiledesk.com) - Open-source platform for building AI agents and chatbots with live chat, human handoff and multichannel support. 🇮🇹 [Evidence](https://europeinstead.com/tools/tiledesk).
 - [YoureCom Cloud Arbeitsplatz](https://yourecom.de/cloud/arbeitsplatz/) - Hosted task management and ticketing for small teams and clubs: tasks with owners, deadlines and recurring tasks, and support tickets with status and history. 14-day trial. 🇩🇪 [Evidence](https://europeinstead.com/tools/yourecom-cloud-arbeitsplatz).
 - [Zammad](https://zammad.com) - Open-source helpdesk and ticketing system. 🇩🇪 [Evidence](https://europeinstead.com/tools/zammad).
 
@@ -239,10 +239,10 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Intric](https://www.intric.ai) - AI assistant and agent platform for public sector and regulated organisations, with a choice of language models, EU cloud, on-premises or air-gapped deployment. 🇸🇪 [Evidence](https://europeinstead.com/tools/intric).
 - [IONOS GPT](https://www.ionos.de/momentum/ionos-gpt) - Browser-based AI chat assistant for writing, research with web search and document questions, run in IONOS-owned data centres in Europe. 🇩🇪 [Evidence](https://europeinstead.com/tools/ionos-gpt).
 - [Lumo](https://lumo.proton.me) - Privacy-focused AI chat assistant from Proton, running open-source language models on Proton-controlled servers with zero-access encrypted chat history. 🇨🇭 [Evidence](https://europeinstead.com/tools/lumo).
-- [Mistral AI](https://mistral.ai) - AI model provider with open-weight and commercial language models, an API, a chat assistant and tools for building agents. 🇫🇷 [Evidence](https://europeinstead.com/tools/mistral-ai).
 - [Noxtua](https://www.noxtua.com/) - Legal AI assistant for legal professionals, covering research, drafting and editing, hosted on European infrastructure. 🇩🇪 [Evidence](https://europeinstead.com/tools/noxtua).
 - [Privatemode AI](https://www.privatemode.ai) - Confidential AI chat and API that runs open-weight models inside encrypted virtual machines on EU infrastructure. 🇩🇪 [Evidence](https://europeinstead.com/tools/privatemode).
 - [Swisscom myAI](https://www.swisscom.ch/en/residential/internet-subscription/myai.html) - Consumer AI chat assistant from Swisscom for writing, translation, document analysis, web search and image generation, in a free and a Pro tier with a Swisscom Login. 🇨🇭 [Evidence](https://europeinstead.com/tools/swisscom-myai).
+- [Tiledesk](https://tiledesk.com) - Open-source platform for building AI agents and chatbots with live chat, human handoff and multichannel support. 🇮🇹 [Evidence](https://europeinstead.com/tools/tiledesk).
 
 ## Cloud Infrastructure
 

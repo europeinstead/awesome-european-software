@@ -77,6 +77,7 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 
 ## Kundensupport
 
+- [AccountDesk](https://www.accountdesk.de/) - Helpdesk für kleine Kundenservice-Teams: E-Mail, Telegram, GitHub-Issues und ein Kontaktformular der Website in einem gemeinsamen Postfach, mit KI, die Anfragen einsortiert und Antworten entwirft, die eine Person freigibt. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/accountdesk).
 - [Aveexia](https://aveexia.com/) - KI-Agent-Plattform für Kundenservice-Teams und Onlineshops, die aus freigegebenem Unternehmenswissen antwortet und an Mitarbeitende übergibt; der Web-Chat ist live, weitere Kanäle hängen von der Einrichtung ab. 🇸🇪 [Nachweise](https://europeinstead.com/de/tools/aveexia).
 - [Crisp](https://crisp.chat) - Plattform für Kundenkommunikation und Live-Chat. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/crisp).
 - [Famulor](https://www.famulor.io) - Plattform für KI-Sprach- und Nachrichtenagenten, die eingehende und ausgehende Anrufe sowie WhatsApp, SMS und E-Mail bearbeitet. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/famulor).
@@ -84,7 +85,6 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [OTOBO](https://otobo.io) - Open-Source-Plattform für Service-Management und Ticketing mit verwaltetem Hosting in Deutschland. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/otobo).
 - [Sleekplan](https://sleekplan.com) - Plattform für Kundenfeedback mit Feedback-Boards, Roadmaps, Changelogs und Umfragen für Produktteams. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/sleekplan).
 - [Smartsupp](https://www.smartsupp.com) - Live-Chat- und Chatbot-Plattform für Websites, mit WhatsApp-, Messenger-, Instagram- und E-Mail-Kanälen sowie KI-Assistenten. 🇨🇿 [Nachweise](https://europeinstead.com/de/tools/smartsupp).
-- [Tiledesk](https://tiledesk.com) - Quelloffene Plattform zum Erstellen von KI-Agenten und Chatbots mit Live-Chat, Übergabe an Menschen und Support über mehrere Kanäle. 🇮🇹 [Nachweise](https://europeinstead.com/de/tools/tiledesk).
 - [YoureCom Cloud Arbeitsplatz](https://yourecom.de/cloud/arbeitsplatz/) - Gehostete Aufgabenverwaltung und Ticketsystem für kleine Teams und Vereine: Aufgaben mit Zuständigen, Fristen und Wiederholung sowie Support-Tickets mit Status und Verlauf. 14 Tage Testphase. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/yourecom-cloud-arbeitsplatz).
 - [Zammad](https://zammad.com) - Open-Source-Helpdesk- und Ticketsystem. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/zammad).
 
@@ -239,10 +239,10 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [Intric](https://www.intric.ai) - KI-Assistenz- und Agentenplattform für den öffentlichen Sektor und regulierte Organisationen, mit Auswahl an Sprachmodellen, EU-Cloud sowie Bereitstellung on-premises oder luftgetrennt (air-gapped). 🇸🇪 [Nachweise](https://europeinstead.com/de/tools/intric).
 - [IONOS GPT](https://www.ionos.de/momentum/ionos-gpt) - Browserbasierter KI-Chatassistent für Textarbeit, Recherche mit Websuche und Fragen zu Dokumenten, betrieben in IONOS-eigenen Rechenzentren in Europa. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/ionos-gpt).
 - [Lumo](https://lumo.proton.me) - Datenschutzorientierter KI-Chat-Assistent von Proton, der Open-Source-Sprachmodelle auf von Proton kontrollierten Servern betreibt und einen Chatverlauf mit Zero-Access-Verschlüsselung bietet. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/lumo).
-- [Mistral AI](https://mistral.ai) - Anbieter von KI-Modellen mit Open-Weight- und kommerziellen Sprachmodellen, einer API, einem Chat-Assistenten und Werkzeugen zum Aufbau von Agenten. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/mistral-ai).
 - [Noxtua](https://www.noxtua.com/) - KI-Assistent für Rechtsanwender, der Recherche, Entwurf und Überarbeitung abdeckt und auf europäischer Infrastruktur läuft. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/noxtua).
 - [Privatemode AI](https://www.privatemode.ai) - Vertraulicher KI-Chat und API, die Open-Weight-Modelle in verschlüsselten virtuellen Maschinen auf EU-Infrastruktur ausführen. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/privatemode).
 - [Swisscom myAI](https://www.swisscom.ch/en/residential/internet-subscription/myai.html) - KI-Chat-Assistent von Swisscom für Privatkunden zum Schreiben, Übersetzen, Analysieren von Dokumenten, für Websuche und Bilderzeugung, in einer kostenlosen und einer Pro-Version mit Swisscom Login. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/swisscom-myai).
+- [Tiledesk](https://tiledesk.com) - Quelloffene Plattform zum Erstellen von KI-Agenten und Chatbots mit Live-Chat, Übergabe an Menschen und Support über mehrere Kanäle. 🇮🇹 [Nachweise](https://europeinstead.com/de/tools/tiledesk).
 
 ## Cloud-Infrastruktur
 

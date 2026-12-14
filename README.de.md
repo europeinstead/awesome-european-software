@@ -47,8 +47,8 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [eTermin](https://www.etermin.net) - Software für Online-Terminbuchung und Terminplanung mit Buchungslinks, Kalendersynchronisation, automatischen Erinnerungen und Kundenverwaltung. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/etermin).
 - [lemcal](https://www.lemcal.com) - Terminplanungs-Werkzeug, das sich mit Google- oder Microsoft-Kalendern verbindet, damit Personen Zeitfenster über einen Link buchen können. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/lemcal).
 - [meetergo](https://meetergo.com) - Terminbuchungsplattform mit Kalenderlinks, Teamplanung, Nachrichten, Angeboten, elektronischen Signaturen und Zeiterfassung. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/meetergo).
-- [Planyo](https://www.planyo.com/) - Online-Reservierungs- und Buchungssystem für Vermietungen, Veranstaltungsorte, Kurse und andere buchbare Ressourcen. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/planyo).
 - [Rezervomat](https://rezervomat.eu/en/) - Online-Buchungssystem für terminbasierte Kleinunternehmen mit Teamkalender, Erinnerungen, Buchungsseite und Website-Widget. 🇸🇰 [Nachweise](https://europeinstead.com/de/tools/rezervomat).
+- [ServEase](https://servease.io/) - Webbasierte Buchungs- und Betriebsverwaltung für Dienstleistungsunternehmen: Online-Buchungen, Personal- und Ressourcenplanung, Kundendaten, Zahlungen, Berichte, ein einbettbares Widget und ein Kundenportal. 🇪🇸 [Nachweise](https://europeinstead.com/de/tools/servease).
 - [SuperSaaS](https://www.supersaas.com) - Online-Buchungs- und Terminplanungssoftware für Termine, Kurse, Räume und Vermietungen. 🇳🇱 [Nachweise](https://europeinstead.com/de/tools/supersaas).
 - [Zitli](https://zitli.ch) - Terminplanung, speziell für die Schweiz entwickelt. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/zitli).
 
@@ -370,8 +370,6 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 
 ## Compliance
 
-- [AEB](https://www.aeb.com) - Software für globale Handelskonformität, Zollmanagement, Logistik und Transportmanagement mit SAP-Integration. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/aeb).
-- [Axeptio](https://www.axept.io) - Consent-Management-Plattform für Websites und Apps, die ein individuell gestaltetes Einwilligungsbanner anzeigt, den Nachweis der Einwilligung speichert und Google Consent Mode und TCF unterstützt. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/axeptio).
 - [Consentmanager](https://www.consentmanager.net) - Consent-Management-Plattform für Websites und Apps, die Cookie-Banner anzeigt, Einwilligungen protokolliert und Cookies scannt. 🇸🇪 [Nachweise](https://europeinstead.com/de/tools/consentmanager).
 - [Greenomy](https://www.greenomy.io) - ESG-Berichtssoftware für die Erhebung und Berichterstattung nach CSRD, VSME und EU-Taxonomie, mit einem KI-Berater und Beratungsleistungen. 🇧🇪 [Nachweise](https://europeinstead.com/de/tools/greenomy).
 - [Kopexa](https://kopexa.com) - Cloud-Plattform für Informationssicherheit und Compliance-Management (ISMS, Risiken, Vorfälle, Audits, Lieferanten) für ISO 27001, NIS2, TISAX, DSGVO und DORA. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/kopexa).
@@ -379,6 +377,8 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [Priverion](https://www.priverion.com) - Compliance-Plattform für Datenschutz und Informationssicherheit mit ROPA, DPIA und Lieferantenrisikomanagement nach DSGVO, Schweizer FADP und ISO 27001. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/priverion).
 - [Sirdata](https://www.sirdata.com) - Französische Consent-Management-Plattform (ABconsent) und Hosting für Google Tag Manager Server-Side, mit Produkten für Audience-Daten. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/sirdata).
 - [Trapets](https://www.trapets.com) - Software zur Überwachung von Transaktionen zur Geldwäscheprävention, KYC, Sanktionsprüfung und Marktüberwachung für regulierte Finanzunternehmen. 🇸🇪 [Nachweise](https://europeinstead.com/de/tools/trapets).
+- [TrustConsent](https://www.trustcomponent.com/en/products/consent) - Cookie-Banner- und Einwilligungsverwaltung mit Skript-Blockierung, Seitenscans, Cookie-Erklärung und Einwilligungsnachweisen, in der EU gehostet, mit kostenlosem Tarif für eine Domain. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/trustconsent).
+- [VamiGRC](https://vamigrc.com/) - Software für Governance, Risiko und Compliance (NIS2, ISO 27001, EU-KI-Verordnung, DORA) mit Risikoregister, Kontrollen, Lieferanten und Prüfnachweisen. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/vamigrc).
 - [Verinice](https://verinice.com) - Quelloffene GRC-Software für Informationssicherheit (ISMS), Datenschutz und Business-Continuity-Management, als gehostete Cloud und zum Selbsthosting angeboten. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/verinice).
 
 ## Mitwirken

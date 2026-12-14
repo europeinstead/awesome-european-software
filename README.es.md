@@ -47,8 +47,8 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 - [eTermin](https://www.etermin.net) - Software en línea de reserva y programación de citas con enlaces de reserva, sincronización de calendario, recordatorios automáticos y gestión de clientes. 🇨🇭 [Pruebas](https://europeinstead.com/es/tools/etermin).
 - [lemcal](https://www.lemcal.com) - Herramienta de programación de reuniones que se conecta a calendarios de Google o Microsoft para que las personas reserven franjas horarias mediante un enlace. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/lemcal).
 - [meetergo](https://meetergo.com) - Plataforma de reserva de citas con enlaces de calendario, programación de equipos, mensajería, presupuestos, firmas electrónicas y control horario. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/meetergo).
-- [Planyo](https://www.planyo.com/) - Sistema de reservas y citas en línea para alquileres, espacios, clases y otros recursos reservables. 🇨🇭 [Pruebas](https://europeinstead.com/es/tools/planyo).
 - [Rezervomat](https://rezervomat.eu/en/) - Sistema de reservas en línea para pequeñas empresas que trabajan con cita previa, con calendario de equipo, recordatorios, página de reservas y widget para sitios web. 🇸🇰 [Pruebas](https://europeinstead.com/es/tools/rezervomat).
+- [ServEase](https://servease.io/) - Gestión web de reservas y de la actividad para empresas de servicios: reservas en línea, planificación de personal y recursos, fichas de clientes, pagos, informes, un widget incrustable y un portal de clientes. 🇪🇸 [Pruebas](https://europeinstead.com/es/tools/servease).
 - [SuperSaaS](https://www.supersaas.com) - Software de reservas en línea y programación de citas para citas, clases, salas y alquileres. 🇳🇱 [Pruebas](https://europeinstead.com/es/tools/supersaas).
 - [Zitli](https://zitli.ch) - Herramienta de programación de citas diseñada para Suiza. 🇨🇭 [Pruebas](https://europeinstead.com/es/tools/zitli).
 
@@ -370,8 +370,6 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 
 ## Cumplimiento normativo
 
-- [AEB](https://www.aeb.com) - Software para cumplimiento del comercio internacional, gestión aduanera, logística y gestión del transporte, con integración con SAP. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/aeb).
-- [Axeptio](https://www.axept.io) - Plataforma de gestión del consentimiento para sitios web y aplicaciones que muestra un banner de consentimiento personalizado, guarda la prueba del consentimiento y es compatible con Google Consent Mode y TCF. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/axeptio).
 - [Consentmanager](https://www.consentmanager.net) - Plataforma de gestión del consentimiento para sitios web y aplicaciones que muestra banners de cookies, registra los consentimientos y analiza las cookies. 🇸🇪 [Pruebas](https://europeinstead.com/es/tools/consentmanager).
 - [Greenomy](https://www.greenomy.io) - Software de informes ESG para la recogida y el reporte de datos de CSRD, VSME y la taxonomía de la UE, con un asesor de IA y servicios de consultoría. 🇧🇪 [Pruebas](https://europeinstead.com/es/tools/greenomy).
 - [Kopexa](https://kopexa.com) - Plataforma en la nube para la gestión de la seguridad de la información y el cumplimiento (SGSI, riesgos, incidentes, auditorías, proveedores) que cubre ISO 27001, NIS2, TISAX, RGPD y DORA. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/kopexa).
@@ -379,6 +377,8 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 - [Priverion](https://www.priverion.com) - Plataforma de cumplimiento de privacidad y seguridad de la información para ROPA, DPIA y gestión de riesgos de proveedores según el RGPD, la FADP suiza y la ISO 27001. 🇨🇭 [Pruebas](https://europeinstead.com/es/tools/priverion).
 - [Sirdata](https://www.sirdata.com) - Plataforma francesa de gestión del consentimiento (ABconsent) y alojamiento de Google Tag Manager en servidor, con productos de datos de audiencia. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/sirdata).
 - [Trapets](https://www.trapets.com) - Software de supervisión de transacciones contra el blanqueo, KYC, cribado de sanciones y vigilancia de mercado para empresas financieras reguladas. 🇸🇪 [Pruebas](https://europeinstead.com/es/tools/trapets).
+- [TrustConsent](https://www.trustcomponent.com/en/products/consent) - Servicio de banner de cookies y gestión del consentimiento con bloqueo de scripts, análisis de páginas, declaración de cookies y registros de consentimiento, alojado en la UE, con un plan gratuito para un dominio. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/trustconsent).
+- [VamiGRC](https://vamigrc.com/) - Software de gobernanza, riesgo y cumplimiento (NIS2, ISO 27001, Reglamento de IA de la UE, DORA) con registro de riesgos, controles, proveedores y evidencias de auditoría. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/vamigrc).
 - [Verinice](https://verinice.com) - Software GRC de código abierto para seguridad de la información (SGSI), protección de datos y gestión de la continuidad de negocio, ofrecido en la nube alojada y en autoalojamiento. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/verinice).
 
 ## Contribuir

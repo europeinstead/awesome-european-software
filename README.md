@@ -47,8 +47,8 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [eTermin](https://www.etermin.net) - Online appointment booking and scheduling software with booking links, calendar sync, automatic reminders and customer management. 🇨🇭 [Evidence](https://europeinstead.com/tools/etermin).
 - [lemcal](https://www.lemcal.com) - Meeting scheduling tool that connects to Google or Microsoft calendars so people can book time slots through a link. 🇫🇷 [Evidence](https://europeinstead.com/tools/lemcal).
 - [meetergo](https://meetergo.com) - Appointment booking platform with calendar links, team scheduling, messaging, quotes, e-signatures and time tracking. 🇩🇪 [Evidence](https://europeinstead.com/tools/meetergo).
-- [Planyo](https://www.planyo.com/) - Online reservation and booking system for rentals, venues, classes and other bookable resources. 🇨🇭 [Evidence](https://europeinstead.com/tools/planyo).
 - [Rezervomat](https://rezervomat.eu/en/) - Online booking system for appointment-based small businesses, with team calendar, reminders, booking page and website widget. 🇸🇰 [Evidence](https://europeinstead.com/tools/rezervomat).
+- [ServEase](https://servease.io/) - Web-based booking and business management for service businesses: online bookings, staff and resource scheduling, customer records, payments, reporting, an embeddable widget and a customer portal. 🇪🇸 [Evidence](https://europeinstead.com/tools/servease).
 - [SuperSaaS](https://www.supersaas.com) - Online booking and appointment scheduling software for appointments, classes, rooms and rentals. 🇳🇱 [Evidence](https://europeinstead.com/tools/supersaas).
 - [Zitli](https://zitli.ch) - Appointment scheduling built for Switzerland. 🇨🇭 [Evidence](https://europeinstead.com/tools/zitli).
 
@@ -370,8 +370,6 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 
 ## Compliance
 
-- [AEB](https://www.aeb.com) - Software for global trade compliance, customs management, logistics and transportation management, with SAP integration. 🇩🇪 [Evidence](https://europeinstead.com/tools/aeb).
-- [Axeptio](https://www.axept.io) - Consent management platform for websites and apps that shows a branded consent banner, stores proof of consent and supports Google Consent Mode and TCF. 🇫🇷 [Evidence](https://europeinstead.com/tools/axeptio).
 - [Consentmanager](https://www.consentmanager.net) - Consent management platform for websites and apps that shows cookie banners, records consent and scans cookies. 🇸🇪 [Evidence](https://europeinstead.com/tools/consentmanager).
 - [Greenomy](https://www.greenomy.io) - ESG reporting software for CSRD, VSME and EU Taxonomy data collection and reporting, with an AI advisor and advisory services. 🇧🇪 [Evidence](https://europeinstead.com/tools/greenomy).
 - [Kopexa](https://kopexa.com) - Cloud platform for information security and compliance management (ISMS, risk, incidents, audits, suppliers) covering ISO 27001, NIS2, TISAX, GDPR and DORA. 🇩🇪 [Evidence](https://europeinstead.com/tools/kopexa).
@@ -379,6 +377,8 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Priverion](https://www.priverion.com) - Privacy and information-security compliance platform for ROPA, DPIA and vendor risk management under GDPR, the Swiss FADP and ISO 27001. 🇨🇭 [Evidence](https://europeinstead.com/tools/priverion).
 - [Sirdata](https://www.sirdata.com) - French consent management platform (ABconsent) and server-side Google Tag Manager hosting, with audience data products. 🇫🇷 [Evidence](https://europeinstead.com/tools/sirdata).
 - [Trapets](https://www.trapets.com) - Software for anti-money-laundering transaction monitoring, KYC, sanctions screening and market surveillance for regulated financial firms. 🇸🇪 [Evidence](https://europeinstead.com/tools/trapets).
+- [TrustConsent](https://www.trustcomponent.com/en/products/consent) - Cookie banner and consent management service with script blocking, page scans, a cookie declaration and consent records, hosted in the EU, with a free plan for one domain. 🇩🇪 [Evidence](https://europeinstead.com/tools/trustconsent).
+- [VamiGRC](https://vamigrc.com/) - Governance, risk and compliance software for NIS2, ISO 27001, the EU AI Act and DORA, with risk register, controls, suppliers and audit evidence. 🇩🇪 [Evidence](https://europeinstead.com/tools/vamigrc).
 - [Verinice](https://verinice.com) - Open-source GRC software for information security (ISMS), data protection and business continuity management, offered as a hosted cloud and self-hosted. 🇩🇪 [Evidence](https://europeinstead.com/tools/verinice).
 
 ## Contributing

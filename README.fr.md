@@ -47,8 +47,8 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 - [eTermin](https://www.etermin.net) - Logiciel de prise de rendez-vous et de planification en ligne avec liens de réservation, synchronisation de calendrier, rappels automatiques et gestion de la clientèle. 🇨🇭 [Preuves](https://europeinstead.com/fr/tools/etermin).
 - [lemcal](https://www.lemcal.com) - Outil de planification de réunions qui se connecte aux agendas Google ou Microsoft pour que les personnes réservent des créneaux via un lien. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/lemcal).
 - [meetergo](https://meetergo.com) - Plateforme de prise de rendez-vous avec liens d'agenda, planification d'équipe, messagerie, devis, signatures électroniques et suivi du temps. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/meetergo).
-- [Planyo](https://www.planyo.com/) - Système de réservation en ligne pour locations, lieux, cours et autres ressources réservables. 🇨🇭 [Preuves](https://europeinstead.com/fr/tools/planyo).
 - [Rezervomat](https://rezervomat.eu/en/) - Système de réservation en ligne pour les petites entreprises travaillant sur rendez-vous, avec calendrier d'équipe, rappels, page de réservation et widget pour site web. 🇸🇰 [Preuves](https://europeinstead.com/fr/tools/rezervomat).
+- [ServEase](https://servease.io/) - Gestion de réservations et d'activité en ligne pour les entreprises de services : réservations en ligne, planning du personnel et des ressources, fiches clients, paiements, rapports, widget intégrable et portail client. 🇪🇸 [Preuves](https://europeinstead.com/fr/tools/servease).
 - [SuperSaaS](https://www.supersaas.com) - Logiciel de réservation en ligne et de prise de rendez-vous pour rendez-vous, cours, salles et locations. 🇳🇱 [Preuves](https://europeinstead.com/fr/tools/supersaas).
 - [Zitli](https://zitli.ch) - Prise de rendez-vous conçue pour la Suisse. 🇨🇭 [Preuves](https://europeinstead.com/fr/tools/zitli).
 
@@ -370,8 +370,6 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 
 ## Conformité
 
-- [AEB](https://www.aeb.com) - Logiciel de conformité du commerce mondial, de gestion douanière, de logistique et de gestion du transport, avec intégration SAP. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/aeb).
-- [Axeptio](https://www.axept.io) - Plateforme de gestion du consentement pour sites web et applications, qui affiche une bannière de consentement personnalisée, conserve la preuve du consentement et prend en charge Google Consent Mode et TCF. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/axeptio).
 - [Consentmanager](https://www.consentmanager.net) - Plateforme de gestion du consentement pour sites web et applications, qui affiche des bandeaux cookies, enregistre les consentements et analyse les cookies. 🇸🇪 [Preuves](https://europeinstead.com/fr/tools/consentmanager).
 - [Greenomy](https://www.greenomy.io) - Logiciel de reporting ESG pour la collecte et la déclaration des données CSRD, VSME et de la taxonomie européenne, avec un conseiller IA et des services de conseil. 🇧🇪 [Preuves](https://europeinstead.com/fr/tools/greenomy).
 - [Kopexa](https://kopexa.com) - Plateforme cloud de gestion de la sécurité de l'information et de la conformité (SMSI, risques, incidents, audits, fournisseurs) couvrant ISO 27001, NIS2, TISAX, RGPD et DORA. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/kopexa).
@@ -379,6 +377,8 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 - [Priverion](https://www.priverion.com) - Plateforme de conformité en matière de confidentialité et de sécurité de l'information pour le ROPA, la DPIA et la gestion des risques fournisseurs au titre du RGPD, de la FADP suisse et de l'ISO 27001. 🇨🇭 [Preuves](https://europeinstead.com/fr/tools/priverion).
 - [Sirdata](https://www.sirdata.com) - Plateforme française de gestion du consentement (ABconsent) et hébergement de Google Tag Manager côté serveur, avec des produits de données d'audience. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/sirdata).
 - [Trapets](https://www.trapets.com) - Logiciel de surveillance des transactions anti-blanchiment, KYC, filtrage des sanctions et surveillance de marché pour les établissements financiers régulés. 🇸🇪 [Preuves](https://europeinstead.com/fr/tools/trapets).
+- [TrustConsent](https://www.trustcomponent.com/en/products/consent) - Service de bannière de cookies et de gestion du consentement avec blocage des scripts, analyses de pages, déclaration des cookies et preuves de consentement, hébergé dans l'UE, avec une offre gratuite pour un domaine. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/trustconsent).
+- [VamiGRC](https://vamigrc.com/) - Logiciel de gouvernance, de gestion des risques et de conformité (NIS2, ISO 27001, règlement européen sur l'IA, DORA) avec registre des risques, contrôles, fournisseurs et preuves d'audit. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/vamigrc).
 - [Verinice](https://verinice.com) - Logiciel GRC open source pour la sécurité de l'information (SMSI), la protection des données et la gestion de la continuité d'activité, proposé en cloud hébergé et en auto-hébergement. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/verinice).
 
 ## Contribuer

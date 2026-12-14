@@ -47,8 +47,8 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 - [eTermin](https://www.etermin.net) - Software online per la prenotazione di appuntamenti e la pianificazione, con link di prenotazione, sincronizzazione del calendario, promemoria automatici e gestione dei clienti. 🇨🇭 [Prove](https://europeinstead.com/it/tools/etermin).
 - [lemcal](https://www.lemcal.com) - Strumento di pianificazione riunioni che si collega ai calendari Google o Microsoft, così le persone possono prenotare fasce orarie tramite un link. 🇫🇷 [Prove](https://europeinstead.com/it/tools/lemcal).
 - [meetergo](https://meetergo.com) - Piattaforma di prenotazione appuntamenti con link di calendario, pianificazione di team, messaggistica, preventivi, firme elettroniche e registrazione del tempo. 🇩🇪 [Prove](https://europeinstead.com/it/tools/meetergo).
-- [Planyo](https://www.planyo.com/) - Sistema online di prenotazione per noleggi, location, corsi e altre risorse prenotabili. 🇨🇭 [Prove](https://europeinstead.com/it/tools/planyo).
 - [Rezervomat](https://rezervomat.eu/en/) - Sistema di prenotazione online per piccole imprese che lavorano su appuntamento, con calendario del team, promemoria, pagina di prenotazione e widget per il sito web. 🇸🇰 [Prove](https://europeinstead.com/it/tools/rezervomat).
+- [ServEase](https://servease.io/) - Gestione web di prenotazioni e attività per le imprese di servizi: prenotazioni online, pianificazione di personale e risorse, anagrafica clienti, pagamenti, report, un widget incorporabile e un portale clienti. 🇪🇸 [Prove](https://europeinstead.com/it/tools/servease).
 - [SuperSaaS](https://www.supersaas.com) - Software di prenotazione online e pianificazione appuntamenti per appuntamenti, corsi, sale e noleggi. 🇳🇱 [Prove](https://europeinstead.com/it/tools/supersaas).
 - [Zitli](https://zitli.ch) - Pianificazione di appuntamenti pensata per la Svizzera. 🇨🇭 [Prove](https://europeinstead.com/it/tools/zitli).
 
@@ -370,8 +370,6 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 
 ## Conformità
 
-- [AEB](https://www.aeb.com) - Software per la compliance del commercio globale, la gestione doganale, la logistica e la gestione dei trasporti, con integrazione SAP. 🇩🇪 [Prove](https://europeinstead.com/it/tools/aeb).
-- [Axeptio](https://www.axept.io) - Piattaforma di gestione del consenso per siti web e app che mostra un banner di consenso personalizzato, conserva la prova del consenso e supporta Google Consent Mode e TCF. 🇫🇷 [Prove](https://europeinstead.com/it/tools/axeptio).
 - [Consentmanager](https://www.consentmanager.net) - Piattaforma di gestione del consenso per siti web e app che mostra banner cookie, registra i consensi e analizza i cookie. 🇸🇪 [Prove](https://europeinstead.com/it/tools/consentmanager).
 - [Greenomy](https://www.greenomy.io) - Software di reporting ESG per la raccolta e la rendicontazione dei dati CSRD, VSME e Tassonomia UE, con un consulente IA e servizi di consulenza. 🇧🇪 [Prove](https://europeinstead.com/it/tools/greenomy).
 - [Kopexa](https://kopexa.com) - Piattaforma cloud per la gestione della sicurezza delle informazioni e della conformità (ISMS, rischi, incidenti, audit, fornitori) che copre ISO 27001, NIS2, TISAX, GDPR e DORA. 🇩🇪 [Prove](https://europeinstead.com/it/tools/kopexa).
@@ -379,6 +377,8 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 - [Priverion](https://www.priverion.com) - Piattaforma di conformità per privacy e sicurezza delle informazioni per ROPA, DPIA e gestione del rischio fornitori ai sensi del GDPR, della FADP svizzera e dell'ISO 27001. 🇨🇭 [Prove](https://europeinstead.com/it/tools/priverion).
 - [Sirdata](https://www.sirdata.com) - Piattaforma francese di gestione del consenso (ABconsent) e hosting di Google Tag Manager server-side, con prodotti di dati di audience. 🇫🇷 [Prove](https://europeinstead.com/it/tools/sirdata).
 - [Trapets](https://www.trapets.com) - Software per il monitoraggio delle transazioni antiriciclaggio, KYC, screening delle sanzioni e sorveglianza di mercato per istituti finanziari regolamentati. 🇸🇪 [Prove](https://europeinstead.com/it/tools/trapets).
+- [TrustConsent](https://www.trustcomponent.com/en/products/consent) - Servizio di banner dei cookie e gestione del consenso con blocco degli script, scansioni delle pagine, dichiarazione dei cookie e registri del consenso, ospitato nell'UE, con un piano gratuito per un dominio. 🇩🇪 [Prove](https://europeinstead.com/it/tools/trustconsent).
+- [VamiGRC](https://vamigrc.com/) - Software di governance, rischio e conformità (NIS2, ISO 27001, Regolamento UE sull'IA, DORA) con registro dei rischi, controlli, fornitori ed evidenze di audit. 🇩🇪 [Prove](https://europeinstead.com/it/tools/vamigrc).
 - [Verinice](https://verinice.com) - Software GRC open source per la sicurezza delle informazioni (SGSI), la protezione dei dati e la gestione della continuità operativa, offerto in cloud ospitato e in self-hosting. 🇩🇪 [Prove](https://europeinstead.com/it/tools/verinice).
 
 ## Contribuire

@@ -156,6 +156,7 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Hourtick](https://hourtick.com) - Time tracking, task board and team chat for teams that work with AI agents. 🇩🇰 [Evidence](https://europeinstead.com/tools/hourtick).
 - [Kimai](https://www.kimai.org) - Open-source time-tracking application for freelancers and teams, available as a hosted cloud service or self-hosted. 🇦🇹 [Evidence](https://europeinstead.com/tools/kimai).
 - [proles](https://www.proles.ch) - Cloud time tracking and working-time reporting software for organisations in Switzerland. 🇨🇭 [Evidence](https://europeinstead.com/tools/proles-software).
+- [Proplanum](https://www.proplanum.com/en) - Staff scheduling and time-tracking software for shift-based businesses, with leave requests, a team app, a kiosk and payroll export. 🇵🇱 [Evidence](https://europeinstead.com/tools/proplanum).
 - [TimeLog](https://timelog.com) - Professional services automation software for time tracking, project and resource management, project accounting and invoicing. 🇩🇰 [Evidence](https://europeinstead.com/tools/timelog).
 
 ## Collaboration and Office
@@ -233,7 +234,7 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 
 ## AI Platforms
 
-- [CompanyGPT](https://innfactory.ai/de/leistungen/companygpt/) - Private AI chat assistant for companies, deployed into the customer's own Azure or STACKIT cloud account, with a choice of OpenAI, Anthropic, Google and self-hosted models. 🇩🇪 [Evidence](https://europeinstead.com/tools/companygpt).
+- [dokumentenchat](https://dokumentenchat.de) - Free AI chat over an uploaded document or photographed letter, without an account; each answer shows its passage in the original and files are deleted after 24 hours. 🇩🇪 [Evidence](https://europeinstead.com/tools/dokumentenchat).
 - [Enclosy](https://enclosy.com) - AI assistant platform for business teams, with data processed and stored in France on open-weights models. 🇫🇷 [Evidence](https://europeinstead.com/tools/enclosy).
 - [Euria](https://www.infomaniak.com/en/euria) - AI assistant for answering questions, writing, summarising, translating and transcribing, run by Infomaniak and hosted in Switzerland. 🇨🇭 [Evidence](https://europeinstead.com/tools/euria).
 - [Intric](https://www.intric.ai) - AI assistant and agent platform for public sector and regulated organisations, with a choice of language models, EU cloud, on-premises or air-gapped deployment. 🇸🇪 [Evidence](https://europeinstead.com/tools/intric).

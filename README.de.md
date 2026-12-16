@@ -156,6 +156,7 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [Hourtick](https://hourtick.com) - Zeiterfassung, Aufgabenboard und Team-Chat für Teams, die mit KI-Agenten arbeiten. 🇩🇰 [Nachweise](https://europeinstead.com/de/tools/hourtick).
 - [Kimai](https://www.kimai.org) - Open-Source-Anwendung zur Zeiterfassung für Freelancer und Teams, als gehosteter Cloud-Dienst oder selbst betrieben verfügbar. 🇦🇹 [Nachweise](https://europeinstead.com/de/tools/kimai).
 - [proles](https://www.proles.ch) - Cloud-Zeiterfassung und Software für die Arbeitszeitauswertung für Organisationen in der Schweiz. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/proles-software).
+- [Proplanum](https://www.proplanum.com/en) - Software für Dienstplanung und Zeiterfassung in Schichtbetrieben, mit Urlaubsanträgen, Team-App, Kiosk und Lohnexport. 🇵🇱 [Nachweise](https://europeinstead.com/de/tools/proplanum).
 - [TimeLog](https://timelog.com) - Software für Professional Services Automation mit Zeiterfassung, Projekt- und Ressourcenmanagement, Projektbuchhaltung und Rechnungsstellung. 🇩🇰 [Nachweise](https://europeinstead.com/de/tools/timelog).
 
 ## Zusammenarbeit und Office
@@ -233,7 +234,7 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 
 ## KI-Plattformen
 
-- [CompanyGPT](https://innfactory.ai/de/leistungen/companygpt/) - Private KI-Chatassistenz für Unternehmen, die in das eigene Azure- oder STACKIT-Cloud-Konto des Kunden eingerichtet wird, mit Auswahl an OpenAI-, Anthropic-, Google- und selbst gehosteten Modellen. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/companygpt).
+- [dokumentenchat](https://dokumentenchat.de) - Kostenloser KI-Chat zu einem hochgeladenen Dokument oder fotografierten Brief, ohne Konto; jede Antwort zeigt die Stelle im Original, Dateien werden nach 24 Stunden gelöscht. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/dokumentenchat).
 - [Enclosy](https://enclosy.com) - KI-Assistenzplattform für Geschäftsteams, bei der Daten in Frankreich verarbeitet und gespeichert werden, auf Open-Weights-Modellen. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/enclosy).
 - [Euria](https://www.infomaniak.com/en/euria) - KI-Assistent zum Beantworten von Fragen, Schreiben, Zusammenfassen, Übersetzen und Transkribieren, betrieben von Infomaniak und in der Schweiz gehostet. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/euria).
 - [Intric](https://www.intric.ai) - KI-Assistenz- und Agentenplattform für den öffentlichen Sektor und regulierte Organisationen, mit Auswahl an Sprachmodellen, EU-Cloud sowie Bereitstellung on-premises oder luftgetrennt (air-gapped). 🇸🇪 [Nachweise](https://europeinstead.com/de/tools/intric).

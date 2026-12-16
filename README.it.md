@@ -156,6 +156,7 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 - [Hourtick](https://hourtick.com) - Registrazione del tempo, board delle attività e chat di team per squadre che lavorano con agenti IA. 🇩🇰 [Prove](https://europeinstead.com/it/tools/hourtick).
 - [Kimai](https://www.kimai.org) - Applicazione open source per la registrazione del tempo per freelance e team, disponibile come servizio cloud ospitato o self-hosted. 🇦🇹 [Prove](https://europeinstead.com/it/tools/kimai).
 - [proles](https://www.proles.ch) - Software cloud per la rilevazione delle presenze e la rendicontazione dell'orario di lavoro per organizzazioni in Svizzera. 🇨🇭 [Prove](https://europeinstead.com/it/tools/proles-software).
+- [Proplanum](https://www.proplanum.com/en) - Software per la pianificazione dei turni e la rilevazione delle presenze nelle aziende con lavoro a turni, con richieste di ferie, app per il team, chiosco e esportazione per le paghe. 🇵🇱 [Prove](https://europeinstead.com/it/tools/proplanum).
 - [TimeLog](https://timelog.com) - Software di automazione dei servizi professionali per il tracciamento del tempo, la gestione di progetti e risorse, la contabilità di progetto e la fatturazione. 🇩🇰 [Prove](https://europeinstead.com/it/tools/timelog).
 
 ## Collaborazione e office
@@ -233,7 +234,7 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 
 ## Piattaforme di IA
 
-- [CompanyGPT](https://innfactory.ai/de/leistungen/companygpt/) - Assistente di chat IA privato per aziende, installato nell'account cloud Azure o STACKIT del cliente, con scelta tra modelli OpenAI, Anthropic, Google e self-hosted. 🇩🇪 [Prove](https://europeinstead.com/it/tools/companygpt).
+- [dokumentenchat](https://dokumentenchat.de) - Chat IA gratuita su un documento caricato o una lettera fotografata, senza account; ogni risposta mostra il passaggio nell'originale e i file vengono eliminati dopo 24 ore. 🇩🇪 [Prove](https://europeinstead.com/it/tools/dokumentenchat).
 - [Enclosy](https://enclosy.com) - Piattaforma di assistenti IA per team aziendali, con dati trattati e archiviati in Francia su modelli a pesi aperti. 🇫🇷 [Prove](https://europeinstead.com/it/tools/enclosy).
 - [Euria](https://www.infomaniak.com/en/euria) - Assistente IA per rispondere a domande, scrivere, riassumere, tradurre e trascrivere, gestito da Infomaniak e ospitato in Svizzera. 🇨🇭 [Prove](https://europeinstead.com/it/tools/euria).
 - [Intric](https://www.intric.ai) - Piattaforma di assistenti e agenti IA per il settore pubblico e le organizzazioni regolamentate, con scelta di modelli linguistici, cloud UE, e distribuzione on-premises o totalmente isolata (air-gapped). 🇸🇪 [Prove](https://europeinstead.com/it/tools/intric).

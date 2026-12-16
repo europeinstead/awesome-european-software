@@ -68,10 +68,10 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Axonaut](https://axonaut.com) - French business management software for small companies covering quotes, invoicing, CRM, expenses, accounting and projects. 🇫🇷 [Evidence](https://europeinstead.com/tools/axonaut).
 - [Bizzzle](https://bizzzle.se) - Swedish B2B lead platform to search Swedish companies, with built-in CRM, REST API and AI-drafted outreach. 🇸🇪 [Evidence](https://europeinstead.com/tools/bizzzle).
 - [Brevo](https://www.brevo.com) - Email marketing, CRM and customer engagement platform. 🇫🇷 [Evidence](https://europeinstead.com/tools/brevo).
+- [Kaptaain](https://kaptaain.com/) - French CRM for small teams with contact records, projects, tasks, forms and AI agents, offered as a hosted service with a free plan. 🇫🇷 [Evidence](https://europeinstead.com/tools/kaptaain).
 - [Kasar](https://kasar.app) - AI-native CRM that captures emails, messages, calls and meetings and keeps customer records and follow-ups up to date. 🇫🇷 [Evidence](https://europeinstead.com/tools/kasar).
 - [Odoo](https://www.odoo.com) - Suite of business apps: ERP, CRM, accounting and more. 🇧🇪 [Evidence](https://europeinstead.com/tools/odoo).
 - [Salesflare](https://salesflare.com) - CRM for B2B teams that logs emails and meetings automatically and manages pipelines, email sequences and lead finding. 🇧🇪 [Evidence](https://europeinstead.com/tools/salesflare).
-- [SalesViewer](https://www.salesviewer.com) - Website visitor identification tool that shows B2B sales teams which companies visit their website. 🇩🇪 [Evidence](https://europeinstead.com/tools/salesviewer).
 - [SuperOffice](https://www.superoffice.com) - Cloud CRM platform for sales, marketing and customer service in small and medium-sized businesses. 🇳🇴 [Evidence](https://europeinstead.com/tools/superoffice).
 - [The-Y CRM](https://the-y.at/en/crm/) - All-in-one CRM with shared inbox, pipeline, phone system, appointments, invoicing and marketing; free tier, cloud or self-hosted. Alpha stage. 🇦🇹 [Evidence](https://europeinstead.com/tools/the-y-crm).
 
@@ -121,9 +121,9 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Localistico](https://localistico.com) - Local marketing platform for multi-location brands: listings, store pages, reviews, local analytics, ads and posts. 🇬🇧 [Evidence](https://europeinstead.com/tools/localistico).
 - [Morningscore](https://morningscore.io) - Web-based SEO and AI-search visibility tool with rank tracking, site health checks and backlink analysis. 🇩🇰 [Evidence](https://europeinstead.com/tools/morningscore).
 - [Moso](https://gomoso.ai) - AI marketing workspace for B2B teams that tracks Google rankings and AI-answer visibility, drafts SEO content and manages Google Ads; changes to connected tools run only after approval. 🇫🇷 [Evidence](https://europeinstead.com/tools/moso).
+- [Orima](https://orima.tech/) - AI website manager for small businesses that prepares SEO, content and security changes for the owner to approve. Closed pilot: registering interest joins a waitlist. 🇩🇪 [Evidence](https://europeinstead.com/tools/orima).
 - [PageRangers](https://pagerangers.com) - SEO software with a technical SEO suite, a content suite and an AI visibility suite, with API access and data export. 🇩🇪 [Evidence](https://europeinstead.com/tools/pagerangers).
 - [Semji](https://semji.com) - Generative visibility platform that tracks brand visibility in AI assistants and Google, and produces and publishes content to a CMS. 🇫🇷 [Evidence](https://europeinstead.com/tools/semji).
-- [Seolyzer](https://seolyzer.io) - Technical SEO platform with a website crawler, server log analysis and cross-analysis, available as SaaS and through an API. 🇫🇷 [Evidence](https://europeinstead.com/tools/seolyzer).
 - [WordLift](https://wordlift.io) - AI search platform that builds a knowledge graph and structured data for websites to help content be found by search engines and AI assistants. 🇮🇹 [Evidence](https://europeinstead.com/tools/wordlift).
 - [XOVI](https://www.xovi.com) - SEO software suite for keyword and rank tracking, site audits, backlink analysis and client reporting, plus an AI-visibility tool. 🇩🇪 [Evidence](https://europeinstead.com/tools/xovi).
 
@@ -152,6 +152,7 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Crewmeister](https://crewmeister.com) - Cloud time tracking, shift planning and leave planning software for small businesses and teams of up to 50 employees. 🇩🇪 [Evidence](https://europeinstead.com/tools/crewmeister).
 - [Dogn](https://dogn.app/en) - Local-first desktop time tracker for freelancers on Mac, Windows and Linux: timers on a day timeline, hours assigned to clients, CSV and PDF timesheets. 🇩🇪 [Evidence](https://europeinstead.com/tools/dogn).
 - [FichMe](https://fichme.com) - Time and attendance software for Spanish employers: clock-ins, shifts, absences and working-hours reports, with a mobile app, kiosk mode and API. 🇪🇸 [Evidence](https://europeinstead.com/tools/fichme).
+- [FieldLog](https://fieldlog.tech) - Online software for temporary-work agencies: temp-worker pool, client requests, assignment contracts, timesheets declared on the phone and validated by the client by e-mail link. 🇫🇷 [Evidence](https://europeinstead.com/tools/fieldlog).
 - [GFOS](https://www.gfos.com) - Workforce management, time and attendance, manufacturing execution and access control software, offered on-premises or as a hosted cloud service. 🇩🇪 [Evidence](https://europeinstead.com/tools/gfos).
 - [Hourtick](https://hourtick.com) - Time tracking, task board and team chat for teams that work with AI agents. 🇩🇰 [Evidence](https://europeinstead.com/tools/hourtick).
 - [Kimai](https://www.kimai.org) - Open-source time-tracking application for freelancers and teams, available as a hosted cloud service or self-hosted. 🇦🇹 [Evidence](https://europeinstead.com/tools/kimai).

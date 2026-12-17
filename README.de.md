@@ -355,7 +355,7 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [Personio](https://www.personio.com) - HR-Software für kleine und mittlere Unternehmen. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/personio).
 - [Reward Gateway](https://www.rewardgateway.com) - Plattform zur Mitarbeiterbindung, die Anerkennung, Prämien, Rabatte und interne Kommunikation für Arbeitgeber verbindet. 🇬🇧 [Nachweise](https://europeinstead.com/de/tools/reward-gateway).
 - [Taleez](https://taleez.com) - Bewerbermanagementsystem für Recruiting-Teams: Stellenanzeigen auf mehreren Portalen, Kandidatendatenbank, Karriereseite und gemeinsame Einstellungsprozesse. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/taleez).
-- [Valamis](https://www.valamis.com) - Enterprise-Lernmanagementsystem für Mitarbeiterschulungen, Compliance-Schulungen und Kompetenzmanagement. 🇫🇮 [Nachweise](https://europeinstead.com/de/tools/valamis).
+- [Timalie](https://timalie.com/) - Französischer Marktplatz für Freelancer-Dienstleistungen, auf dem Käufer Festpreisangebote unabhängiger Freelancer bestellen und per Karte über Stripe bezahlen; Anbieter veröffentlichen Angebote im kostenlosen oder einem kostenpflichtigen Tarif. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/timalie).
 
 ## Sicherheit
 

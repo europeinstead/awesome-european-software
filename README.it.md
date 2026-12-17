@@ -355,7 +355,7 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 - [Personio](https://www.personio.com) - Software HR per piccole e medie imprese. 🇩🇪 [Prove](https://europeinstead.com/it/tools/personio).
 - [Reward Gateway](https://www.rewardgateway.com) - Piattaforma di engagement dei dipendenti che combina riconoscimenti, premi, sconti e comunicazioni per i datori di lavoro. 🇬🇧 [Prove](https://europeinstead.com/it/tools/reward-gateway).
 - [Taleez](https://taleez.com) - Sistema di gestione delle candidature per i team di recruiting: pubblicazione multipla di annunci, banca dati dei candidati, pagina carriere e processi di selezione collaborativi. 🇫🇷 [Prove](https://europeinstead.com/it/tools/taleez).
-- [Valamis](https://www.valamis.com) - Sistema di gestione dell'apprendimento per le aziende, per la formazione dei dipendenti, la formazione di compliance e la gestione delle competenze. 🇫🇮 [Prove](https://europeinstead.com/it/tools/valamis).
+- [Timalie](https://timalie.com/) - Marketplace francese di servizi freelance in cui gli acquirenti ordinano offerte a prezzo fisso da freelance indipendenti e pagano con carta tramite Stripe; i venditori pubblicano offerte con un piano gratuito o a pagamento. 🇫🇷 [Prove](https://europeinstead.com/it/tools/timalie).
 
 ## Sicurezza
 

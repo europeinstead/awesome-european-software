@@ -355,7 +355,7 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Personio](https://www.personio.com) - HR software for small and medium-sized companies. 🇩🇪 [Evidence](https://europeinstead.com/tools/personio).
 - [Reward Gateway](https://www.rewardgateway.com) - Employee engagement platform combining recognition, rewards, discounts and communications for employers. 🇬🇧 [Evidence](https://europeinstead.com/tools/reward-gateway).
 - [Taleez](https://taleez.com) - Applicant tracking system for recruiting teams: job multiposting, candidate database, career site and collaborative hiring workflows. 🇫🇷 [Evidence](https://europeinstead.com/tools/taleez).
-- [Valamis](https://www.valamis.com) - Enterprise learning management system for employee training, compliance training and skills management. 🇫🇮 [Evidence](https://europeinstead.com/tools/valamis).
+- [Timalie](https://timalie.com/) - French freelance services marketplace where buyers order fixed-price offers from independent freelancers and pay by card through Stripe; sellers publish offers on a free or paid plan. 🇫🇷 [Evidence](https://europeinstead.com/tools/timalie).
 
 ## Security
 

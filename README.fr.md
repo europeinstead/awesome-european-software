@@ -355,7 +355,7 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 - [Personio](https://www.personio.com) - Logiciel RH pour les petites et moyennes entreprises. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/personio).
 - [Reward Gateway](https://www.rewardgateway.com) - Plateforme d'engagement des salariés combinant reconnaissance, récompenses, réductions et communication pour les employeurs. 🇬🇧 [Preuves](https://europeinstead.com/fr/tools/reward-gateway).
 - [Taleez](https://taleez.com) - Logiciel de suivi des candidatures (ATS) pour les équipes de recrutement : diffusion multiple des offres, base de candidats, site carrière et processus d'embauche collaboratifs. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/taleez).
-- [Valamis](https://www.valamis.com) - Système de gestion de l'apprentissage pour entreprises, destiné à la formation des salariés, à la formation de conformité et à la gestion des compétences. 🇫🇮 [Preuves](https://europeinstead.com/fr/tools/valamis).
+- [Timalie](https://timalie.com/) - Place de marché française de services freelances où les acheteurs commandent des offres à prix fixe auprès de freelances indépendants et paient par carte via Stripe ; les vendeurs publient leurs offres avec une formule gratuite ou payante. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/timalie).
 
 ## Sécurité
 

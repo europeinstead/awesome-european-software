@@ -355,7 +355,7 @@ El enlace «Pruebas» junto a cada herramienta abre su página en [Europe Instea
 - [Personio](https://www.personio.com) - Software de RR. HH. para pequeñas y medianas empresas. 🇩🇪 [Pruebas](https://europeinstead.com/es/tools/personio).
 - [Reward Gateway](https://www.rewardgateway.com) - Plataforma de compromiso de empleados que combina reconocimiento, recompensas, descuentos y comunicaciones para empleadores. 🇬🇧 [Pruebas](https://europeinstead.com/es/tools/reward-gateway).
 - [Taleez](https://taleez.com) - Sistema de seguimiento de candidatos para equipos de reclutamiento: publicación de ofertas en varios portales, base de datos de candidatos, portal de empleo y flujos de contratación colaborativos. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/taleez).
-- [Valamis](https://www.valamis.com) - Sistema de gestión del aprendizaje para empresas, para la formación de empleados, la formación en cumplimiento normativo y la gestión de competencias. 🇫🇮 [Pruebas](https://europeinstead.com/es/tools/valamis).
+- [Timalie](https://timalie.com/) - Mercado francés de servicios freelance donde los compradores piden ofertas de precio fijo a freelancers independientes y pagan con tarjeta a través de Stripe; los vendedores publican ofertas con un plan gratuito o de pago. 🇫🇷 [Pruebas](https://europeinstead.com/es/tools/timalie).
 
 ## Seguridad
 

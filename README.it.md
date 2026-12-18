@@ -97,9 +97,9 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 - [Inxmail](https://www.inxmail.de) - Piattaforma di email marketing con invio di newsletter, automazioni ed email transazionali, ospitata in Germania. 🇩🇪 [Prove](https://europeinstead.com/it/tools/inxmail).
 - [MailerLite](https://www.mailerlite.com) - Piattaforma di email marketing con automazioni, landing page, moduli di iscrizione e costruttore di siti. 🇮🇪 [Prove](https://europeinstead.com/it/tools/mailerlite).
 - [Mailingwork](https://www.mailingwork.de) - Software di email marketing e automazione del marketing con supporto multi-account per agenzie, rivenditori e aziende con più brand. 🇩🇪 [Prove](https://europeinstead.com/it/tools/mailingwork).
-- [Mailjet](https://www.mailjet.com) - Piattaforma e-mail per inviare messaggi transazionali e di marketing tramite API o relay SMTP, con editor, elenchi di contatti, modelli, webhook e un piano gratuito. 🇫🇷 [Prove](https://europeinstead.com/it/tools/mailjet).
 - [rapidmail](https://www.rapidmail.com) - Software di newsletter e email marketing con template, gestione dei contatti, automazioni ed email transazionali. 🇩🇪 [Prove](https://europeinstead.com/it/tools/rapidmail).
 - [Sender](https://www.sender.net) - Piattaforma di email e SMS marketing con campagne, automazioni, moduli e piano gratuito. 🇱🇹 [Prove](https://europeinstead.com/it/tools/sender).
+- [StopBouncing](https://www.stopbouncing.com) - Servizio di verifica di indirizzi e-mail a consumo, per elenchi CSV in blocco e tramite API REST; controlla sintassi, record MX, caselle via SMTP e indirizzi usa e getta, catch-all e di ruolo. 🇳🇱 [Prove](https://europeinstead.com/it/tools/stopbouncing).
 
 ## Analisi web
 

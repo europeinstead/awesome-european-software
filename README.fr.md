@@ -97,9 +97,9 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 - [Inxmail](https://www.inxmail.de) - Plateforme de marketing par e-mail avec envoi de newsletters, automatisations et e-mails transactionnels, hébergée en Allemagne. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/inxmail).
 - [MailerLite](https://www.mailerlite.com) - Plateforme de marketing par e-mail avec automatisation, pages d'atterrissage, formulaires d'inscription et créateur de site web. 🇮🇪 [Preuves](https://europeinstead.com/fr/tools/mailerlite).
 - [Mailingwork](https://www.mailingwork.de) - Logiciel de marketing par e-mail et d'automatisation marketing avec gestion multi-comptes pour les agences, revendeurs et entreprises ayant plusieurs marques. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/mailingwork).
-- [Mailjet](https://www.mailjet.com) - Plateforme d'e-mailing pour envoyer des e-mails transactionnels et marketing via une API ou un relais SMTP, avec éditeur, listes de contacts, modèles, webhooks et une offre gratuite. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/mailjet).
 - [rapidmail](https://www.rapidmail.com) - Logiciel de newsletters et d'e-mailing marketing avec modèles, gestion des contacts, automatisation et e-mails transactionnels. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/rapidmail).
 - [Sender](https://www.sender.net) - Plateforme de marketing par e-mail et SMS avec campagnes, automatisation, formulaires et offre gratuite. 🇱🇹 [Preuves](https://europeinstead.com/fr/tools/sender).
+- [StopBouncing](https://www.stopbouncing.com) - Service de vérification d'e-mails à l'usage, pour des listes CSV en masse et par API REST ; contrôle la syntaxe, les enregistrements MX, les boîtes aux lettres par SMTP, ainsi que les adresses jetables, catch-all et de rôle. 🇳🇱 [Preuves](https://europeinstead.com/fr/tools/stopbouncing).
 
 ## Analyse web
 

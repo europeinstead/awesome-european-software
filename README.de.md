@@ -97,9 +97,9 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [Inxmail](https://www.inxmail.de) - E-Mail-Marketing-Plattform für Newsletter, Automatisierung und den Versand transaktionaler E-Mails, gehostet in Deutschland. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/inxmail).
 - [MailerLite](https://www.mailerlite.com) - E-Mail-Marketing-Plattform mit Automatisierung, Landingpages, Anmeldeformularen und einem Website-Baukasten. 🇮🇪 [Nachweise](https://europeinstead.com/de/tools/mailerlite).
 - [Mailingwork](https://www.mailingwork.de) - Software für E-Mail-Marketing und Marketingautomatisierung mit Mehrkontenunterstützung für Agenturen, Wiederverkäufer und Unternehmen mit mehreren Marken. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/mailingwork).
-- [Mailjet](https://www.mailjet.com) - E-Mail-Plattform für den Versand von Transaktions- und Marketing-E-Mails über eine API oder ein SMTP-Relay, mit Editor, Kontaktlisten, Vorlagen, Webhooks und einem kostenlosen Tarif. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/mailjet).
 - [rapidmail](https://www.rapidmail.com) - Software für Newsletter und E-Mail-Marketing mit Vorlagen, Kontaktverwaltung, Automatisierung und transaktionalen E-Mails. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/rapidmail).
 - [Sender](https://www.sender.net) - Plattform für E-Mail- und SMS-Marketing mit Kampagnen, Automatisierung, Formularen und einem kostenlosen Tarif. 🇱🇹 [Nachweise](https://europeinstead.com/de/tools/sender).
+- [StopBouncing](https://www.stopbouncing.com) - Pay-as-you-go-Dienst zur E-Mail-Verifizierung für Massenlisten (CSV) und per REST-API; prüft Syntax, MX-Einträge, Postfächer per SMTP sowie Wegwerf-, Catch-all- und Rollenadressen. 🇳🇱 [Nachweise](https://europeinstead.com/de/tools/stopbouncing).
 
 ## Webanalyse
 

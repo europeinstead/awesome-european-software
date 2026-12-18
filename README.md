@@ -97,9 +97,9 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Inxmail](https://www.inxmail.de) - Email marketing platform with newsletter, automation and transactional email sending, hosted in Germany. 🇩🇪 [Evidence](https://europeinstead.com/tools/inxmail).
 - [MailerLite](https://www.mailerlite.com) - Email marketing platform with automation, landing pages, signup forms and a website builder. 🇮🇪 [Evidence](https://europeinstead.com/tools/mailerlite).
 - [Mailingwork](https://www.mailingwork.de) - Email marketing and marketing automation software with multi-account support for agencies, resellers and companies with several brands. 🇩🇪 [Evidence](https://europeinstead.com/tools/mailingwork).
-- [Mailjet](https://www.mailjet.com) - Email platform for sending transactional and marketing email through an API or SMTP relay, with an editor, contact lists, templates, webhooks and a free plan. 🇫🇷 [Evidence](https://europeinstead.com/tools/mailjet).
 - [rapidmail](https://www.rapidmail.com) - Newsletter and email marketing software with templates, contact management, automation and transactional email. 🇩🇪 [Evidence](https://europeinstead.com/tools/rapidmail).
 - [Sender](https://www.sender.net) - Email and SMS marketing platform with campaigns, automation, forms and a free plan. 🇱🇹 [Evidence](https://europeinstead.com/tools/sender).
+- [StopBouncing](https://www.stopbouncing.com) - Pay-as-you-go email verification service for bulk CSV lists and a REST API, checking syntax, MX records, mailboxes by SMTP, disposable, catch-all and role addresses. 🇳🇱 [Evidence](https://europeinstead.com/tools/stopbouncing).
 
 ## Web Analytics
 

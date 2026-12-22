@@ -48,8 +48,8 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [lemcal](https://www.lemcal.com) - Terminplanungs-Werkzeug, das sich mit Google- oder Microsoft-Kalendern verbindet, damit Personen Zeitfenster über einen Link buchen können. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/lemcal).
 - [meetergo](https://meetergo.com) - Terminbuchungsplattform mit Kalenderlinks, Teamplanung, Nachrichten, Angeboten, elektronischen Signaturen und Zeiterfassung. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/meetergo).
 - [Rezervomat](https://rezervomat.eu/en/) - Online-Buchungssystem für terminbasierte Kleinunternehmen mit Teamkalender, Erinnerungen, Buchungsseite und Website-Widget. 🇸🇰 [Nachweise](https://europeinstead.com/de/tools/rezervomat).
-- [ServEase](https://servease.io/) - Webbasierte Buchungs- und Betriebsverwaltung für Dienstleistungsunternehmen: Online-Buchungen, Personal- und Ressourcenplanung, Kundendaten, Zahlungen, Berichte, ein einbettbares Widget und ein Kundenportal. 🇪🇸 [Nachweise](https://europeinstead.com/de/tools/servease).
 - [SuperSaaS](https://www.supersaas.com) - Online-Buchungs- und Terminplanungssoftware für Termine, Kurse, Räume und Vermietungen. 🇳🇱 [Nachweise](https://europeinstead.com/de/tools/supersaas).
+- [Weqly](https://weqly.com) - Web-App zur Schichtplanung mit wiederkehrenden Schichten, Vorlagen, Schichttausch, Urlaubsanträgen, Ein- und Ausstempeln sowie Pausenerfassung. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/weqly).
 - [Zitli](https://zitli.ch) - Terminplanung, speziell für die Schweiz entwickelt. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/zitli).
 
 ## Formulare und Umfragen
@@ -96,10 +96,10 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [Hyvor Post](https://hyvor.com/post) - Datenschutzorientierte Newsletter-Plattform mit Anmeldeformularen, einer Archivseite und ohne Tracking von Öffnungen oder Klicks. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/hyvor-post).
 - [Inxmail](https://www.inxmail.de) - E-Mail-Marketing-Plattform für Newsletter, Automatisierung und den Versand transaktionaler E-Mails, gehostet in Deutschland. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/inxmail).
 - [MailerLite](https://www.mailerlite.com) - E-Mail-Marketing-Plattform mit Automatisierung, Landingpages, Anmeldeformularen und einem Website-Baukasten. 🇮🇪 [Nachweise](https://europeinstead.com/de/tools/mailerlite).
-- [Mailingwork](https://www.mailingwork.de) - Software für E-Mail-Marketing und Marketingautomatisierung mit Mehrkontenunterstützung für Agenturen, Wiederverkäufer und Unternehmen mit mehreren Marken. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/mailingwork).
 - [rapidmail](https://www.rapidmail.com) - Software für Newsletter und E-Mail-Marketing mit Vorlagen, Kontaktverwaltung, Automatisierung und transaktionalen E-Mails. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/rapidmail).
 - [Sender](https://www.sender.net) - Plattform für E-Mail- und SMS-Marketing mit Kampagnen, Automatisierung, Formularen und einem kostenlosen Tarif. 🇱🇹 [Nachweise](https://europeinstead.com/de/tools/sender).
 - [StopBouncing](https://www.stopbouncing.com) - Pay-as-you-go-Dienst zur E-Mail-Verifizierung für Massenlisten (CSV) und per REST-API; prüft Syntax, MX-Einträge, Postfächer per SMTP sowie Wegwerf-, Catch-all- und Rollenadressen. 🇳🇱 [Nachweise](https://europeinstead.com/de/tools/stopbouncing).
+- [TinyCourier](https://tinycourier.com) - Einfache Newsletter-Plattform mit Abonnentenlisten, Anmeldeformularen, einfachen Automatisierungen und REST-API; kostenlos bis 500 Abonnenten. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/tinycourier).
 
 ## Webanalyse
 
@@ -237,7 +237,7 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 
 - [dokumentenchat](https://dokumentenchat.de) - Kostenloser KI-Chat zu einem hochgeladenen Dokument oder fotografierten Brief, ohne Konto; jede Antwort zeigt die Stelle im Original, Dateien werden nach 24 Stunden gelöscht. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/dokumentenchat).
 - [Enclosy](https://enclosy.com) - KI-Assistenzplattform für Geschäftsteams, bei der Daten in Frankreich verarbeitet und gespeichert werden, auf Open-Weights-Modellen. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/enclosy).
-- [Euria](https://www.infomaniak.com/en/euria) - KI-Assistent zum Beantworten von Fragen, Schreiben, Zusammenfassen, Übersetzen und Transkribieren, betrieben von Infomaniak und in der Schweiz gehostet. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/euria).
+- [ibou Platform](https://platform.ibou.com) - Websuche-API für LLMs und KI-Agenten, betrieben mit dem eigenen Crawler, Index und Ranking von Babbar; Abrechnung nach Verbrauch ab 1 EUR pro 1.000 Einheiten, 100 Einheiten gratis bei Anmeldung. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/ibou).
 - [Intric](https://www.intric.ai) - KI-Assistenz- und Agentenplattform für den öffentlichen Sektor und regulierte Organisationen, mit Auswahl an Sprachmodellen, EU-Cloud sowie Bereitstellung on-premises oder luftgetrennt (air-gapped). 🇸🇪 [Nachweise](https://europeinstead.com/de/tools/intric).
 - [IONOS GPT](https://www.ionos.de/momentum/ionos-gpt) - Browserbasierter KI-Chatassistent für Textarbeit, Recherche mit Websuche und Fragen zu Dokumenten, betrieben in IONOS-eigenen Rechenzentren in Europa. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/ionos-gpt).
 - [Lumo](https://lumo.proton.me) - Datenschutzorientierter KI-Chat-Assistent von Proton, der Open-Source-Sprachmodelle auf von Proton kontrollierten Servern betreibt und einen Chatverlauf mit Zero-Access-Verschlüsselung bietet. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/lumo).
@@ -292,6 +292,7 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [Monitive](https://monitive.com) - Dienst zur Verfügbarkeitsüberwachung, der Websites, TCP-Ports und Ping aus mehreren Regionen prüft und per E-Mail, Slack, Webhook und weiteren Kanälen alarmiert. 🇷🇴 [Nachweise](https://europeinstead.com/de/tools/monitive).
 - [Oh Dear](https://ohdear.app) - Website-Überwachung für Verfügbarkeit, SSL-Zertifikate, defekte Links, DNS, Cron-Jobs und öffentliche Statusseiten. 🇧🇪 [Nachweise](https://europeinstead.com/de/tools/oh-dear).
 - [Phare](https://phare.io) - Verfügbarkeitsüberwachung, Alarmierung, Incident-Management und gehostete Statusseiten für Websites und APIs. 🇪🇪 [Nachweise](https://europeinstead.com/de/tools/phare).
+- [RailWatch by Listingrail](https://alerts.listingrail.com/) - Webbasierter No-Code-Monitor für Änderungen, der strukturierte Felder zwischen Prüfungen vergleicht und per E-Mail, Slack, Discord, Telegram oder signiertem Webhook benachrichtigt. 🇧🇬 [Nachweise](https://europeinstead.com/de/tools/railwatch-by-listingrail).
 - [TrustComponent Monitoring](https://www.trustcomponent.com/en/products/monitoring) - Überwachung von Websites, APIs und Servern mit 16 Prüfarten, Alarmierung über mehrere Kanäle mit Eskalation, Statusseiten und monatlichen Verfügbarkeitsberichten, in der EU gehostet. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/trustcomponent-monitoring).
 - [Uptimia](https://www.uptimia.com) - Website-Monitoring-Dienst für Verfügbarkeit, Seitenladezeit, Transaktions-, API-, SSL-, Domain- und DNS-Prüfungen mit Alarmierung und Statusseiten. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/uptimia).
 - [Zuzia](https://zuzia.app/) - Server- und Website-Überwachung: Verfügbarkeits-, SSL-, Domain-, Port- und DNS-Prüfungen sowie ein Linux-Agent für Metriken, Remote-Befehle, geplante Aufgaben und Dienstneustarts, mit kostenlosem Tarif. 🇵🇱 [Nachweise](https://europeinstead.com/de/tools/zuzia).

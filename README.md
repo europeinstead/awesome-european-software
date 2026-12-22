@@ -48,8 +48,8 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [lemcal](https://www.lemcal.com) - Meeting scheduling tool that connects to Google or Microsoft calendars so people can book time slots through a link. 🇫🇷 [Evidence](https://europeinstead.com/tools/lemcal).
 - [meetergo](https://meetergo.com) - Appointment booking platform with calendar links, team scheduling, messaging, quotes, e-signatures and time tracking. 🇩🇪 [Evidence](https://europeinstead.com/tools/meetergo).
 - [Rezervomat](https://rezervomat.eu/en/) - Online booking system for appointment-based small businesses, with team calendar, reminders, booking page and website widget. 🇸🇰 [Evidence](https://europeinstead.com/tools/rezervomat).
-- [ServEase](https://servease.io/) - Web-based booking and business management for service businesses: online bookings, staff and resource scheduling, customer records, payments, reporting, an embeddable widget and a customer portal. 🇪🇸 [Evidence](https://europeinstead.com/tools/servease).
 - [SuperSaaS](https://www.supersaas.com) - Online booking and appointment scheduling software for appointments, classes, rooms and rentals. 🇳🇱 [Evidence](https://europeinstead.com/tools/supersaas).
+- [Weqly](https://weqly.com) - Employee shift scheduling web app with recurring shifts, templates, shift swaps, leave requests, clock-in and break tracking. 🇨🇭 [Evidence](https://europeinstead.com/tools/weqly).
 - [Zitli](https://zitli.ch) - Appointment scheduling built for Switzerland. 🇨🇭 [Evidence](https://europeinstead.com/tools/zitli).
 
 ## Forms and Surveys
@@ -96,10 +96,10 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Hyvor Post](https://hyvor.com/post) - Privacy-first newsletter platform with signup forms, an archive site and no open or click tracking. 🇫🇷 [Evidence](https://europeinstead.com/tools/hyvor-post).
 - [Inxmail](https://www.inxmail.de) - Email marketing platform with newsletter, automation and transactional email sending, hosted in Germany. 🇩🇪 [Evidence](https://europeinstead.com/tools/inxmail).
 - [MailerLite](https://www.mailerlite.com) - Email marketing platform with automation, landing pages, signup forms and a website builder. 🇮🇪 [Evidence](https://europeinstead.com/tools/mailerlite).
-- [Mailingwork](https://www.mailingwork.de) - Email marketing and marketing automation software with multi-account support for agencies, resellers and companies with several brands. 🇩🇪 [Evidence](https://europeinstead.com/tools/mailingwork).
 - [rapidmail](https://www.rapidmail.com) - Newsletter and email marketing software with templates, contact management, automation and transactional email. 🇩🇪 [Evidence](https://europeinstead.com/tools/rapidmail).
 - [Sender](https://www.sender.net) - Email and SMS marketing platform with campaigns, automation, forms and a free plan. 🇱🇹 [Evidence](https://europeinstead.com/tools/sender).
 - [StopBouncing](https://www.stopbouncing.com) - Pay-as-you-go email verification service for bulk CSV lists and a REST API, checking syntax, MX records, mailboxes by SMTP, disposable, catch-all and role addresses. 🇳🇱 [Evidence](https://europeinstead.com/tools/stopbouncing).
+- [TinyCourier](https://tinycourier.com) - Simple newsletter platform with subscriber lists, signup forms, simple automations and a REST API; free up to 500 subscribers. 🇨🇭 [Evidence](https://europeinstead.com/tools/tinycourier).
 
 ## Web Analytics
 
@@ -237,7 +237,7 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 
 - [dokumentenchat](https://dokumentenchat.de) - Free AI chat over an uploaded document or photographed letter, without an account; each answer shows its passage in the original and files are deleted after 24 hours. 🇩🇪 [Evidence](https://europeinstead.com/tools/dokumentenchat).
 - [Enclosy](https://enclosy.com) - AI assistant platform for business teams, with data processed and stored in France on open-weights models. 🇫🇷 [Evidence](https://europeinstead.com/tools/enclosy).
-- [Euria](https://www.infomaniak.com/en/euria) - AI assistant for answering questions, writing, summarising, translating and transcribing, run by Infomaniak and hosted in Switzerland. 🇨🇭 [Evidence](https://europeinstead.com/tools/euria).
+- [ibou Platform](https://platform.ibou.com) - Web search API for LLMs and AI agents, run on Babbar's own crawler, index and ranking; pay-as-you-go from 1 EUR per 1,000 units, with 100 free units on sign-up. 🇫🇷 [Evidence](https://europeinstead.com/tools/ibou).
 - [Intric](https://www.intric.ai) - AI assistant and agent platform for public sector and regulated organisations, with a choice of language models, EU cloud, on-premises or air-gapped deployment. 🇸🇪 [Evidence](https://europeinstead.com/tools/intric).
 - [IONOS GPT](https://www.ionos.de/momentum/ionos-gpt) - Browser-based AI chat assistant for writing, research with web search and document questions, run in IONOS-owned data centres in Europe. 🇩🇪 [Evidence](https://europeinstead.com/tools/ionos-gpt).
 - [Lumo](https://lumo.proton.me) - Privacy-focused AI chat assistant from Proton, running open-source language models on Proton-controlled servers with zero-access encrypted chat history. 🇨🇭 [Evidence](https://europeinstead.com/tools/lumo).
@@ -292,6 +292,7 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Monitive](https://monitive.com) - Uptime monitoring service that checks websites, TCP ports and ping from multiple regions and alerts by email, Slack, webhook and other channels. 🇷🇴 [Evidence](https://europeinstead.com/tools/monitive).
 - [Oh Dear](https://ohdear.app) - Website monitoring service covering uptime, SSL certificates, broken links, DNS, cron jobs and public status pages. 🇧🇪 [Evidence](https://europeinstead.com/tools/oh-dear).
 - [Phare](https://phare.io) - Uptime monitoring, alerting, incident management and hosted status pages for websites and APIs. 🇪🇪 [Evidence](https://europeinstead.com/tools/phare).
+- [RailWatch by Listingrail](https://alerts.listingrail.com/) - No-code web change monitor that compares structured fields between checks and sends alerts by email, Slack, Discord, Telegram or signed webhook. 🇧🇬 [Evidence](https://europeinstead.com/tools/railwatch-by-listingrail).
 - [TrustComponent Monitoring](https://www.trustcomponent.com/en/products/monitoring) - Website, API and server monitoring with 16 check types, multi-channel alerting with escalation, status pages and monthly uptime reports, hosted in the EU. 🇩🇪 [Evidence](https://europeinstead.com/tools/trustcomponent-monitoring).
 - [Uptimia](https://www.uptimia.com) - Website monitoring service covering uptime, page speed, transaction, API, SSL, domain and DNS checks, with alerting and status pages. 🇩🇪 [Evidence](https://europeinstead.com/tools/uptimia).
 - [Zuzia](https://zuzia.app/) - Server and website monitoring: uptime, SSL, domain, port and DNS checks, plus a Linux agent for metrics, remote commands, scheduled tasks and service restarts, with a free plan. 🇵🇱 [Evidence](https://europeinstead.com/tools/zuzia).

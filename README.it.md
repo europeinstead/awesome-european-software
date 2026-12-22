@@ -48,8 +48,8 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 - [lemcal](https://www.lemcal.com) - Strumento di pianificazione riunioni che si collega ai calendari Google o Microsoft, così le persone possono prenotare fasce orarie tramite un link. 🇫🇷 [Prove](https://europeinstead.com/it/tools/lemcal).
 - [meetergo](https://meetergo.com) - Piattaforma di prenotazione appuntamenti con link di calendario, pianificazione di team, messaggistica, preventivi, firme elettroniche e registrazione del tempo. 🇩🇪 [Prove](https://europeinstead.com/it/tools/meetergo).
 - [Rezervomat](https://rezervomat.eu/en/) - Sistema di prenotazione online per piccole imprese che lavorano su appuntamento, con calendario del team, promemoria, pagina di prenotazione e widget per il sito web. 🇸🇰 [Prove](https://europeinstead.com/it/tools/rezervomat).
-- [ServEase](https://servease.io/) - Gestione web di prenotazioni e attività per le imprese di servizi: prenotazioni online, pianificazione di personale e risorse, anagrafica clienti, pagamenti, report, un widget incorporabile e un portale clienti. 🇪🇸 [Prove](https://europeinstead.com/it/tools/servease).
 - [SuperSaaS](https://www.supersaas.com) - Software di prenotazione online e pianificazione appuntamenti per appuntamenti, corsi, sale e noleggi. 🇳🇱 [Prove](https://europeinstead.com/it/tools/supersaas).
+- [Weqly](https://weqly.com) - Applicazione web per la pianificazione dei turni con turni ricorrenti, modelli, scambio di turni, richieste di assenza, timbratura e gestione delle pause. 🇨🇭 [Prove](https://europeinstead.com/it/tools/weqly).
 - [Zitli](https://zitli.ch) - Pianificazione di appuntamenti pensata per la Svizzera. 🇨🇭 [Prove](https://europeinstead.com/it/tools/zitli).
 
 ## Moduli e sondaggi
@@ -96,10 +96,10 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 - [Hyvor Post](https://hyvor.com/post) - Piattaforma per newsletter attenta alla privacy, con moduli di iscrizione, sito di archivio e nessun tracciamento di aperture o clic. 🇫🇷 [Prove](https://europeinstead.com/it/tools/hyvor-post).
 - [Inxmail](https://www.inxmail.de) - Piattaforma di email marketing con invio di newsletter, automazioni ed email transazionali, ospitata in Germania. 🇩🇪 [Prove](https://europeinstead.com/it/tools/inxmail).
 - [MailerLite](https://www.mailerlite.com) - Piattaforma di email marketing con automazioni, landing page, moduli di iscrizione e costruttore di siti. 🇮🇪 [Prove](https://europeinstead.com/it/tools/mailerlite).
-- [Mailingwork](https://www.mailingwork.de) - Software di email marketing e automazione del marketing con supporto multi-account per agenzie, rivenditori e aziende con più brand. 🇩🇪 [Prove](https://europeinstead.com/it/tools/mailingwork).
 - [rapidmail](https://www.rapidmail.com) - Software di newsletter e email marketing con template, gestione dei contatti, automazioni ed email transazionali. 🇩🇪 [Prove](https://europeinstead.com/it/tools/rapidmail).
 - [Sender](https://www.sender.net) - Piattaforma di email e SMS marketing con campagne, automazioni, moduli e piano gratuito. 🇱🇹 [Prove](https://europeinstead.com/it/tools/sender).
 - [StopBouncing](https://www.stopbouncing.com) - Servizio di verifica di indirizzi e-mail a consumo, per elenchi CSV in blocco e tramite API REST; controlla sintassi, record MX, caselle via SMTP e indirizzi usa e getta, catch-all e di ruolo. 🇳🇱 [Prove](https://europeinstead.com/it/tools/stopbouncing).
+- [TinyCourier](https://tinycourier.com) - Piattaforma di newsletter semplice con elenchi di iscritti, moduli di iscrizione, automazioni semplici e API REST; gratuita fino a 500 iscritti. 🇨🇭 [Prove](https://europeinstead.com/it/tools/tinycourier).
 
 ## Analisi web
 
@@ -237,7 +237,7 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 
 - [dokumentenchat](https://dokumentenchat.de) - Chat IA gratuita su un documento caricato o una lettera fotografata, senza account; ogni risposta mostra il passaggio nell'originale e i file vengono eliminati dopo 24 ore. 🇩🇪 [Prove](https://europeinstead.com/it/tools/dokumentenchat).
 - [Enclosy](https://enclosy.com) - Piattaforma di assistenti IA per team aziendali, con dati trattati e archiviati in Francia su modelli a pesi aperti. 🇫🇷 [Prove](https://europeinstead.com/it/tools/enclosy).
-- [Euria](https://www.infomaniak.com/en/euria) - Assistente IA per rispondere a domande, scrivere, riassumere, tradurre e trascrivere, gestito da Infomaniak e ospitato in Svizzera. 🇨🇭 [Prove](https://europeinstead.com/it/tools/euria).
+- [ibou Platform](https://platform.ibou.com) - API di ricerca web per LLM e agenti IA, basata sul crawler, sull'indice e sul ranking propri di Babbar; pagamento a consumo da 1 EUR ogni 1.000 unità, con 100 unità gratuite alla registrazione. 🇫🇷 [Prove](https://europeinstead.com/it/tools/ibou).
 - [Intric](https://www.intric.ai) - Piattaforma di assistenti e agenti IA per il settore pubblico e le organizzazioni regolamentate, con scelta di modelli linguistici, cloud UE, e distribuzione on-premises o totalmente isolata (air-gapped). 🇸🇪 [Prove](https://europeinstead.com/it/tools/intric).
 - [IONOS GPT](https://www.ionos.de/momentum/ionos-gpt) - Assistente di chat con IA basato sul browser per la scrittura, la ricerca con ricerca web e le domande sui documenti, eseguito in data center di proprietà di IONOS in Europa. 🇩🇪 [Prove](https://europeinstead.com/it/tools/ionos-gpt).
 - [Lumo](https://lumo.proton.me) - Assistente di chat IA orientato alla privacy di Proton, che esegue modelli linguistici open source su server controllati da Proton, con cronologia delle chat crittografata a zero accesso. 🇨🇭 [Prove](https://europeinstead.com/it/tools/lumo).
@@ -292,6 +292,7 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 - [Monitive](https://monitive.com) - Servizio di monitoraggio della disponibilità che controlla siti web, porte TCP e ping da più aree geografiche e invia avvisi via e-mail, Slack, webhook e altri canali. 🇷🇴 [Prove](https://europeinstead.com/it/tools/monitive).
 - [Oh Dear](https://ohdear.app) - Servizio di monitoraggio siti che copre uptime, certificati SSL, link interrotti, DNS, cron job e pagine di stato pubbliche. 🇧🇪 [Prove](https://europeinstead.com/it/tools/oh-dear).
 - [Phare](https://phare.io) - Monitoraggio della disponibilità, avvisi, gestione degli incidenti e pagine di stato ospitate per siti web e API. 🇪🇪 [Prove](https://europeinstead.com/it/tools/phare).
+- [RailWatch by Listingrail](https://alerts.listingrail.com/) - Monitor web di modifiche senza codice che confronta campi strutturati tra un controllo e l'altro e invia avvisi via e-mail, Slack, Discord, Telegram o webhook firmato. 🇧🇬 [Prove](https://europeinstead.com/it/tools/railwatch-by-listingrail).
 - [TrustComponent Monitoring](https://www.trustcomponent.com/en/products/monitoring) - Monitoraggio di siti web, API e server con 16 tipi di controllo, avvisi su più canali con escalation, pagine di stato e report mensili sulla disponibilità, ospitato nell'UE. 🇩🇪 [Prove](https://europeinstead.com/it/tools/trustcomponent-monitoring).
 - [Uptimia](https://www.uptimia.com) - Servizio di monitoraggio di siti web che copre disponibilità, velocità delle pagine, transazioni, API, SSL, domini e DNS, con avvisi e pagine di stato. 🇩🇪 [Prove](https://europeinstead.com/it/tools/uptimia).
 - [Zuzia](https://zuzia.app/) - Monitoraggio di server e siti web: controlli di disponibilità, SSL, dominio, porte e DNS, più un agente Linux per metriche, comandi remoti, attività pianificate e riavvio dei servizi, con piano gratuito. 🇵🇱 [Prove](https://europeinstead.com/it/tools/zuzia).

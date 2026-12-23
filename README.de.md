@@ -64,8 +64,8 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 
 ## CRM
 
+- [4softcrm](https://4softcrm.net) - CRM für kleine Vertriebsteams: Kontakte, Firmen, Leads, eine Kanban-Pipeline, nummerierte Angebote, CSV-Import und -Export sowie regelbasierte Automatisierungen. 🇷🇴 [Nachweise](https://europeinstead.com/de/tools/4softcrm).
 - [Axelor](https://axelor.com) - Open-Source-Suite für ERP- und CRM-Geschäftsanwendungen mit Low-Code-Anpassung, BPM, BI und KI-Werkzeugen. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/axelor).
-- [Axonaut](https://axonaut.com) - Französische Unternehmenssoftware für kleine Firmen mit Angeboten, Rechnungsstellung, CRM, Spesen, Buchhaltung und Projekten. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/axonaut).
 - [Bizzzle](https://bizzzle.se) - B2B-Lead-Plattform aus Schweden zur Suche nach schwedischen Unternehmen, mit integriertem CRM, REST-API und KI-formulierter Kontaktaufnahme. 🇸🇪 [Nachweise](https://europeinstead.com/de/tools/bizzzle).
 - [Brevo](https://www.brevo.com) - Plattform für E-Mail-Marketing, CRM und Kundenbindung. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/brevo).
 - [Kaptaain](https://kaptaain.com/) - Französisches CRM für kleine Teams mit Kontaktdatensätzen, Projekten, Aufgaben, Formularen und KI-Agenten, als gehosteter Dienst mit kostenlosem Tarif. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/kaptaain).
@@ -236,12 +236,12 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 ## KI-Plattformen
 
 - [dokumentenchat](https://dokumentenchat.de) - Kostenloser KI-Chat zu einem hochgeladenen Dokument oder fotografierten Brief, ohne Konto; jede Antwort zeigt die Stelle im Original, Dateien werden nach 24 Stunden gelöscht. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/dokumentenchat).
-- [Enclosy](https://enclosy.com) - KI-Assistenzplattform für Geschäftsteams, bei der Daten in Frankreich verarbeitet und gespeichert werden, auf Open-Weights-Modellen. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/enclosy).
 - [ibou Platform](https://platform.ibou.com) - Websuche-API für LLMs und KI-Agenten, betrieben mit dem eigenen Crawler, Index und Ranking von Babbar; Abrechnung nach Verbrauch ab 1 EUR pro 1.000 Einheiten, 100 Einheiten gratis bei Anmeldung. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/ibou).
 - [Intric](https://www.intric.ai) - KI-Assistenz- und Agentenplattform für den öffentlichen Sektor und regulierte Organisationen, mit Auswahl an Sprachmodellen, EU-Cloud sowie Bereitstellung on-premises oder luftgetrennt (air-gapped). 🇸🇪 [Nachweise](https://europeinstead.com/de/tools/intric).
 - [IONOS GPT](https://www.ionos.de/momentum/ionos-gpt) - Browserbasierter KI-Chatassistent für Textarbeit, Recherche mit Websuche und Fragen zu Dokumenten, betrieben in IONOS-eigenen Rechenzentren in Europa. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/ionos-gpt).
 - [Lumo](https://lumo.proton.me) - Datenschutzorientierter KI-Chat-Assistent von Proton, der Open-Source-Sprachmodelle auf von Proton kontrollierten Servern betreibt und einen Chatverlauf mit Zero-Access-Verschlüsselung bietet. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/lumo).
 - [Noxtua](https://www.noxtua.com/) - KI-Assistent für Rechtsanwender, der Recherche, Entwurf und Überarbeitung abdeckt und auf europäischer Infrastruktur läuft. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/noxtua).
+- [OneClickClaw](https://oneclickclaw.io) - Managed Hosting für die Open-Source-KI-Agenten OpenClaw und Hermes Agent, jeweils auf einem eigenen virtuellen Server in Dänemark, genutzt mit eigenem KI-Abonnement oder API-Schlüssel. 🇬🇷 [Nachweise](https://europeinstead.com/de/tools/oneclickclaw).
 - [Privatemode AI](https://www.privatemode.ai) - Vertraulicher KI-Chat und API, die Open-Weight-Modelle in verschlüsselten virtuellen Maschinen auf EU-Infrastruktur ausführen. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/privatemode).
 - [Swisscom myAI](https://www.swisscom.ch/en/residential/internet-subscription/myai.html) - KI-Chat-Assistent von Swisscom für Privatkunden zum Schreiben, Übersetzen, Analysieren von Dokumenten, für Websuche und Bilderzeugung, in einer kostenlosen und einer Pro-Version mit Swisscom Login. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/swisscom-myai).
 - [Tiledesk](https://tiledesk.com) - Quelloffene Plattform zum Erstellen von KI-Agenten und Chatbots mit Live-Chat, Übergabe an Menschen und Support über mehrere Kanäle. 🇮🇹 [Nachweise](https://europeinstead.com/de/tools/tiledesk).

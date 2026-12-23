@@ -64,8 +64,8 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 
 ## CRM
 
+- [4softcrm](https://4softcrm.net) - CRM per piccoli team di vendita: contatti, aziende, lead, una pipeline kanban, preventivi numerati, importazione ed esportazione CSV e automazioni basate su regole. 🇷🇴 [Prove](https://europeinstead.com/it/tools/4softcrm).
 - [Axelor](https://axelor.com) - Suite open source di applicazioni gestionali ERP e CRM, con personalizzazione low-code, BPM, BI e strumenti di IA. 🇫🇷 [Prove](https://europeinstead.com/it/tools/axelor).
-- [Axonaut](https://axonaut.com) - Software francese di gestione aziendale per piccole imprese, che copre preventivi, fatturazione, CRM, note spese, contabilità e progetti. 🇫🇷 [Prove](https://europeinstead.com/it/tools/axonaut).
 - [Bizzzle](https://bizzzle.se) - Piattaforma svedese di lead B2B per cercare aziende svedesi, con CRM integrato, API REST e contatti redatti con IA. 🇸🇪 [Prove](https://europeinstead.com/it/tools/bizzzle).
 - [Brevo](https://www.brevo.com) - Piattaforma di email marketing, CRM e customer engagement. 🇫🇷 [Prove](https://europeinstead.com/it/tools/brevo).
 - [Kaptaain](https://kaptaain.com/) - CRM francese per piccoli team con schede contatto, progetti, attività, moduli e agenti di IA, offerto come servizio ospitato con un piano gratuito. 🇫🇷 [Prove](https://europeinstead.com/it/tools/kaptaain).
@@ -236,12 +236,12 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 ## Piattaforme di IA
 
 - [dokumentenchat](https://dokumentenchat.de) - Chat IA gratuita su un documento caricato o una lettera fotografata, senza account; ogni risposta mostra il passaggio nell'originale e i file vengono eliminati dopo 24 ore. 🇩🇪 [Prove](https://europeinstead.com/it/tools/dokumentenchat).
-- [Enclosy](https://enclosy.com) - Piattaforma di assistenti IA per team aziendali, con dati trattati e archiviati in Francia su modelli a pesi aperti. 🇫🇷 [Prove](https://europeinstead.com/it/tools/enclosy).
 - [ibou Platform](https://platform.ibou.com) - API di ricerca web per LLM e agenti IA, basata sul crawler, sull'indice e sul ranking propri di Babbar; pagamento a consumo da 1 EUR ogni 1.000 unità, con 100 unità gratuite alla registrazione. 🇫🇷 [Prove](https://europeinstead.com/it/tools/ibou).
 - [Intric](https://www.intric.ai) - Piattaforma di assistenti e agenti IA per il settore pubblico e le organizzazioni regolamentate, con scelta di modelli linguistici, cloud UE, e distribuzione on-premises o totalmente isolata (air-gapped). 🇸🇪 [Prove](https://europeinstead.com/it/tools/intric).
 - [IONOS GPT](https://www.ionos.de/momentum/ionos-gpt) - Assistente di chat con IA basato sul browser per la scrittura, la ricerca con ricerca web e le domande sui documenti, eseguito in data center di proprietà di IONOS in Europa. 🇩🇪 [Prove](https://europeinstead.com/it/tools/ionos-gpt).
 - [Lumo](https://lumo.proton.me) - Assistente di chat IA orientato alla privacy di Proton, che esegue modelli linguistici open source su server controllati da Proton, con cronologia delle chat crittografata a zero accesso. 🇨🇭 [Prove](https://europeinstead.com/it/tools/lumo).
 - [Noxtua](https://www.noxtua.com/) - Assistente legale basato su IA per professionisti del diritto, che copre ricerca, redazione e revisione, ospitato su infrastrutture europee. 🇩🇪 [Prove](https://europeinstead.com/it/tools/noxtua).
+- [OneClickClaw](https://oneclickclaw.io) - Hosting gestito per gli agenti di IA open source OpenClaw e Hermes Agent, ciascuno su un proprio server virtuale in Danimarca, da usare con il proprio abbonamento di IA o la propria chiave API. 🇬🇷 [Prove](https://europeinstead.com/it/tools/oneclickclaw).
 - [Privatemode AI](https://www.privatemode.ai) - Chat e API di IA riservate che eseguono modelli open-weight all'interno di macchine virtuali crittografate su infrastruttura UE. 🇩🇪 [Prove](https://europeinstead.com/it/tools/privatemode).
 - [Swisscom myAI](https://www.swisscom.ch/en/residential/internet-subscription/myai.html) - Assistente di chat con IA per consumatori di Swisscom per scrittura, traduzione, analisi di documenti, ricerca web e generazione di immagini, in una versione gratuita e una Pro con Swisscom Login. 🇨🇭 [Prove](https://europeinstead.com/it/tools/swisscom-myai).
 - [Tiledesk](https://tiledesk.com) - Piattaforma open source per costruire agenti IA e chatbot con chat dal vivo, passaggio a operatori umani e supporto multicanale. 🇮🇹 [Prove](https://europeinstead.com/it/tools/tiledesk).

@@ -64,8 +64,8 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 
 ## CRM
 
+- [4softcrm](https://4softcrm.net) - CRM for small sales teams: contacts, companies, leads, a kanban pipeline, numbered quotes, CSV import and export, and rule-based automations. 🇷🇴 [Evidence](https://europeinstead.com/tools/4softcrm).
 - [Axelor](https://axelor.com) - Open-source ERP and CRM business application suite with low-code customization, BPM, BI and AI tools. 🇫🇷 [Evidence](https://europeinstead.com/tools/axelor).
-- [Axonaut](https://axonaut.com) - French business management software for small companies covering quotes, invoicing, CRM, expenses, accounting and projects. 🇫🇷 [Evidence](https://europeinstead.com/tools/axonaut).
 - [Bizzzle](https://bizzzle.se) - Swedish B2B lead platform to search Swedish companies, with built-in CRM, REST API and AI-drafted outreach. 🇸🇪 [Evidence](https://europeinstead.com/tools/bizzzle).
 - [Brevo](https://www.brevo.com) - Email marketing, CRM and customer engagement platform. 🇫🇷 [Evidence](https://europeinstead.com/tools/brevo).
 - [Kaptaain](https://kaptaain.com/) - French CRM for small teams with contact records, projects, tasks, forms and AI agents, offered as a hosted service with a free plan. 🇫🇷 [Evidence](https://europeinstead.com/tools/kaptaain).
@@ -236,12 +236,12 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 ## AI Platforms
 
 - [dokumentenchat](https://dokumentenchat.de) - Free AI chat over an uploaded document or photographed letter, without an account; each answer shows its passage in the original and files are deleted after 24 hours. 🇩🇪 [Evidence](https://europeinstead.com/tools/dokumentenchat).
-- [Enclosy](https://enclosy.com) - AI assistant platform for business teams, with data processed and stored in France on open-weights models. 🇫🇷 [Evidence](https://europeinstead.com/tools/enclosy).
 - [ibou Platform](https://platform.ibou.com) - Web search API for LLMs and AI agents, run on Babbar's own crawler, index and ranking; pay-as-you-go from 1 EUR per 1,000 units, with 100 free units on sign-up. 🇫🇷 [Evidence](https://europeinstead.com/tools/ibou).
 - [Intric](https://www.intric.ai) - AI assistant and agent platform for public sector and regulated organisations, with a choice of language models, EU cloud, on-premises or air-gapped deployment. 🇸🇪 [Evidence](https://europeinstead.com/tools/intric).
 - [IONOS GPT](https://www.ionos.de/momentum/ionos-gpt) - Browser-based AI chat assistant for writing, research with web search and document questions, run in IONOS-owned data centres in Europe. 🇩🇪 [Evidence](https://europeinstead.com/tools/ionos-gpt).
 - [Lumo](https://lumo.proton.me) - Privacy-focused AI chat assistant from Proton, running open-source language models on Proton-controlled servers with zero-access encrypted chat history. 🇨🇭 [Evidence](https://europeinstead.com/tools/lumo).
 - [Noxtua](https://www.noxtua.com/) - Legal AI assistant for legal professionals, covering research, drafting and editing, hosted on European infrastructure. 🇩🇪 [Evidence](https://europeinstead.com/tools/noxtua).
+- [OneClickClaw](https://oneclickclaw.io) - Managed hosting for the open-source AI agents OpenClaw and Hermes Agent, each on its own virtual server in Denmark, used with your own AI subscription or API key. 🇬🇷 [Evidence](https://europeinstead.com/tools/oneclickclaw).
 - [Privatemode AI](https://www.privatemode.ai) - Confidential AI chat and API that runs open-weight models inside encrypted virtual machines on EU infrastructure. 🇩🇪 [Evidence](https://europeinstead.com/tools/privatemode).
 - [Swisscom myAI](https://www.swisscom.ch/en/residential/internet-subscription/myai.html) - Consumer AI chat assistant from Swisscom for writing, translation, document analysis, web search and image generation, in a free and a Pro tier with a Swisscom Login. 🇨🇭 [Evidence](https://europeinstead.com/tools/swisscom-myai).
 - [Tiledesk](https://tiledesk.com) - Open-source platform for building AI agents and chatbots with live chat, human handoff and multichannel support. 🇮🇹 [Evidence](https://europeinstead.com/tools/tiledesk).

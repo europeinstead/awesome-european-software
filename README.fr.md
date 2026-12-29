@@ -58,6 +58,7 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 - [Enalyzer](https://www.enalyzer.com/) - Plateforme en ligne d'enquêtes et de reporting pour les enquêtes d'entreprise, avec services de conseil optionnels. 🇩🇰 [Preuves](https://europeinstead.com/fr/tools/enalyzer).
 - [Formbricks](https://formbricks.com) - Plateforme open source de gestion d'enquêtes et de l'expérience client, pour les enquêtes dans l'application, sur le site, par lien et par e-mail. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/formbricks).
 - [FormVault](https://formvault.eu) - Générateur de formulaires en ligne avec réponses chiffrées, stockage hébergé dans l'UE et portail pour les personnes répondantes pour les demandes RGPD. 🇳🇴 [Preuves](https://europeinstead.com/fr/tools/formvault).
+- [Hopvote](https://hopvote.com) - Sondages en direct, quiz, nuages de mots et questions du public, auxquels on répond sur son téléphone en scannant un QR code, sans application ni compte. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/hopvote).
 - [SurveyHero](https://www.surveyhero.com) - Créateur de sondages en ligne pour concevoir des questionnaires, recueillir les réponses et analyser les résultats. 🇨🇭 [Preuves](https://europeinstead.com/fr/tools/surveyhero).
 - [Tally](https://tally.so) - Créateur de formulaires en ligne. 🇧🇪 [Preuves](https://europeinstead.com/fr/tools/tally).
 - [Webropol](https://webropol.com) - Plateforme en ligne d'enquêtes et de reporting pour recueillir le retour des collaborateurs et l'expérience client. 🇫🇮 [Preuves](https://europeinstead.com/fr/tools/webropol).
@@ -132,6 +133,8 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 - [Klarr](https://www.klarr.net/en) - Logiciel assisté par IA pour restaurants : fiche Google, avis, publications sur les réseaux sociaux, site web et réservations en ligne sans commission. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/klarr).
 - [Metricool](https://metricool.com) - Service de gestion des réseaux sociaux pour la planification de publications, les analyses et les rapports, la boîte de réception, les pages link-in-bio et la gestion des publicités sur plusieurs réseaux. 🇪🇸 [Preuves](https://europeinstead.com/fr/tools/metricool).
 - [Partoo](https://www.partoo.co) - Plateforme d'expérience client locale pour les entreprises multi-sites : gestion des fiches d'établissement, des avis, des enquêtes et des messages, avec des agents de réponse IA. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/partoo).
+- [Rizamo](https://rizamo.com) - Publication sur les réseaux sociaux, boîte de réception des commentaires et messages et statistiques, via une application web, une API REST ou un serveur MCP permettant aux agents d'IA de publier. 🇵🇹 [Preuves](https://europeinstead.com/fr/tools/rizamo).
+- [Sofia](https://www.sofia-post.com) - Assistant IA qui transforme les photos et vidéos d'une petite entreprise en publications pour Instagram, Facebook, X, TikTok et LinkedIn, puis les planifie et les publie. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/sofia-post).
 - [Superbridger](https://superbridger.com) - Téléverse une vidéo et la publie sur Instagram, Facebook, YouTube, TikTok, LinkedIn et X, mise en forme pour chaque plateforme. 🇳🇱 [Preuves](https://europeinstead.com/fr/tools/superbridger).
 
 ## Gestion de projet
@@ -204,12 +207,12 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 - [DediSpace](https://www.dedikam.com/dedispace/) - Stockage et partage de fichiers proposés par l’association française à but non lucratif Dedikam : Nextcloud et SFTPGo sur des serveurs en France, avec sauvegardes et assistance en français. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/dedispace).
 - [Fabasoft Cloud](https://www.fabasoft.com/en/fabasphere/fabasoft-cloud) - Cloud professionnel pour stocker, gérer et partager des documents, avec des emplacements de données en Autriche, en Allemagne ou en Suisse. 🇦🇹 [Preuves](https://europeinstead.com/fr/tools/fabasoft-cloud).
 - [Filen](https://filen.io) - Stockage de fichiers dans le cloud chiffré de bout en bout, avec applications web, de bureau, mobiles et en ligne de commande, hébergé en Allemagne. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/filen).
+- [Files.fm](https://files.fm) - Stockage cloud pour synchroniser, partager et publier des fichiers via des applications web, de bureau et mobiles, avec une gestion documentaire pour les entreprises. 🇱🇻 [Preuves](https://europeinstead.com/fr/tools/files-fm).
 - [Internxt](https://internxt.com) - Service de stockage cloud chiffré de bout en bout avec applications open source, et outils de confidentialité associés. 🇪🇸 [Preuves](https://europeinstead.com/fr/tools/internxt).
 - [Proton Drive](https://proton.me/drive) - Stockage de fichiers dans le cloud chiffré de bout en bout, avec partage de fichiers, applications web et mobiles et synchronisation sur ordinateur. 🇨🇭 [Preuves](https://europeinstead.com/fr/tools/proton-drive).
 - [Retyc](https://retyc.com) - Transfert de fichiers chiffré de bout en bout, stockage d'équipe partagé et liens de dépôt, hébergés dans l'UE. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/retyc).
 - [Storegate](https://www.storegate.com) - Service suédois de stockage cloud, de partage de fichiers et de sauvegarde d'ordinateurs pour les particuliers, les entreprises et les organismes publics. 🇸🇪 [Preuves](https://europeinstead.com/fr/tools/storegate).
 - [Swisscom myCloud](https://www.mycloud.swisscom.ch) - Stockage cloud et sauvegarde de photos grand public avec une offre gratuite de 10 Go, des applications et un accès WebDAV, stockés dans des centres de données suisses. 🇨🇭 [Preuves](https://europeinstead.com/fr/tools/swisscom-mycloud).
-- [SwissTransfer](https://www.swisstransfer.com) - Service web d'envoi de fichiers volumineux (jusqu'à 50 Go par transfert) par lien, sans compte, exploité par Infomaniak. 🇨🇭 [Preuves](https://europeinstead.com/fr/tools/swisstransfer).
 - [The Good Cloud](https://thegood.cloud) - Nextcloud géré, hébergé aux Pays-Bas, avec stockage et partage de fichiers, collaboration en temps réel et édition de documents en ligne. 🇳🇱 [Preuves](https://europeinstead.com/fr/tools/the-good-cloud).
 
 ## Documents et signature électronique
@@ -235,6 +238,7 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 
 ## Plateformes d'IA
 
+- [Anywonder](https://anywonder.ai) - Chat IA dans le navigateur pour les enfants de 6 à 16 ans, avec chaque réponse vérifiée avant son affichage et des limites quotidiennes et heures calmes fixées par les parents. 🇳🇱 [Preuves](https://europeinstead.com/fr/tools/anywonder).
 - [dokumentenchat](https://dokumentenchat.de) - Chat IA gratuit sur un document téléversé ou une lettre photographiée, sans compte ; chaque réponse indique le passage de l'original et les fichiers sont supprimés après 24 heures. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/dokumentenchat).
 - [ibou Platform](https://platform.ibou.com) - API de recherche web pour LLM et agents IA, reposant sur le robot, l'index et le classement propres à Babbar ; paiement à l'usage dès 1 EUR les 1 000 unités, 100 unités offertes à l'inscription. 🇫🇷 [Preuves](https://europeinstead.com/fr/tools/ibou).
 - [Intric](https://www.intric.ai) - Plateforme d'assistants et d'agents IA pour le secteur public et les organisations réglementées, avec un choix de modèles de langage, un cloud UE, un déploiement sur site ou totalement isolé (air-gapped). 🇸🇪 [Preuves](https://europeinstead.com/fr/tools/intric).
@@ -244,7 +248,6 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 - [OneClickClaw](https://oneclickclaw.io) - Hébergement géré des agents d'IA open source OpenClaw et Hermes Agent, chacun sur son propre serveur virtuel au Danemark, à utiliser avec votre abonnement d'IA ou votre clé API. 🇬🇷 [Preuves](https://europeinstead.com/fr/tools/oneclickclaw).
 - [Privatemode AI](https://www.privatemode.ai) - Chat et API d'IA confidentiels qui exécutent des modèles open-weight dans des machines virtuelles chiffrées sur une infrastructure européenne. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/privatemode).
 - [Swisscom myAI](https://www.swisscom.ch/en/residential/internet-subscription/myai.html) - Assistant de conversation IA grand public de Swisscom pour la rédaction, la traduction, l'analyse de documents, la recherche web et la génération d'images, en version gratuite et Pro avec un Swisscom Login. 🇨🇭 [Preuves](https://europeinstead.com/fr/tools/swisscom-myai).
-- [Tiledesk](https://tiledesk.com) - Plateforme open source pour créer des agents IA et des chatbots avec chat en direct, transfert à un humain et support multicanal. 🇮🇹 [Preuves](https://europeinstead.com/fr/tools/tiledesk).
 
 ## Infrastructure cloud
 
@@ -336,11 +339,11 @@ Le lien « Preuves » à côté de chaque outil ouvre sa page sur [Europe Instea
 
 - [B2Brouter](https://www.b2brouter.net) - Plateforme de facturation électronique pour créer, envoyer et recevoir des factures électroniques, avec un point d'accès Peppol, des déclarations fiscales et une API pour les systèmes ERP et de comptabilité. 🇪🇸 [Preuves](https://europeinstead.com/fr/tools/b2brouter).
 - [Billomat](https://www.billomat.com) - Logiciel cloud de facturation et de comptabilité pour indépendants et petites entreprises, avec relances, rapprochement bancaire et export DATEV. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/billomat).
+- [desk4](https://desk4.de) - Logiciel cloud de gestion des stocks et ERP pour les PME : devis, factures électroniques, stock, achats et export DATEV. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/desk4).
 - [Diamant Software](https://www.diamant-software.de) - Logiciel de comptabilité et de contrôle de gestion financière (Diamant/4) destiné aux entreprises de taille moyenne, proposé en service cloud. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/diamant-software).
 - [Fakturoid](https://www.fakturoid.cz) - Facturation en ligne et suivi des dépenses pour les indépendants et les petites entreprises, avec applications web et mobiles et une API. 🇨🇿 [Preuves](https://europeinstead.com/fr/tools/fakturoid).
+- [Falzio](https://falzio.de) - Transforme des factures Word, Excel, PDF ou photographiées en factures électroniques XRechnung ou ZUGFeRD contrôlées pour les entreprises établies en Allemagne, et les archive. 🇬🇧 [Preuves](https://europeinstead.com/fr/tools/falzio).
 - [FreeAgent](https://www.freeagent.com) - Logiciel de comptabilité en ligne pour les indépendants, les petites entreprises et les bailleurs au Royaume-Uni, couvrant la facturation, les notes de frais, la banque, la paie et la fiscalité. 🇬🇧 [Preuves](https://europeinstead.com/fr/tools/freeagent).
-- [Inexchange](https://inexchange.com) - Service de facturation électronique et d'échange de documents commerciaux couvrant Peppol, EDI, l'automatisation des comptes fournisseurs et les rapports de conformité. 🇸🇪 [Preuves](https://europeinstead.com/fr/tools/inexchange).
-- [Konsolidator](https://konsolidator.com) - Plateforme cloud de consolidation financière, de planification et de budgétisation, et de reporting pour les équipes financières. 🇩🇰 [Preuves](https://europeinstead.com/fr/tools/konsolidator).
 - [Lexware Office](https://www.lexware.de) - Logiciel de comptabilité en ligne pour les petites entreprises : factures, justificatifs, comptabilité, déclarations de TVA et accès pour le conseiller fiscal, avec paie et compte professionnel en option. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/lexware-office).
 - [Pleo](https://www.pleo.io) - Cartes d'entreprise et gestion des notes de frais. 🇩🇰 [Preuves](https://europeinstead.com/fr/tools/pleo).
 - [tjent](https://tjent.app) - Application de bureau de facturation et de comptabilité pour indépendants en Allemagne : factures électroniques ZUGFeRD et XRechnung, EÜR, déclaration de TVA ELSTER et export DATEV, stockage local. 🇩🇪 [Preuves](https://europeinstead.com/fr/tools/tjent).

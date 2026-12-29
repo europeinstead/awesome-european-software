@@ -58,6 +58,7 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [Enalyzer](https://www.enalyzer.com/) - Online-Plattform für Umfragen und Berichte für Unternehmensbefragungen, mit optionalen Beratungsleistungen. 🇩🇰 [Nachweise](https://europeinstead.com/de/tools/enalyzer).
 - [Formbricks](https://formbricks.com) - Open-Source-Plattform für Umfragen und Erlebnismanagement für Umfragen in der App, auf der Website, per Link und per E-Mail. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/formbricks).
 - [FormVault](https://formvault.eu) - Online-Formulargenerator mit verschlüsselten Antworten, in der EU gehosteter Speicherung und einem Portal für Befragte für DSGVO-Anfragen. 🇳🇴 [Nachweise](https://europeinstead.com/de/tools/formvault).
+- [Hopvote](https://hopvote.com) - Live-Umfragen, Quiz, Wortwolken und Publikumsfragen, die man per QR-Code-Scan auf dem Smartphone beantwortet, ohne App und ohne Konto. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/hopvote).
 - [SurveyHero](https://www.surveyhero.com) - Online-Umfragewerkzeug zum Erstellen von Fragebögen, Sammeln von Antworten und Auswerten der Ergebnisse. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/surveyhero).
 - [Tally](https://tally.so) - Online-Formulargenerator. 🇧🇪 [Nachweise](https://europeinstead.com/de/tools/tally).
 - [Webropol](https://webropol.com) - Online-Plattform für Umfragen und Berichte zu Feedback von Beschäftigten und zum Kundenerlebnis. 🇫🇮 [Nachweise](https://europeinstead.com/de/tools/webropol).
@@ -132,6 +133,8 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [Klarr](https://www.klarr.net/en) - KI-gestützte Software für Restaurants: Google-Eintrag, Bewertungen, Social-Media-Beiträge, Website und provisionsfreie Online-Reservierungen. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/klarr).
 - [Metricool](https://metricool.com) - Dienst für Social-Media-Management zur Planung von Beiträgen, Analysen und Berichten, Posteingang, Link-in-Bio-Seiten sowie Verwaltung von Werbeanzeigen über mehrere Netzwerke. 🇪🇸 [Nachweise](https://europeinstead.com/de/tools/metricool).
 - [Partoo](https://www.partoo.co) - Plattform für das lokale Kundenerlebnis von Unternehmen mit mehreren Standorten: Verwaltung von Standorteinträgen, Bewertungen, Umfragen und Nachrichten mit KI-Antwortagenten. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/partoo).
+- [Rizamo](https://rizamo.com) - Veröffentlichen in sozialen Medien, Posteingang für Kommentare und Nachrichten sowie Analysen per Web-App, REST-API oder MCP-Server, damit KI-Agenten posten und antworten können. 🇵🇹 [Nachweise](https://europeinstead.com/de/tools/rizamo).
+- [Sofia](https://www.sofia-post.com) - KI-Assistent, der aus Fotos und Videos kleiner Unternehmen Beiträge für Instagram, Facebook, X, TikTok und LinkedIn erstellt, plant und veröffentlicht. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/sofia-post).
 - [Superbridger](https://superbridger.com) - Lädt ein Video hoch und veröffentlicht es auf Instagram, Facebook, YouTube, TikTok, LinkedIn und X, jeweils im passenden Format. 🇳🇱 [Nachweise](https://europeinstead.com/de/tools/superbridger).
 
 ## Projektmanagement
@@ -204,12 +207,12 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [DediSpace](https://www.dedikam.com/dedispace/) - Dateispeicherung und -freigabe durch den französischen gemeinnützigen Verein Dedikam: Nextcloud und SFTPGo auf Servern in Frankreich, mit Backups und französischsprachigem Support. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/dedispace).
 - [Fabasoft Cloud](https://www.fabasoft.com/en/fabasphere/fabasoft-cloud) - Business-Cloud zum Speichern, Verwalten und Teilen von Dokumenten, mit Datenstandorten in Österreich, Deutschland oder der Schweiz. 🇦🇹 [Nachweise](https://europeinstead.com/de/tools/fabasoft-cloud).
 - [Filen](https://filen.io) - Ende-zu-Ende-verschlüsselter Cloud-Speicher für Dateien mit Web-, Desktop-, Mobil- und Kommandozeilen-Apps, gehostet in Deutschland. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/filen).
+- [Files.fm](https://files.fm) - Cloudspeicher zum Synchronisieren, Teilen und Veröffentlichen von Dateien per Web-, Desktop- und Mobil-App, mit Dokumentenmanagement für Unternehmen. 🇱🇻 [Nachweise](https://europeinstead.com/de/tools/files-fm).
 - [Internxt](https://internxt.com) - Cloud-Speicherdienst mit Ende-zu-Ende-Verschlüsselung und Open-Source-Apps, dazu verwandte Werkzeuge für den Datenschutz. 🇪🇸 [Nachweise](https://europeinstead.com/de/tools/internxt).
 - [Proton Drive](https://proton.me/drive) - Ende-zu-Ende-verschlüsselter Cloud-Dateispeicher mit Dateifreigabe, Web- und Mobil-Apps sowie Desktop-Synchronisierung. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/proton-drive).
 - [Retyc](https://retyc.com) - Ende-zu-Ende-verschlüsselte Dateiübertragung, gemeinsamer Teamspeicher und Upload-Links, in der EU gehostet. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/retyc).
 - [Storegate](https://www.storegate.com) - Schwedischer Dienst für Cloud-Speicher, Dateifreigabe und Computer-Backup für Privatpersonen, Unternehmen und öffentliche Stellen. 🇸🇪 [Nachweise](https://europeinstead.com/de/tools/storegate).
 - [Swisscom myCloud](https://www.mycloud.swisscom.ch) - Cloud-Speicher und Foto-Backup für Privatkunden mit kostenloser 10-GB-Stufe, Apps und WebDAV-Zugang, gespeichert in Schweizer Rechenzentren. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/swisscom-mycloud).
-- [SwissTransfer](https://www.swisstransfer.com) - Webdienst zum Versenden großer Dateien (bis zu 50 GB pro Übertragung) per Link, ohne Konto, betrieben von Infomaniak. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/swisstransfer).
 - [The Good Cloud](https://thegood.cloud) - Verwaltetes Nextcloud mit Hosting in den Niederlanden, mit Dateispeicher, Freigabe, Zusammenarbeit in Echtzeit und Online-Bearbeitung von Dokumenten. 🇳🇱 [Nachweise](https://europeinstead.com/de/tools/the-good-cloud).
 
 ## Dokumente und E-Signatur
@@ -235,6 +238,7 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 
 ## KI-Plattformen
 
+- [Anywonder](https://anywonder.ai) - KI-Chat im Browser für Kinder von 6 bis 16 Jahren, bei dem jede Antwort vor der Anzeige geprüft wird und Eltern tägliche Zeitlimits und Ruhezeiten festlegen. 🇳🇱 [Nachweise](https://europeinstead.com/de/tools/anywonder).
 - [dokumentenchat](https://dokumentenchat.de) - Kostenloser KI-Chat zu einem hochgeladenen Dokument oder fotografierten Brief, ohne Konto; jede Antwort zeigt die Stelle im Original, Dateien werden nach 24 Stunden gelöscht. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/dokumentenchat).
 - [ibou Platform](https://platform.ibou.com) - Websuche-API für LLMs und KI-Agenten, betrieben mit dem eigenen Crawler, Index und Ranking von Babbar; Abrechnung nach Verbrauch ab 1 EUR pro 1.000 Einheiten, 100 Einheiten gratis bei Anmeldung. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/ibou).
 - [Intric](https://www.intric.ai) - KI-Assistenz- und Agentenplattform für den öffentlichen Sektor und regulierte Organisationen, mit Auswahl an Sprachmodellen, EU-Cloud sowie Bereitstellung on-premises oder luftgetrennt (air-gapped). 🇸🇪 [Nachweise](https://europeinstead.com/de/tools/intric).
@@ -244,7 +248,6 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [OneClickClaw](https://oneclickclaw.io) - Managed Hosting für die Open-Source-KI-Agenten OpenClaw und Hermes Agent, jeweils auf einem eigenen virtuellen Server in Dänemark, genutzt mit eigenem KI-Abonnement oder API-Schlüssel. 🇬🇷 [Nachweise](https://europeinstead.com/de/tools/oneclickclaw).
 - [Privatemode AI](https://www.privatemode.ai) - Vertraulicher KI-Chat und API, die Open-Weight-Modelle in verschlüsselten virtuellen Maschinen auf EU-Infrastruktur ausführen. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/privatemode).
 - [Swisscom myAI](https://www.swisscom.ch/en/residential/internet-subscription/myai.html) - KI-Chat-Assistent von Swisscom für Privatkunden zum Schreiben, Übersetzen, Analysieren von Dokumenten, für Websuche und Bilderzeugung, in einer kostenlosen und einer Pro-Version mit Swisscom Login. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/swisscom-myai).
-- [Tiledesk](https://tiledesk.com) - Quelloffene Plattform zum Erstellen von KI-Agenten und Chatbots mit Live-Chat, Übergabe an Menschen und Support über mehrere Kanäle. 🇮🇹 [Nachweise](https://europeinstead.com/de/tools/tiledesk).
 
 ## Cloud-Infrastruktur
 
@@ -336,11 +339,11 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 
 - [B2Brouter](https://www.b2brouter.net) - E-Invoicing-Plattform zum Erstellen, Versenden und Empfangen elektronischer Rechnungen, mit Peppol-Zugangspunkt, Steuermeldungen und einer API für ERP- und Buchhaltungssysteme. 🇪🇸 [Nachweise](https://europeinstead.com/de/tools/b2brouter).
 - [Billomat](https://www.billomat.com) - Cloud-Software für Rechnungsstellung und Buchhaltung für Freiberufler und Kleinunternehmen, mit Mahnwesen, Bankabgleich und DATEV-Export. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/billomat).
+- [desk4](https://desk4.de) - Cloudbasierte Warenwirtschafts- und ERP-Software für kleine und mittlere Unternehmen mit Angeboten, E-Rechnungen, Lager, Einkauf und DATEV-Export. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/desk4).
 - [Diamant Software](https://www.diamant-software.de) - Buchhaltungs- und Finanzcontrolling-Software (Diamant/4) für mittelständische Unternehmen, als Cloud-Dienst angeboten. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/diamant-software).
 - [Fakturoid](https://www.fakturoid.cz) - Online-Rechnungsstellung und Ausgabenverwaltung für Freelancer und Kleinunternehmen, mit Web- und Mobil-Apps sowie einer API. 🇨🇿 [Nachweise](https://europeinstead.com/de/tools/fakturoid).
+- [Falzio](https://falzio.de) - Macht aus Rechnungen in Word, Excel, als PDF oder Foto geprüfte E-Rechnungen (XRechnung oder ZUGFeRD) für Unternehmen mit Sitz in Deutschland und archiviert sie. 🇬🇧 [Nachweise](https://europeinstead.com/de/tools/falzio).
 - [FreeAgent](https://www.freeagent.com) - Cloud-Buchhaltungssoftware für Freelancer, kleine Unternehmen und Vermieter in Großbritannien, mit Rechnungsstellung, Ausgaben, Banking, Lohnabrechnung und Steuern. 🇬🇧 [Nachweise](https://europeinstead.com/de/tools/freeagent).
-- [Inexchange](https://inexchange.com) - E-Rechnungs- und Geschäftsdokumentenaustausch mit Peppol, EDI, Automatisierung der Kreditorenbuchhaltung und Compliance-Berichten. 🇸🇪 [Nachweise](https://europeinstead.com/de/tools/inexchange).
-- [Konsolidator](https://konsolidator.com) - Cloud-Plattform für Finanzkonsolidierung, Planung und Budgetierung sowie Reporting für Finanzteams. 🇩🇰 [Nachweise](https://europeinstead.com/de/tools/konsolidator).
 - [Lexware Office](https://www.lexware.de) - Cloud-Buchhaltungssoftware für Kleinunternehmen: Rechnungen, Belege, Buchhaltung, Umsatzsteuer-Erklärungen und Zugang für Steuerberater, optional mit Lohnabrechnung und einem Geschäftskonto. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/lexware-office).
 - [Pleo](https://www.pleo.io) - Firmenkreditkarten und Ausgabenverwaltung. 🇩🇰 [Nachweise](https://europeinstead.com/de/tools/pleo).
 - [tjent](https://tjent.app) - Desktop-App für Rechnungen und Buchhaltung für Freiberufler in Deutschland: E-Rechnungen als ZUGFeRD und XRechnung, EÜR, ELSTER-Umsatzsteuervoranmeldung und DATEV-Export, lokal gespeichert. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/tjent).

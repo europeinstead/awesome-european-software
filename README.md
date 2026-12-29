@@ -58,6 +58,7 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Enalyzer](https://www.enalyzer.com/) - Online survey and reporting platform for business surveys, with optional consulting services. 🇩🇰 [Evidence](https://europeinstead.com/tools/enalyzer).
 - [Formbricks](https://formbricks.com) - Open-source survey and experience management platform for in-app, website, link and email surveys. 🇩🇪 [Evidence](https://europeinstead.com/tools/formbricks).
 - [FormVault](https://formvault.eu) - Online form builder with encrypted responses, EU-hosted storage and a respondent portal for GDPR requests. 🇳🇴 [Evidence](https://europeinstead.com/tools/formvault).
+- [Hopvote](https://hopvote.com) - Live polls, quizzes, word clouds and audience Q&A that people answer on their phones by scanning a QR code, without an app or an account. 🇫🇷 [Evidence](https://europeinstead.com/tools/hopvote).
 - [SurveyHero](https://www.surveyhero.com) - Online survey builder for creating questionnaires, collecting responses and analysing results. 🇨🇭 [Evidence](https://europeinstead.com/tools/surveyhero).
 - [Tally](https://tally.so) - Online form builder. 🇧🇪 [Evidence](https://europeinstead.com/tools/tally).
 - [Webropol](https://webropol.com) - Online survey and reporting platform for employee and customer experience feedback. 🇫🇮 [Evidence](https://europeinstead.com/tools/webropol).
@@ -132,6 +133,8 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Klarr](https://www.klarr.net/en) - AI-assisted software for restaurants: Google listing, reviews, social posts, a website and commission-free online bookings. 🇫🇷 [Evidence](https://europeinstead.com/tools/klarr).
 - [Metricool](https://metricool.com) - Social media management service for scheduling posts, analytics and reporting, inbox, link-in-bio pages and ads management across several networks. 🇪🇸 [Evidence](https://europeinstead.com/tools/metricool).
 - [Partoo](https://www.partoo.co) - Local customer experience platform for multi-location businesses: listings management, review management, surveys and messaging with AI reply agents. 🇫🇷 [Evidence](https://europeinstead.com/tools/partoo).
+- [Rizamo](https://rizamo.com) - Social media publishing, comment and message inbox and analytics, run from a web app, REST API or MCP server so that AI agents can post and reply. 🇵🇹 [Evidence](https://europeinstead.com/tools/rizamo).
+- [Sofia](https://www.sofia-post.com) - AI assistant that turns a small business's photos and videos into posts for Instagram, Facebook, X, TikTok and LinkedIn, then schedules and publishes them. 🇫🇷 [Evidence](https://europeinstead.com/tools/sofia-post).
 - [Superbridger](https://superbridger.com) - Uploads one video and publishes it to Instagram, Facebook, YouTube, TikTok, LinkedIn and X, formatted for each platform. 🇳🇱 [Evidence](https://europeinstead.com/tools/superbridger).
 
 ## Project Management
@@ -204,12 +207,12 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [DediSpace](https://www.dedikam.com/dedispace/) - File storage and sharing run by the French non-profit Dedikam: Nextcloud and SFTPGo on servers in France, with backups and French-language support. 🇫🇷 [Evidence](https://europeinstead.com/tools/dedispace).
 - [Fabasoft Cloud](https://www.fabasoft.com/en/fabasphere/fabasoft-cloud) - Business cloud for storing, managing and sharing documents, with data locations in Austria, Germany or Switzerland. 🇦🇹 [Evidence](https://europeinstead.com/tools/fabasoft-cloud).
 - [Filen](https://filen.io) - End-to-end encrypted cloud file storage with web, desktop, mobile and command-line apps, hosted in Germany. 🇩🇪 [Evidence](https://europeinstead.com/tools/filen).
+- [Files.fm](https://files.fm) - Cloud storage for syncing, sharing and publishing files through web, desktop and mobile apps, with document management for businesses. 🇱🇻 [Evidence](https://europeinstead.com/tools/files-fm).
 - [Internxt](https://internxt.com) - End-to-end encrypted cloud storage service with open-source apps, plus related privacy tools. 🇪🇸 [Evidence](https://europeinstead.com/tools/internxt).
 - [Proton Drive](https://proton.me/drive) - End-to-end encrypted cloud file storage with file sharing, web and mobile apps and desktop sync. 🇨🇭 [Evidence](https://europeinstead.com/tools/proton-drive).
 - [Retyc](https://retyc.com) - End-to-end encrypted file transfer, shared team storage and file-request links, hosted in the EU. 🇫🇷 [Evidence](https://europeinstead.com/tools/retyc).
 - [Storegate](https://www.storegate.com) - Swedish cloud storage, file sharing and computer backup service for individuals, businesses and public bodies. 🇸🇪 [Evidence](https://europeinstead.com/tools/storegate).
 - [Swisscom myCloud](https://www.mycloud.swisscom.ch) - Consumer cloud storage and photo backup with a free 10 GB tier, apps and WebDAV access, stored in Swiss data centres. 🇨🇭 [Evidence](https://europeinstead.com/tools/swisscom-mycloud).
-- [SwissTransfer](https://www.swisstransfer.com) - Web service for sending large files (up to 50 GB per transfer) by link, without an account, run by Infomaniak. 🇨🇭 [Evidence](https://europeinstead.com/tools/swisstransfer).
 - [The Good Cloud](https://thegood.cloud) - Managed Nextcloud hosted in the Netherlands, with file storage, sharing, real-time collaboration and online document editing. 🇳🇱 [Evidence](https://europeinstead.com/tools/the-good-cloud).
 
 ## Documents and E-Signature
@@ -235,6 +238,7 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 
 ## AI Platforms
 
+- [Anywonder](https://anywonder.ai) - AI chat in the browser for children aged 6 to 16, with each reply checked before it appears and daily time limits and quiet hours set by parents. 🇳🇱 [Evidence](https://europeinstead.com/tools/anywonder).
 - [dokumentenchat](https://dokumentenchat.de) - Free AI chat over an uploaded document or photographed letter, without an account; each answer shows its passage in the original and files are deleted after 24 hours. 🇩🇪 [Evidence](https://europeinstead.com/tools/dokumentenchat).
 - [ibou Platform](https://platform.ibou.com) - Web search API for LLMs and AI agents, run on Babbar's own crawler, index and ranking; pay-as-you-go from 1 EUR per 1,000 units, with 100 free units on sign-up. 🇫🇷 [Evidence](https://europeinstead.com/tools/ibou).
 - [Intric](https://www.intric.ai) - AI assistant and agent platform for public sector and regulated organisations, with a choice of language models, EU cloud, on-premises or air-gapped deployment. 🇸🇪 [Evidence](https://europeinstead.com/tools/intric).
@@ -244,7 +248,6 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [OneClickClaw](https://oneclickclaw.io) - Managed hosting for the open-source AI agents OpenClaw and Hermes Agent, each on its own virtual server in Denmark, used with your own AI subscription or API key. 🇬🇷 [Evidence](https://europeinstead.com/tools/oneclickclaw).
 - [Privatemode AI](https://www.privatemode.ai) - Confidential AI chat and API that runs open-weight models inside encrypted virtual machines on EU infrastructure. 🇩🇪 [Evidence](https://europeinstead.com/tools/privatemode).
 - [Swisscom myAI](https://www.swisscom.ch/en/residential/internet-subscription/myai.html) - Consumer AI chat assistant from Swisscom for writing, translation, document analysis, web search and image generation, in a free and a Pro tier with a Swisscom Login. 🇨🇭 [Evidence](https://europeinstead.com/tools/swisscom-myai).
-- [Tiledesk](https://tiledesk.com) - Open-source platform for building AI agents and chatbots with live chat, human handoff and multichannel support. 🇮🇹 [Evidence](https://europeinstead.com/tools/tiledesk).
 
 ## Cloud Infrastructure
 
@@ -336,11 +339,11 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 
 - [B2Brouter](https://www.b2brouter.net) - E-invoicing platform to create, send and receive electronic invoices, with a Peppol access point, tax reporting and an API for ERP and accounting systems. 🇪🇸 [Evidence](https://europeinstead.com/tools/b2brouter).
 - [Billomat](https://www.billomat.com) - Cloud invoicing and bookkeeping software for freelancers and small businesses, with dunning, bank reconciliation and DATEV export. 🇩🇪 [Evidence](https://europeinstead.com/tools/billomat).
+- [desk4](https://desk4.de) - Cloud inventory management and ERP software for small and mid-sized businesses, covering quotes, e-invoices, stock, purchasing and DATEV export. 🇩🇪 [Evidence](https://europeinstead.com/tools/desk4).
 - [Diamant Software](https://www.diamant-software.de) - Accounting and financial controlling software (Diamant/4) for mid-sized companies, offered as a cloud service. 🇩🇪 [Evidence](https://europeinstead.com/tools/diamant-software).
 - [Fakturoid](https://www.fakturoid.cz) - Online invoicing and expense tracking for freelancers and small businesses, with web and mobile apps and an API. 🇨🇿 [Evidence](https://europeinstead.com/tools/fakturoid).
+- [Falzio](https://falzio.de) - Turns invoices from Word, Excel, PDF or a photo into checked XRechnung or ZUGFeRD e-invoices for businesses based in Germany, and archives them. 🇬🇧 [Evidence](https://europeinstead.com/tools/falzio).
 - [FreeAgent](https://www.freeagent.com) - Cloud accounting software for UK freelancers, small businesses and landlords, covering invoicing, expenses, banking, payroll and tax. 🇬🇧 [Evidence](https://europeinstead.com/tools/freeagent).
-- [Inexchange](https://inexchange.com) - E-invoicing and business document exchange service covering Peppol, EDI, accounts payable automation and compliance reporting. 🇸🇪 [Evidence](https://europeinstead.com/tools/inexchange).
-- [Konsolidator](https://konsolidator.com) - Cloud platform for financial consolidation, planning and budgeting, and reporting for finance teams. 🇩🇰 [Evidence](https://europeinstead.com/tools/konsolidator).
 - [Lexware Office](https://www.lexware.de) - Cloud accounting software for small businesses: invoices, receipts, bookkeeping, VAT returns and tax advisor access, with optional payroll and a business account. 🇩🇪 [Evidence](https://europeinstead.com/tools/lexware-office).
 - [Pleo](https://www.pleo.io) - Company cards and expense management. 🇩🇰 [Evidence](https://europeinstead.com/tools/pleo).
 - [tjent](https://tjent.app) - Desktop invoicing and bookkeeping app for freelancers in Germany: ZUGFeRD and XRechnung e-invoices, EÜR, ELSTER VAT returns and DATEV export, stored locally. 🇩🇪 [Evidence](https://europeinstead.com/tools/tjent).

@@ -67,11 +67,11 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 
 - [4softcrm](https://4softcrm.net) - CRM for small sales teams: contacts, companies, leads, a kanban pipeline, numbered quotes, CSV import and export, and rule-based automations. 🇷🇴 [Evidence](https://europeinstead.com/tools/4softcrm).
 - [Axelor](https://axelor.com) - Open-source ERP and CRM business application suite with low-code customization, BPM, BI and AI tools. 🇫🇷 [Evidence](https://europeinstead.com/tools/axelor).
-- [Bizzzle](https://bizzzle.se) - Swedish B2B lead platform to search Swedish companies, with built-in CRM, REST API and AI-drafted outreach. 🇸🇪 [Evidence](https://europeinstead.com/tools/bizzzle).
 - [Brevo](https://www.brevo.com) - Email marketing, CRM and customer engagement platform. 🇫🇷 [Evidence](https://europeinstead.com/tools/brevo).
 - [Kaptaain](https://kaptaain.com/) - French CRM for small teams with contact records, projects, tasks, forms and AI agents, offered as a hosted service with a free plan. 🇫🇷 [Evidence](https://europeinstead.com/tools/kaptaain).
 - [Kasar](https://kasar.app) - AI-native CRM that captures emails, messages, calls and meetings and keeps customer records and follow-ups up to date. 🇫🇷 [Evidence](https://europeinstead.com/tools/kasar).
 - [Odoo](https://www.odoo.com) - Suite of business apps: ERP, CRM, accounting and more. 🇧🇪 [Evidence](https://europeinstead.com/tools/odoo).
+- [RelShip](https://relship.de) - Personal CRM for iPhone, Android and web with a contact journal and reminders that syncs with Google, Microsoft, iCloud and CardDAV address books. 🇩🇪 [Evidence](https://europeinstead.com/tools/relship).
 - [Salesflare](https://salesflare.com) - CRM for B2B teams that logs emails and meetings automatically and manages pipelines, email sequences and lead finding. 🇧🇪 [Evidence](https://europeinstead.com/tools/salesflare).
 - [SuperOffice](https://www.superoffice.com) - Cloud CRM platform for sales, marketing and customer service in small and medium-sized businesses. 🇳🇴 [Evidence](https://europeinstead.com/tools/superoffice).
 - [The-Y CRM](https://the-y.at/en/crm/) - All-in-one CRM with shared inbox, pipeline, phone system, appointments, invoicing and marketing; free tier, cloud or self-hosted. Alpha stage. 🇦🇹 [Evidence](https://europeinstead.com/tools/the-y-crm).
@@ -238,7 +238,7 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 
 ## AI Platforms
 
-- [Anywonder](https://anywonder.ai) - AI chat in the browser for children aged 6 to 16, with each reply checked before it appears and daily time limits and quiet hours set by parents. 🇳🇱 [Evidence](https://europeinstead.com/tools/anywonder).
+- [Anywonder](https://anywonder.ai) - AI chat for children aged 6 to 16 on the web, iOS and Android, with each reply checked before it appears and daily time limits and quiet hours set by parents. 🇳🇱 [Evidence](https://europeinstead.com/tools/anywonder).
 - [dokumentenchat](https://dokumentenchat.de) - Free AI chat over an uploaded document or photographed letter, without an account; each answer shows its passage in the original and files are deleted after 24 hours. 🇩🇪 [Evidence](https://europeinstead.com/tools/dokumentenchat).
 - [ibou Platform](https://platform.ibou.com) - Web search API for LLMs and AI agents, run on Babbar's own crawler, index and ranking; pay-as-you-go from 1 EUR per 1,000 units, with 100 free units on sign-up. 🇫🇷 [Evidence](https://europeinstead.com/tools/ibou).
 - [Intric](https://www.intric.ai) - AI assistant and agent platform for public sector and regulated organisations, with a choice of language models, EU cloud, on-premises or air-gapped deployment. 🇸🇪 [Evidence](https://europeinstead.com/tools/intric).
@@ -381,10 +381,10 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Kopexa](https://kopexa.com) - Cloud platform for information security and compliance management (ISMS, risk, incidents, audits, suppliers) covering ISO 27001, NIS2, TISAX, GDPR and DORA. 🇩🇪 [Evidence](https://europeinstead.com/tools/kopexa).
 - [LegalTegrity](https://legaltegrity.com) - Compliance software for mid-sized companies: whistleblowing system, AI-based legal register and an ISMS for ISO 27001 and NIS2. 🇩🇪 [Evidence](https://europeinstead.com/tools/legaltegrity).
 - [Priverion](https://www.priverion.com) - Privacy and information-security compliance platform for ROPA, DPIA and vendor risk management under GDPR, the Swiss FADP and ISO 27001. 🇨🇭 [Evidence](https://europeinstead.com/tools/priverion).
+- [Reika Audit](https://audit.reikalabs.com) - Hosted tool that checks websites and source code for GDPR and accessibility issues, suggests code fixes, and keeps a register of AI systems for the EU AI Act. 🇩🇪 [Evidence](https://europeinstead.com/tools/reika-audit).
 - [Sirdata](https://www.sirdata.com) - French consent management platform (ABconsent) and server-side Google Tag Manager hosting, with audience data products. 🇫🇷 [Evidence](https://europeinstead.com/tools/sirdata).
 - [Trapets](https://www.trapets.com) - Software for anti-money-laundering transaction monitoring, KYC, sanctions screening and market surveillance for regulated financial firms. 🇸🇪 [Evidence](https://europeinstead.com/tools/trapets).
 - [TrustConsent](https://www.trustcomponent.com/en/products/consent) - Cookie banner and consent management service with script blocking, page scans, a cookie declaration and consent records, hosted in the EU, with a free plan for one domain. 🇩🇪 [Evidence](https://europeinstead.com/tools/trustconsent).
-- [VamiGRC](https://vamigrc.com/) - Governance, risk and compliance software for NIS2, ISO 27001, the EU AI Act and DORA, with risk register, controls, suppliers and audit evidence. 🇩🇪 [Evidence](https://europeinstead.com/tools/vamigrc).
 - [Verinice](https://verinice.com) - Open-source GRC software for information security (ISMS), data protection and business continuity management, offered as a hosted cloud and self-hosted. 🇩🇪 [Evidence](https://europeinstead.com/tools/verinice).
 
 ## Contributing

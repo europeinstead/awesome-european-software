@@ -67,11 +67,11 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 
 - [4softcrm](https://4softcrm.net) - CRM für kleine Vertriebsteams: Kontakte, Firmen, Leads, eine Kanban-Pipeline, nummerierte Angebote, CSV-Import und -Export sowie regelbasierte Automatisierungen. 🇷🇴 [Nachweise](https://europeinstead.com/de/tools/4softcrm).
 - [Axelor](https://axelor.com) - Open-Source-Suite für ERP- und CRM-Geschäftsanwendungen mit Low-Code-Anpassung, BPM, BI und KI-Werkzeugen. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/axelor).
-- [Bizzzle](https://bizzzle.se) - B2B-Lead-Plattform aus Schweden zur Suche nach schwedischen Unternehmen, mit integriertem CRM, REST-API und KI-formulierter Kontaktaufnahme. 🇸🇪 [Nachweise](https://europeinstead.com/de/tools/bizzzle).
 - [Brevo](https://www.brevo.com) - Plattform für E-Mail-Marketing, CRM und Kundenbindung. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/brevo).
 - [Kaptaain](https://kaptaain.com/) - Französisches CRM für kleine Teams mit Kontaktdatensätzen, Projekten, Aufgaben, Formularen und KI-Agenten, als gehosteter Dienst mit kostenlosem Tarif. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/kaptaain).
 - [Kasar](https://kasar.app) - KI-native CRM-Software, die E-Mails, Nachrichten, Anrufe und Besprechungen erfasst und Kundenakten und Nachfassaktionen aktuell hält. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/kasar).
 - [Odoo](https://www.odoo.com) - Paket von Geschäftsanwendungen: ERP, CRM, Buchhaltung und mehr. 🇧🇪 [Nachweise](https://europeinstead.com/de/tools/odoo).
+- [RelShip](https://relship.de) - Persönliches CRM für iPhone, Android und Web mit Kontaktjournal und Erinnerungen, das Adressbücher von Google, Microsoft, iCloud und CardDAV abgleicht. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/relship).
 - [Salesflare](https://salesflare.com) - CRM für B2B-Teams, das E-Mails und Termine automatisch erfasst und Pipelines, E-Mail-Sequenzen sowie die Suche nach Leads verwaltet. 🇧🇪 [Nachweise](https://europeinstead.com/de/tools/salesflare).
 - [SuperOffice](https://www.superoffice.com) - Cloud-CRM-Plattform für Vertrieb, Marketing und Kundenservice in kleinen und mittleren Unternehmen. 🇳🇴 [Nachweise](https://europeinstead.com/de/tools/superoffice).
 - [The-Y CRM](https://the-y.at/en/crm/) - All-in-one-CRM mit gemeinsamem Posteingang, Pipeline, Telefonanlage, Terminen, Rechnungsstellung und Marketing; kostenlose Stufe, Cloud oder selbst gehostet. Alpha-Phase. 🇦🇹 [Nachweise](https://europeinstead.com/de/tools/the-y-crm).
@@ -238,7 +238,7 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 
 ## KI-Plattformen
 
-- [Anywonder](https://anywonder.ai) - KI-Chat im Browser für Kinder von 6 bis 16 Jahren, bei dem jede Antwort vor der Anzeige geprüft wird und Eltern tägliche Zeitlimits und Ruhezeiten festlegen. 🇳🇱 [Nachweise](https://europeinstead.com/de/tools/anywonder).
+- [Anywonder](https://anywonder.ai) - KI-Chat für Kinder von 6 bis 16 Jahren im Web, auf iOS und Android, bei dem jede Antwort vor der Anzeige geprüft wird und Eltern tägliche Zeitlimits und Ruhezeiten festlegen. 🇳🇱 [Nachweise](https://europeinstead.com/de/tools/anywonder).
 - [dokumentenchat](https://dokumentenchat.de) - Kostenloser KI-Chat zu einem hochgeladenen Dokument oder fotografierten Brief, ohne Konto; jede Antwort zeigt die Stelle im Original, Dateien werden nach 24 Stunden gelöscht. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/dokumentenchat).
 - [ibou Platform](https://platform.ibou.com) - Websuche-API für LLMs und KI-Agenten, betrieben mit dem eigenen Crawler, Index und Ranking von Babbar; Abrechnung nach Verbrauch ab 1 EUR pro 1.000 Einheiten, 100 Einheiten gratis bei Anmeldung. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/ibou).
 - [Intric](https://www.intric.ai) - KI-Assistenz- und Agentenplattform für den öffentlichen Sektor und regulierte Organisationen, mit Auswahl an Sprachmodellen, EU-Cloud sowie Bereitstellung on-premises oder luftgetrennt (air-gapped). 🇸🇪 [Nachweise](https://europeinstead.com/de/tools/intric).
@@ -381,10 +381,10 @@ Der Link „Nachweise“ neben jedem Tool öffnet dessen Seite auf [Europe Inste
 - [Kopexa](https://kopexa.com) - Cloud-Plattform für Informationssicherheit und Compliance-Management (ISMS, Risiken, Vorfälle, Audits, Lieferanten) für ISO 27001, NIS2, TISAX, DSGVO und DORA. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/kopexa).
 - [LegalTegrity](https://legaltegrity.com) - Compliance-Software für mittelständische Unternehmen: Hinweisgebersystem, KI-gestütztes Rechtsregister und ein ISMS für ISO 27001 und NIS2. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/legaltegrity).
 - [Priverion](https://www.priverion.com) - Compliance-Plattform für Datenschutz und Informationssicherheit mit ROPA, DPIA und Lieferantenrisikomanagement nach DSGVO, Schweizer FADP und ISO 27001. 🇨🇭 [Nachweise](https://europeinstead.com/de/tools/priverion).
+- [Reika Audit](https://audit.reikalabs.com) - Gehostetes Tool, das Websites und Quellcode auf Probleme bei DSGVO und Barrierefreiheit prüft, Code-Korrekturen vorschlägt und ein Register von KI-Systemen für den EU AI Act führt. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/reika-audit).
 - [Sirdata](https://www.sirdata.com) - Französische Consent-Management-Plattform (ABconsent) und Hosting für Google Tag Manager Server-Side, mit Produkten für Audience-Daten. 🇫🇷 [Nachweise](https://europeinstead.com/de/tools/sirdata).
 - [Trapets](https://www.trapets.com) - Software zur Überwachung von Transaktionen zur Geldwäscheprävention, KYC, Sanktionsprüfung und Marktüberwachung für regulierte Finanzunternehmen. 🇸🇪 [Nachweise](https://europeinstead.com/de/tools/trapets).
 - [TrustConsent](https://www.trustcomponent.com/en/products/consent) - Cookie-Banner- und Einwilligungsverwaltung mit Skript-Blockierung, Seitenscans, Cookie-Erklärung und Einwilligungsnachweisen, in der EU gehostet, mit kostenlosem Tarif für eine Domain. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/trustconsent).
-- [VamiGRC](https://vamigrc.com/) - Software für Governance, Risiko und Compliance (NIS2, ISO 27001, EU-KI-Verordnung, DORA) mit Risikoregister, Kontrollen, Lieferanten und Prüfnachweisen. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/vamigrc).
 - [Verinice](https://verinice.com) - Quelloffene GRC-Software für Informationssicherheit (ISMS), Datenschutz und Business-Continuity-Management, als gehostete Cloud und zum Selbsthosting angeboten. 🇩🇪 [Nachweise](https://europeinstead.com/de/tools/verinice).
 
 ## Mitwirken

@@ -67,11 +67,11 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 
 - [4softcrm](https://4softcrm.net) - CRM per piccoli team di vendita: contatti, aziende, lead, una pipeline kanban, preventivi numerati, importazione ed esportazione CSV e automazioni basate su regole. 🇷🇴 [Prove](https://europeinstead.com/it/tools/4softcrm).
 - [Axelor](https://axelor.com) - Suite open source di applicazioni gestionali ERP e CRM, con personalizzazione low-code, BPM, BI e strumenti di IA. 🇫🇷 [Prove](https://europeinstead.com/it/tools/axelor).
-- [Bizzzle](https://bizzzle.se) - Piattaforma svedese di lead B2B per cercare aziende svedesi, con CRM integrato, API REST e contatti redatti con IA. 🇸🇪 [Prove](https://europeinstead.com/it/tools/bizzzle).
 - [Brevo](https://www.brevo.com) - Piattaforma di email marketing, CRM e customer engagement. 🇫🇷 [Prove](https://europeinstead.com/it/tools/brevo).
 - [Kaptaain](https://kaptaain.com/) - CRM francese per piccoli team con schede contatto, progetti, attività, moduli e agenti di IA, offerto come servizio ospitato con un piano gratuito. 🇫🇷 [Prove](https://europeinstead.com/it/tools/kaptaain).
 - [Kasar](https://kasar.app) - CRM nativo di IA che acquisisce email, messaggi, chiamate e riunioni e mantiene aggiornati i record dei clienti e i follow-up. 🇫🇷 [Prove](https://europeinstead.com/it/tools/kasar).
 - [Odoo](https://www.odoo.com) - Suite di applicazioni aziendali: ERP, CRM, contabilità e altro. 🇧🇪 [Prove](https://europeinstead.com/it/tools/odoo).
+- [RelShip](https://relship.de) - CRM personale per iPhone, Android e web con un diario dei contatti e promemoria, che si sincronizza con le rubriche Google, Microsoft, iCloud e CardDAV. 🇩🇪 [Prove](https://europeinstead.com/it/tools/relship).
 - [Salesflare](https://salesflare.com) - CRM per team B2B che registra automaticamente email e riunioni e gestisce pipeline, sequenze di email e ricerca di lead. 🇧🇪 [Prove](https://europeinstead.com/it/tools/salesflare).
 - [SuperOffice](https://www.superoffice.com) - Piattaforma CRM in cloud per vendite, marketing e assistenza clienti nelle piccole e medie imprese. 🇳🇴 [Prove](https://europeinstead.com/it/tools/superoffice).
 - [The-Y CRM](https://the-y.at/en/crm/) - CRM all-in-one con casella condivisa, pipeline, centralino telefonico, appuntamenti, fatturazione e marketing; piano gratuito, cloud o self-hosted. Fase alpha. 🇦🇹 [Prove](https://europeinstead.com/it/tools/the-y-crm).
@@ -238,7 +238,7 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 
 ## Piattaforme di IA
 
-- [Anywonder](https://anywonder.ai) - Chat IA nel browser per bambini dai 6 ai 16 anni, con ogni risposta controllata prima di essere mostrata e limiti giornalieri di tempo e orari di pausa impostati dai genitori. 🇳🇱 [Prove](https://europeinstead.com/it/tools/anywonder).
+- [Anywonder](https://anywonder.ai) - Chat IA per bambini dai 6 ai 16 anni su web, iOS e Android, con ogni risposta controllata prima di essere mostrata e limiti giornalieri di tempo e orari di pausa impostati dai genitori. 🇳🇱 [Prove](https://europeinstead.com/it/tools/anywonder).
 - [dokumentenchat](https://dokumentenchat.de) - Chat IA gratuita su un documento caricato o una lettera fotografata, senza account; ogni risposta mostra il passaggio nell'originale e i file vengono eliminati dopo 24 ore. 🇩🇪 [Prove](https://europeinstead.com/it/tools/dokumentenchat).
 - [ibou Platform](https://platform.ibou.com) - API di ricerca web per LLM e agenti IA, basata sul crawler, sull'indice e sul ranking propri di Babbar; pagamento a consumo da 1 EUR ogni 1.000 unità, con 100 unità gratuite alla registrazione. 🇫🇷 [Prove](https://europeinstead.com/it/tools/ibou).
 - [Intric](https://www.intric.ai) - Piattaforma di assistenti e agenti IA per il settore pubblico e le organizzazioni regolamentate, con scelta di modelli linguistici, cloud UE, e distribuzione on-premises o totalmente isolata (air-gapped). 🇸🇪 [Prove](https://europeinstead.com/it/tools/intric).
@@ -381,10 +381,10 @@ Il link «Prove» accanto a ogni strumento apre la sua pagina su [Europe Instead
 - [Kopexa](https://kopexa.com) - Piattaforma cloud per la gestione della sicurezza delle informazioni e della conformità (ISMS, rischi, incidenti, audit, fornitori) che copre ISO 27001, NIS2, TISAX, GDPR e DORA. 🇩🇪 [Prove](https://europeinstead.com/it/tools/kopexa).
 - [LegalTegrity](https://legaltegrity.com) - Software di compliance per aziende di medie dimensioni: sistema di whistleblowing, registro legale basato su IA e un SGSI per ISO 27001 e NIS2. 🇩🇪 [Prove](https://europeinstead.com/it/tools/legaltegrity).
 - [Priverion](https://www.priverion.com) - Piattaforma di conformità per privacy e sicurezza delle informazioni per ROPA, DPIA e gestione del rischio fornitori ai sensi del GDPR, della FADP svizzera e dell'ISO 27001. 🇨🇭 [Prove](https://europeinstead.com/it/tools/priverion).
+- [Reika Audit](https://audit.reikalabs.com) - Strumento in hosting che controlla siti web e codice sorgente per problemi di GDPR e accessibilità, propone correzioni del codice e tiene un registro dei sistemi di IA per l’AI Act dell’UE. 🇩🇪 [Prove](https://europeinstead.com/it/tools/reika-audit).
 - [Sirdata](https://www.sirdata.com) - Piattaforma francese di gestione del consenso (ABconsent) e hosting di Google Tag Manager server-side, con prodotti di dati di audience. 🇫🇷 [Prove](https://europeinstead.com/it/tools/sirdata).
 - [Trapets](https://www.trapets.com) - Software per il monitoraggio delle transazioni antiriciclaggio, KYC, screening delle sanzioni e sorveglianza di mercato per istituti finanziari regolamentati. 🇸🇪 [Prove](https://europeinstead.com/it/tools/trapets).
 - [TrustConsent](https://www.trustcomponent.com/en/products/consent) - Servizio di banner dei cookie e gestione del consenso con blocco degli script, scansioni delle pagine, dichiarazione dei cookie e registri del consenso, ospitato nell'UE, con un piano gratuito per un dominio. 🇩🇪 [Prove](https://europeinstead.com/it/tools/trustconsent).
-- [VamiGRC](https://vamigrc.com/) - Software di governance, rischio e conformità (NIS2, ISO 27001, Regolamento UE sull'IA, DORA) con registro dei rischi, controlli, fornitori ed evidenze di audit. 🇩🇪 [Prove](https://europeinstead.com/it/tools/vamigrc).
 - [Verinice](https://verinice.com) - Software GRC open source per la sicurezza delle informazioni (SGSI), la protezione dei dati e la gestione della continuità operativa, offerto in cloud ospitato e in self-hosting. 🇩🇪 [Prove](https://europeinstead.com/it/tools/verinice).
 
 ## Contribuire

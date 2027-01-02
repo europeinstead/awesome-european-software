@@ -47,7 +47,7 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [eTermin](https://www.etermin.net) - Online appointment booking and scheduling software with booking links, calendar sync, automatic reminders and customer management. 🇨🇭 [Evidence](https://europeinstead.com/tools/etermin).
 - [lemcal](https://www.lemcal.com) - Meeting scheduling tool that connects to Google or Microsoft calendars so people can book time slots through a link. 🇫🇷 [Evidence](https://europeinstead.com/tools/lemcal).
 - [meetergo](https://meetergo.com) - Appointment booking platform with calendar links, team scheduling, messaging, quotes, e-signatures and time tracking. 🇩🇪 [Evidence](https://europeinstead.com/tools/meetergo).
-- [Rezervomat](https://rezervomat.eu/en/) - Online booking system for appointment-based small businesses, with team calendar, reminders, booking page and website widget. 🇸🇰 [Evidence](https://europeinstead.com/tools/rezervomat).
+- [Orquio](https://orquio.com) - Website, online booking and client records software for small businesses in Spain, with an AI chat assistant; new businesses join through a waiting list. 🇪🇸 [Evidence](https://europeinstead.com/tools/orquio).
 - [SuperSaaS](https://www.supersaas.com) - Online booking and appointment scheduling software for appointments, classes, rooms and rentals. 🇳🇱 [Evidence](https://europeinstead.com/tools/supersaas).
 - [Weqly](https://weqly.com) - Employee shift scheduling web app with recurring shifts, templates, shift swaps, leave requests, clock-in and break tracking. 🇨🇭 [Evidence](https://europeinstead.com/tools/weqly).
 - [Zitli](https://zitli.ch) - Appointment scheduling built for Switzerland. 🇨🇭 [Evidence](https://europeinstead.com/tools/zitli).
@@ -94,8 +94,8 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [Acumbamail](https://acumbamail.com) - Email and SMS marketing platform with automations, landing pages and a website editor. 🇪🇸 [Evidence](https://europeinstead.com/tools/acumbamail).
 - [Agillic](https://agillic.com) - Marketing automation and customer data platform for multichannel customer communication. 🇩🇰 [Evidence](https://europeinstead.com/tools/agillic).
 - [CleverReach](https://www.cleverreach.com) - Email marketing software for creating, sending and analysing newsletters and automated campaigns. 🇩🇪 [Evidence](https://europeinstead.com/tools/cleverreach).
-- [Hyvor Post](https://hyvor.com/post) - Privacy-first newsletter platform with signup forms, an archive site and no open or click tracking. 🇫🇷 [Evidence](https://europeinstead.com/tools/hyvor-post).
 - [Inxmail](https://www.inxmail.de) - Email marketing platform with newsletter, automation and transactional email sending, hosted in Germany. 🇩🇪 [Evidence](https://europeinstead.com/tools/inxmail).
+- [Maildroppa](https://maildroppa.com) - Email marketing software for newsletters, signup forms, landing pages and automated follow-up emails. 🇩🇪 [Evidence](https://europeinstead.com/tools/maildroppa).
 - [MailerLite](https://www.mailerlite.com) - Email marketing platform with automation, landing pages, signup forms and a website builder. 🇮🇪 [Evidence](https://europeinstead.com/tools/mailerlite).
 - [rapidmail](https://www.rapidmail.com) - Newsletter and email marketing software with templates, contact management, automation and transactional email. 🇩🇪 [Evidence](https://europeinstead.com/tools/rapidmail).
 - [Sender](https://www.sender.net) - Email and SMS marketing platform with campaigns, automation, forms and a free plan. 🇱🇹 [Evidence](https://europeinstead.com/tools/sender).
@@ -243,11 +243,11 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [ibou Platform](https://platform.ibou.com) - Web search API for LLMs and AI agents, run on Babbar's own crawler, index and ranking; pay-as-you-go from 1 EUR per 1,000 units, with 100 free units on sign-up. 🇫🇷 [Evidence](https://europeinstead.com/tools/ibou).
 - [Intric](https://www.intric.ai) - AI assistant and agent platform for public sector and regulated organisations, with a choice of language models, EU cloud, on-premises or air-gapped deployment. 🇸🇪 [Evidence](https://europeinstead.com/tools/intric).
 - [IONOS GPT](https://www.ionos.de/momentum/ionos-gpt) - Browser-based AI chat assistant for writing, research with web search and document questions, run in IONOS-owned data centres in Europe. 🇩🇪 [Evidence](https://europeinstead.com/tools/ionos-gpt).
+- [Localindex](https://eu.localindex.cloud) - Web search API and MCP server for AI agents, built on its own crawl of European country domains; the indexes are still being filled and paid credit is not on sale yet. 🇸🇰 [Evidence](https://europeinstead.com/tools/localindex).
 - [Lumo](https://lumo.proton.me) - Privacy-focused AI chat assistant from Proton, running open-source language models on Proton-controlled servers with zero-access encrypted chat history. 🇨🇭 [Evidence](https://europeinstead.com/tools/lumo).
 - [Noxtua](https://www.noxtua.com/) - Legal AI assistant for legal professionals, covering research, drafting and editing, hosted on European infrastructure. 🇩🇪 [Evidence](https://europeinstead.com/tools/noxtua).
 - [OneClickClaw](https://oneclickclaw.io) - Managed hosting for the open-source AI agents OpenClaw and Hermes Agent, each on its own virtual server in Denmark, used with your own AI subscription or API key. 🇬🇷 [Evidence](https://europeinstead.com/tools/oneclickclaw).
 - [Privatemode AI](https://www.privatemode.ai) - Confidential AI chat and API that runs open-weight models inside encrypted virtual machines on EU infrastructure. 🇩🇪 [Evidence](https://europeinstead.com/tools/privatemode).
-- [Swisscom myAI](https://www.swisscom.ch/en/residential/internet-subscription/myai.html) - Consumer AI chat assistant from Swisscom for writing, translation, document analysis, web search and image generation, in a free and a Pro tier with a Swisscom Login. 🇨🇭 [Evidence](https://europeinstead.com/tools/swisscom-myai).
 
 ## Cloud Infrastructure
 
@@ -306,6 +306,7 @@ The Evidence link next to each tool opens its page on [Europe Instead](https://e
 - [DatoCMS](https://www.datocms.com) - Headless content management system with GraphQL APIs, media handling and localization. 🇮🇹 [Evidence](https://europeinstead.com/tools/datocms).
 - [Enonic](https://enonic.com) - Open-source headless CMS and content platform, available as a hosted service or self-hosted. 🇳🇴 [Evidence](https://europeinstead.com/tools/enonic).
 - [Mozello](https://www.mozello.com) - Website builder with online store and booking features, including domain registration and hosting on premium plans. 🇱🇻 [Evidence](https://europeinstead.com/tools/mozello).
+- [Nakura](https://www.nakura.ai/en) - Website builder with AI drafts, a visual editor, online shop, bookings and newsletter; free to design, with paid plans for publishing on your own domain. 🇵🇹 [Evidence](https://europeinstead.com/tools/nakura).
 - [Onepage](https://onepage.io) - AI website builder with CMS, forms and SEO tools for creating and hosting business websites. 🇩🇪 [Evidence](https://europeinstead.com/tools/onepage).
 - [Prepr](https://prepr.io) - Headless content management system with personalization and A/B testing for websites and commerce. 🇳🇱 [Evidence](https://europeinstead.com/tools/prepr).
 - [Voog](https://www.voog.com) - No-code multilingual website builder with hosting, online store features, domain registration and email marketing tools. 🇪🇪 [Evidence](https://europeinstead.com/tools/voog).
